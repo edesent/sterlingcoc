@@ -3,7 +3,7 @@ import localFont from "next/font/local";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import Reveal from "@/components/Reveal";
-import { church, isDemo, siteUrl } from "@/lib/site";
+import { chat, church, isDemo, siteUrl } from "@/lib/site";
 import "./globals.css";
 
 // Dated things (the next service, the window's panes, events that expire) switch over on their own; re-render hourly.
@@ -94,6 +94,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Footer />
         <Reveal />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        {/* Live chat. A plain script on purpose: the widget reads its own data- attributes off this tag. */}
+        <script
+          src={`${chat.origin}/widget/wbc-chat.js`}
+          data-api={chat.origin}
+          data-key={chat.apiKey}
+          data-accent-color={chat.accentColor}
+          data-brand-color={chat.brandColor}
+          data-greeting={chat.greeting}
+          defer
+        />
         {/* Demo tracking (CRM → Demo Tracking). Remove at go-live. */}
         <script async src="https://www.elijahdesent.com/demo.js" />
       </body>

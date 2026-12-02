@@ -213,3 +213,20 @@ export const nav: { href: string; label: string; short: string }[] = [
   { href: "/give", label: "Give", short: "Give" },
   { href: "/contact", label: "Contact", short: "Contact" },
 ];
+
+/**
+ * LIVE CHAT. The bubble in the corner of every page. A visitor writes, the
+ * message opens a thread in Slack, and a reply typed in Slack shows up in
+ * their chat. The key can only post into this site's channel and cannot read
+ * anything, so it is safe to keep here. Chat site id
+ * 169fe7d9-6290-4d8d-9ddc-51f81f1110bd. During the demo it reaches Eli; once
+ * the church has its own Slack it is pointed there.
+ */
+export const chat = {
+  origin: "https://slackwebsitechat.vercel.app",
+  apiKey: "wbc_3b06846bdf7c8157ffa219ae7ada1e87cbc8a467ca946d94",
+  brandColor: "#14304b",
+  accentColor: "#b9692f",
+  greeting:
+    "Welcome to Sterling City Church of Christ. Ask us about Sunday, the centennial year, or anything else, and someone from the church will answer you here.",
+};
