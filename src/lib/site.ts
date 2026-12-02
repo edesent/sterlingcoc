@@ -226,6 +226,8 @@ export const nav: { href: string; label: string; short: string }[] = [
 export const chat = {
   origin: "https://slackwebsitechat.vercel.app",
   apiKey: "wbc_3b06846bdf7c8157ffa219ae7ada1e87cbc8a467ca946d94",
+  /** The face shown in the chat window. */
+  agentIcon: "/photos/richard-beadle-avatar.jpg",
   brandColor: "#114328",
   accentColor: "#b9692f",
   greeting:

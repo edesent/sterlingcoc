@@ -99,6 +99,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           src={`${chat.origin}/widget/wbc-chat.js`}
           data-api={chat.origin}
           data-key={chat.apiKey}
+          data-agent-icon-url={chat.agentIcon}
           data-accent-color={chat.accentColor}
           data-brand-color={chat.brandColor}
           data-greeting={chat.greeting}
