@@ -26,10 +26,10 @@ export default function Minister() {
             <figure className="mb-12">
               <div className="border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(20,48,75,0.55)]">
                 <Image
-                  src="/photos/richard-beadle-and-wife.jpg"
-                  alt="Richard Beadle and his wife smiling, heads together, at a table under a tin roof"
+                  src="/photos/richard-beadle-and-wife-portrait.jpg"
+                  alt="Richard Beadle and his wife standing together in front of a red brick wall and stained-glass windows"
                   width={2000}
-                  height={1500}
+                  height={1557}
                   sizes="(min-width: 768px) 44vw, 100vw"
                   className="block h-auto w-full"
                   priority
@@ -70,6 +70,17 @@ export default function Minister() {
               </li>
             </ol>
 
+            <div className="mt-12 border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(20,48,75,0.55)]">
+              <Image
+                src="/photos/richard-beadle-and-wife.jpg"
+                alt="Richard Beadle and his wife smiling, heads together, at a table under a tin roof"
+                width={2000}
+                height={1500}
+                sizes="(min-width: 768px) 44vw, 100vw"
+                className="block h-auto w-full"
+              />
+            </div>
+
             <div className="mt-12 border-l-4 border-glass bg-white/70 p-6">
               <h3 className="text-2xl text-navy">Why now</h3>
               <p className="mt-3 text-lg text-ink/85">
@@ -80,8 +91,20 @@ export default function Minister() {
           </div>
 
           <div className="border border-line bg-paper-deep p-6 md:p-9">
-            <h2 className="text-3xl text-navy">Send {pastor.first} a note</h2>
-            <p className="mb-7 mt-2 text-ink/85">It goes to him directly. He will write or call you back.</p>
+            <div className="mb-7 grid grid-cols-[6.5rem_1fr] items-center gap-5 md:grid-cols-[9rem_1fr]">
+              <Image
+                src="/photos/richard-beadle.jpg"
+                alt="Richard Beadle in glasses, a dark jacket, white shirt and a bolo tie with a cross"
+                width={1200}
+                height={1600}
+                sizes="9rem"
+                className="aspect-[4/5] w-full border-4 border-white object-cover object-top shadow-[0_12px_28px_-14px_rgba(20,48,75,0.6)]"
+              />
+              <div>
+                <h2 className="text-3xl text-navy">Send {pastor.first} a note</h2>
+                <p className="mt-2 text-ink/85">It goes to him directly. He will write or call you back.</p>
+              </div>
+            </div>
             <ContactForm topic={`A note for ${pastor.first}`} button={`Send to ${pastor.first}`} messageLabel="Say hello, ask a question, or name a day for coffee" />
           </div>
         </div>

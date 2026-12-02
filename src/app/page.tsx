@@ -158,10 +158,10 @@ export default function Home() {
         <div className="wrap grid items-center gap-10 py-20 md:grid-cols-[1.1fr_1fr] md:gap-16 md:py-28">
           <div data-reveal className="border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(20,48,75,0.55)]">
             <Image
-              src="/photos/richard-beadle-and-wife.jpg"
-              alt="Richard Beadle and his wife smiling, heads together, at a table under a tin roof"
+              src="/photos/richard-beadle-and-wife-portrait.jpg"
+              alt="Richard Beadle and his wife standing together in front of a red brick wall and stained-glass windows"
               width={2000}
-              height={1500}
+              height={1557}
               sizes="(min-width: 768px) 46vw, 100vw"
               className="block h-auto w-full"
             />

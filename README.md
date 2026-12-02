@@ -78,3 +78,4 @@ Set `NEXT_PUBLIC_SITE_URL` to the real domain in Vercel. That turns off the noin
 - **Photo of Richard and his wife** (`public/photos/richard-beadle-and-wife.jpg`), texted by Richard. It is on the home page and on Our Minister. Her name is not on the site yet: confirm how she would like to be named.
 - **Family photo: not on the site.** Richard sent one with their children and said he was not sure his wife would want it posted. Add it only after he says yes.
 - **Facebook.** Their current page is https://www.facebook.com/profile.php?id=61582798691010. It can only be seen when logged in, so no photos were taken from it.
+- **Two more photos from Richard** (2 December): `richard-beadle-and-wife-portrait.jpg` (the two of them in front of a brick wall and stained glass; main photo on the home page and Our Minister) and `richard-beadle.jpg` (Richard alone, beside the note form). The earlier restaurant photo sits lower on Our Minister.
