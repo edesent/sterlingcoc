@@ -105,8 +105,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           data-greeting={chat.greeting}
           defer
         />
-        {/* Demo tracking (CRM → Demo Tracking). Remove at go-live. */}
-        <script async src="https://www.elijahdesent.com/demo.js" />
       </body>
     </html>
   );
