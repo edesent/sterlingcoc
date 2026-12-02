@@ -3,7 +3,7 @@
 Website concept for the Sterling City Church of Christ, 901 5th Street, Sterling City, TX 76951. Minister: Richard Beadle.
 Requested through the Small Church Grant (December 2026). He asked for the “Centennial Celebration for 2027, sermon archives, online giving”, and for ways for the community to connect with him and his family as the new minister.
 
-Live site: https://sterlingcitycoc.org
+Live site: https://www.sterlingcitycoc.org
 
 ## Read this before editing (for people and AI assistants)
 

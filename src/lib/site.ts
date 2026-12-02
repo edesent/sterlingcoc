@@ -8,7 +8,7 @@
  * (EIN 75-1737005) and the city's history page at sterlingcitytexas.com.
  */
 
-export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sterlingcitycoc.org";
+export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.sterlingcitycoc.org";
 
 /**
  * Preview hosts stay out of search. Once NEXT_PUBLIC_SITE_URL is set to the
