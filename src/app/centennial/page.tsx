@@ -1,0 +1,122 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import FaithWindow from "@/components/FaithWindow";
+import { FamilyForm } from "@/components/Forms";
+import Hundred from "@/components/Hundred";
+import { centennialStatus } from "@/lib/centennial";
+import { fmtDay } from "@/lib/schedule";
+import { centennial, months, servingPlaces } from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: "100 Years",
+  description: "In 2027 the Sterling City Church of Christ marks one hundred years on this corner with ten months of serving Sterling City, ending on Centennial Sunday, October 31, 2027.",
+};
+
+export default function Centennial() {
+  const status = centennialStatus();
+  const serviceDay = fmtDay(centennial.serviceDate, { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+  const over = status.daysToService < 0;
+
+  return (
+    <>
+      <section className="border-b border-line bg-paper-deep">
+        <div className="wrap grid items-center gap-8 py-14 md:grid-cols-[1.1fr_1fr] md:py-20">
+          <div>
+            <p className="label text-brick-deep">
+              <span className="time">1927</span> to <span className="time">2027</span> · {centennial.theme}
+            </p>
+            <h1 className="mt-3 text-[2.7rem] text-navy md:text-6xl">A century here. A year of giving it away.</h1>
+            <p className="mt-5 max-w-xl text-xl text-ink/85">
+              We could mark one hundred years with a single afternoon. Instead we are taking ten months, January to
+              October, to celebrate and honor the past, plan for the future, and serve the town that has been our home.
+            </p>
+          </div>
+          <Hundred id="glass-centennial" className="w-full max-w-[32rem] md:justify-self-end" />
+        </div>
+      </section>
+
+      <section>
+        <div className="wrap py-16 md:py-24">
+          <div className="max-w-3xl">
+            <h2 className="text-4xl text-navy md:text-5xl">The year, pane by pane</h2>
+            <p className="mt-4 text-lg text-ink/85">
+              The window has ten panes, one for each month. Each lights as its month begins. Choose a pane to see what
+              that month holds.
+            </p>
+          </div>
+          <div className="mt-12">
+            <FaithWindow months={months} phase={status.phase} lit={status.lit} current={status.current} />
+          </div>
+        </div>
+      </section>
+
+      <section className="border-y border-line bg-paper-deep">
+        <div className="wrap grid gap-12 py-16 md:grid-cols-3 md:py-20">
+          {servingPlaces.map((place, i) => (
+            <div key={place} data-reveal={i}>
+              <p className="label text-brick-deep">Serving</p>
+              <h3 className="mt-2 text-3xl capitalize text-navy">{place.replace(/^the /, "The ")}</h3>
+              <p className="mt-3 text-ink/85">
+                {i === 0 && "Our teachers, coaches and students carry a lot. Through the year we will be looking for practical ways to lighten it."}
+                {i === 1 && "A visit and a familiar hymn matter more than most people know. We will be there regularly, not once."}
+                {i === 2 && "The people who built this town are still here. We want to spend time with them, and to listen."}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="bg-navy text-white">
+        <div className="wrap grid gap-12 py-16 md:py-24 lg:grid-cols-2 lg:gap-20">
+          <div data-reveal>
+            <h2 className="text-4xl md:text-5xl">One hundred families</h2>
+            <p className="mt-5 max-w-xl text-xl text-white/85">
+              Alongside the months of outreach, we want to find one hundred families we can serve in different ways,
+              each according to what they need. Our neighbors of every background are who we have in mind.
+            </p>
+            <p className="mt-6 flex items-baseline gap-3 border-t border-white/20 pt-5">
+              <span className="time text-4xl font-semibold text-glass-light">{centennial.familiesServed}</span>
+              <span className="text-white/80">
+                of <span className="time">{centennial.familiesGoal}</span> families served
+                {status.phase === "before" ? ". We begin in January." : " so far."}
+              </span>
+            </p>
+          </div>
+          <div className="bg-white/[0.07] p-6 md:p-9" data-reveal="1">
+            <h3 className="text-2xl md:text-3xl">Know a family we could serve?</h3>
+            <p className="mb-6 mt-2 text-white/80">A ride, a repair, groceries, a visit. Tell us and we will take it from there.</p>
+            <FamilyForm />
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div className="wrap grid gap-10 py-16 md:grid-cols-[1fr_1.2fr] md:gap-16 md:py-24">
+          <div data-reveal>
+            <p className="label text-brick-deep">The day itself</p>
+            <h2 className="mt-3 text-4xl text-navy md:text-6xl">Centennial Sunday</h2>
+          </div>
+          <div data-reveal="1">
+            <p className="time text-2xl font-semibold text-navy">{serviceDay}</p>
+            {!over && status.daysToService > 0 && (
+              <p className="mt-1 text-muted">
+                <span className="time">{status.daysToService}</span> days from today
+              </p>
+            )}
+            <p className="mt-5 text-lg text-ink/85">
+              On the last Sunday in October the year comes home. We will worship together, remember the people who kept
+              this congregation going for a hundred years, and thank God for what comes next. If you ever worshiped
+              here, or your parents or grandparents did, this day is yours too.
+            </p>
+            <p className="mt-4 text-lg text-ink/85">
+              Do you have photographs, bulletins or stories from the church’s earlier years? We would love to see them.
+            </p>
+            <Link href="/contact" className="btn btn-navy mt-7">
+              Share a memory
+            </Link>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
