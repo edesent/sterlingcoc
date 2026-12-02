@@ -39,7 +39,8 @@ export const church = {
   phoneB64: "MzI1Mzc4NjU5MQ==",
   mapsUrl: "https://www.google.com/maps/search/?api=1&query=Church+of+Christ+901+5th+St+Sterling+City+TX+76951",
   mapsEmbed: "https://www.google.com/maps?q=901+5th+St,+Sterling+City,+TX+76951&z=16&output=embed",
-  facebook: "https://www.facebook.com/people/Sterling-City-Church-of-Christ/100080045332960/",
+  /** Their current page (Richard, December 2026). The older page, id 100080045332960, is no longer used. */
+  facebook: "https://www.facebook.com/profile.php?id=61582798691010",
   youtube: "",
 };
 

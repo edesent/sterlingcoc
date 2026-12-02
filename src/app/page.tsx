@@ -155,13 +155,21 @@ export default function Home() {
 
       {/* ───────── The new minister ───────── */}
       <section className="bg-paper-deep">
-        <div className="wrap grid gap-10 py-20 md:grid-cols-[1fr_1.1fr] md:gap-16 md:py-28">
-          <div data-reveal>
-            <p className="label text-brick-deep">Our new {pastor.title.toLowerCase()}</p>
-            <h2 className="mt-3 text-[2.5rem] text-navy md:text-6xl">Meet {pastor.name}.</h2>
+        <div className="wrap grid items-center gap-10 py-20 md:grid-cols-[1.1fr_1fr] md:gap-16 md:py-28">
+          <div data-reveal className="border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(20,48,75,0.55)]">
+            <Image
+              src="/photos/richard-beadle-and-wife.jpg"
+              alt="Richard Beadle and his wife smiling, heads together, at a table under a tin roof"
+              width={2000}
+              height={1500}
+              sizes="(min-width: 768px) 46vw, 100vw"
+              className="block h-auto w-full"
+            />
           </div>
           <div data-reveal="1">
-            <p className="text-xl text-ink/85">
+            <p className="label text-brick-deep">Our new {pastor.title.toLowerCase()}</p>
+            <h2 className="mt-3 text-[2.5rem] text-navy md:text-6xl">Meet {pastor.name}.</h2>
+            <p className="mt-6 text-xl text-ink/85">
               {pastor.first} and his family are new to Sterling City, and they would rather meet you than wait to be
               introduced. Stop by on a Sunday, call the church, or send him a note. He will write back.
             </p>

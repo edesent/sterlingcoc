@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { ContactForm } from "@/components/Forms";
 import PageHead from "@/components/PageHead";
 import Phone from "@/components/Phone";
@@ -22,6 +23,20 @@ export default function Minister() {
       <section>
         <div className="wrap grid gap-14 py-16 md:grid-cols-[1fr_1.05fr] md:gap-20 md:py-24">
           <div>
+            <figure className="mb-12">
+              <div className="border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(20,48,75,0.55)]">
+                <Image
+                  src="/photos/richard-beadle-and-wife.jpg"
+                  alt="Richard Beadle and his wife smiling, heads together, at a table under a tin roof"
+                  width={2000}
+                  height={1500}
+                  sizes="(min-width: 768px) 44vw, 100vw"
+                  className="block h-auto w-full"
+                  priority
+                />
+              </div>
+              <figcaption className="mt-3 text-base text-muted">{pastor.first} and his wife.</figcaption>
+            </figure>
             <h2 className="text-4xl text-navy">Three easy ways to meet the Beadles</h2>
             <ol className="mt-8 space-y-8">
               <li className="grid grid-cols-[3rem_1fr] gap-4">

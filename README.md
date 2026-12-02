@@ -71,3 +71,10 @@ Facts from a single source, conflicts, and blanks. Ask before going live.
 ## Going live
 
 Set `NEXT_PUBLIC_SITE_URL` to the real domain in Vercel. That turns off the noindex robots rule and fixes canonicals and JSON-LD in one move. **Delete the two demo-tracking lines in `src/app/layout.tsx`** (the comment and the `demo.js` script) when the church pays or goes live.
+
+## Added 2 December 2026
+
+- **Live chat.** The bubble on every page is set up in `src/lib/site.ts` (`chat`). During the demo, messages reach Eli. When the church has its own Slack, the chat is pointed there.
+- **Photo of Richard and his wife** (`public/photos/richard-beadle-and-wife.jpg`), texted by Richard. It is on the home page and on Our Minister. Her name is not on the site yet: confirm how she would like to be named.
+- **Family photo: not on the site.** Richard sent one with their children and said he was not sure his wife would want it posted. Add it only after he says yes.
+- **Facebook.** Their current page is https://www.facebook.com/profile.php?id=61582798691010. It can only be seen when logged in, so no photos were taken from it.
