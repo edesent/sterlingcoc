@@ -23,11 +23,12 @@ export default function Header() {
       <header className="sticky top-0 z-40 border-b border-line bg-paper">
         <div className="wrap flex h-[4.5rem] items-center justify-between gap-4 lg:h-20">
           <Link href="/" className="flex items-center gap-3 text-navy" aria-label="Sterling City Church of Christ, home">
-            <Logo className="h-11 w-auto shrink-0 text-ink lg:h-12" title="" />
-            <span className="font-sans text-[1.05rem] font-semibold leading-[1.1] tracking-tight lg:text-[1.2rem]">
-              Sterling City
-              <br />
-              Church of Christ
+            <Logo className="h-12 w-auto shrink-0 lg:h-14" title="" />
+            <span className="leading-none">
+              <span className="block font-display text-[1.4rem] font-bold tracking-tight lg:text-[1.65rem]">Sterling City</span>
+              <span className="mt-1 block font-label text-[0.68rem] font-semibold uppercase tracking-[0.22em] lg:text-[0.76rem]">
+                Church of Christ
+              </span>
             </span>
           </Link>
 

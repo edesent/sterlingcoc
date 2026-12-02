@@ -1,16 +1,17 @@
 @import "tailwindcss";
 
 /*
- * Colours come from the church itself: the navy of their wordmark, the tan
+ * Colours come from the church itself: the deep green of their tree logo, the tan
  * brick and bronze roof of the building, and the green and blue glass of the
  * tall sanctuary window.
  */
 :root {
   --paper: #f7f1e5;
   --paper-deep: #efe5d2;
-  --ink: #16283a;
-  --navy: #14304b;
-  --navy-deep: #0c1f33;
+  --ink: #14271d;
+  /* Named navy from the first draft; the value is now the green of their logo. */
+  --navy: #114328;
+  --navy-deep: #0a2b1a;
   --brick: #b9692f;
   --brick-deep: #8f4a1c;
   --bronze: #4f372b;
@@ -167,7 +168,7 @@ h3 {
 
   /* Type over the hero photograph: a wash is not enough on its own. */
   .on-photo {
-    text-shadow: 0 2px 22px rgba(8, 20, 34, 0.75), 0 1px 3px rgba(8, 20, 34, 0.7);
+    text-shadow: 0 2px 22px rgba(5, 22, 13, 0.75), 0 1px 3px rgba(5, 22, 13, 0.7);
   }
 
   /* The window. Unlit panes are pale; lit panes carry the glass colours. */

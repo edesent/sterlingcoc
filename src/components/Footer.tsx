@@ -9,14 +9,7 @@ export default function Footer() {
     <footer className="bg-navy-deep text-white">
       <div className="wrap grid gap-12 py-16 md:grid-cols-[1.3fr_1fr_1fr]">
         <div>
-          <div className="flex items-center gap-4">
-            <Logo className="h-16 w-auto text-white" gap="var(--navy-deep)" title="" />
-            <p className="text-xl font-semibold leading-tight">
-              Sterling City
-              <br />
-              Church of Christ
-            </p>
-          </div>
+          <Logo kind="full" tone="white" className="h-auto w-52" />
           <p className="mt-6 max-w-sm font-display text-xl italic text-white/85">“{church.welcome}”</p>
         </div>
 

@@ -28,7 +28,7 @@ export default function Home() {
             sizes="100vw"
             className="object-cover object-[52%_38%] md:object-[60%_30%]"
           />
-          <div className="absolute inset-0 hidden bg-[linear-gradient(90deg,rgba(9,24,40,0.94)_0%,rgba(9,24,40,0.82)_30%,rgba(9,24,40,0.28)_58%,rgba(9,24,40,0)_78%)] md:block" />
+          <div className="absolute inset-0 hidden bg-[linear-gradient(90deg,rgba(7,30,18,0.94)_0%,rgba(7,30,18,0.82)_30%,rgba(7,30,18,0.28)_58%,rgba(7,30,18,0)_78%)] md:block" />
           <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-navy-deep to-transparent md:hidden" />
         </div>
 
@@ -155,15 +155,15 @@ export default function Home() {
 
       {/* ───────── The new minister ───────── */}
       <section className="bg-paper-deep">
-        <div className="wrap grid items-center gap-10 py-20 md:grid-cols-[1.1fr_1fr] md:gap-16 md:py-28">
-          <div data-reveal className="border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(20,48,75,0.55)]">
+        <div className="wrap grid items-center gap-10 py-20 md:grid-cols-[0.85fr_1fr] md:gap-16 md:py-28">
+          <div data-reveal className="border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(10,43,26,0.55)]">
             <Image
-              src="/photos/richard-beadle-and-wife-portrait.jpg"
-              alt="Richard Beadle and his wife standing together in front of a red brick wall and stained-glass windows"
-              width={2000}
-              height={1557}
-              sizes="(min-width: 768px) 46vw, 100vw"
-              className="block h-auto w-full"
+              src="/photos/beadles-sterling-county-line.jpg"
+              alt="Richard Beadle and his wife in sunglasses, smiling beside the green Sterling County Line road sign"
+              width={1500}
+              height={2000}
+              sizes="(min-width: 768px) 40vw, 100vw"
+              className="block aspect-[4/5] w-full object-cover object-top"
             />
           </div>
           <div data-reveal="1">

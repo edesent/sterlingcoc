@@ -24,7 +24,7 @@ export default function Minister() {
         <div className="wrap grid gap-14 py-16 md:grid-cols-[1fr_1.05fr] md:gap-20 md:py-24">
           <div>
             <figure className="mb-12">
-              <div className="border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(20,48,75,0.55)]">
+              <div className="border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(10,43,26,0.55)]">
                 <Image
                   src="/photos/richard-beadle-and-wife-portrait.jpg"
                   alt="Richard Beadle and his wife standing together in front of a red brick wall and stained-glass windows"
@@ -70,16 +70,17 @@ export default function Minister() {
               </li>
             </ol>
 
-            <div className="mt-12 border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(20,48,75,0.55)]">
+            <div className="mt-12 border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(10,43,26,0.55)]">
               <Image
-                src="/photos/richard-beadle-and-wife.jpg"
-                alt="Richard Beadle and his wife smiling, heads together, at a table under a tin roof"
+                src="/photos/beadle-family-overlook.jpg"
+                alt="The Beadle family, Richard, his wife and their three children, smiling together on a hilltop under a cloudy sky"
                 width={2000}
                 height={1500}
                 sizes="(min-width: 768px) 44vw, 100vw"
                 className="block h-auto w-full"
               />
             </div>
+            <p className="mt-3 text-base text-muted">The Beadle family.</p>
 
             <div className="mt-12 border-l-4 border-glass bg-white/70 p-6">
               <h3 className="text-2xl text-navy">Why now</h3>
@@ -95,10 +96,10 @@ export default function Minister() {
               <Image
                 src="/photos/richard-beadle.jpg"
                 alt="Richard Beadle in glasses, a dark jacket, white shirt and a bolo tie with a cross"
-                width={1200}
-                height={1600}
+                width={1500}
+                height={2000}
                 sizes="9rem"
-                className="aspect-[4/5] w-full border-4 border-white object-cover object-top shadow-[0_12px_28px_-14px_rgba(20,48,75,0.6)]"
+                className="aspect-[4/5] w-full border-4 border-white object-cover object-top shadow-[0_12px_28px_-14px_rgba(10,43,26,0.6)]"
               />
               <div>
                 <h2 className="text-3xl text-navy">Send {pastor.first} a note</h2>
@@ -106,6 +107,32 @@ export default function Minister() {
               </div>
             </div>
             <ContactForm topic={`A note for ${pastor.first}`} button={`Send to ${pastor.first}`} messageLabel="Say hello, ask a question, or name a day for coffee" />
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-paper-deep">
+        <div className="wrap py-16 md:py-24">
+          <h2 className="text-4xl text-navy md:text-5xl">New to Sterling County, and glad to be here.</h2>
+          <div className="mt-10 grid gap-5 sm:grid-cols-3">
+            {[
+              {
+                src: "/photos/beadles-sterling-county-line.jpg",
+                alt: "Richard Beadle and his wife in sunglasses, smiling beside the green Sterling County Line road sign",
+              },
+              {
+                src: "/photos/beadle-family-brick-wall.jpg",
+                alt: "The Beadle family sitting along a red brick wall below stained-glass windows",
+              },
+              {
+                src: "/photos/richard-and-wife-hillside.jpg",
+                alt: "Richard Beadle and his wife, cheek to cheek, on a green hillside",
+              },
+            ].map((ph) => (
+              <div key={ph.src} className="border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(10,43,26,0.55)]">
+                <Image src={ph.src} alt={ph.alt} width={1500} height={2000} sizes="(min-width: 640px) 30vw, 100vw" className="block aspect-[3/4] w-full object-cover" />
+              </div>
+            ))}
           </div>
         </div>
       </section>

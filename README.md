@@ -76,6 +76,7 @@ Set `NEXT_PUBLIC_SITE_URL` to the real domain in Vercel. That turns off the noin
 
 - **Live chat.** The bubble on every page is set up in `src/lib/site.ts` (`chat`). During the demo, messages reach Eli. When the church has its own Slack, the chat is pointed there.
 - **Photo of Richard and his wife** (`public/photos/richard-beadle-and-wife.jpg`), texted by Richard. It is on the home page and on Our Minister. Her name is not on the site yet: confirm how she would like to be named.
-- **Family photo: not on the site.** Richard sent one with their children and said he was not sure his wife would want it posted. Add it only after he says yes.
 - **Facebook.** Their current page is https://www.facebook.com/profile.php?id=61582798691010. It can only be seen when logged in, so no photos were taken from it.
 - **Two more photos from Richard** (2 December): `richard-beadle-and-wife-portrait.jpg` (the two of them in front of a brick wall and stained glass; main photo on the home page and Our Minister) and `richard-beadle.jpg` (Richard alone, beside the note form). The earlier restaurant photo sits lower on Our Minister.
+- **New logo and colour** (2 December): Richard sent the church's new tree logo. It replaced the woven cross in the header and footer (`public/logo/`, `src/components/Logo.tsx`), and the site's dark blue became the logo's green (`--navy` in `src/app/globals.css` keeps its old name but holds the green).
+- **Family photos** (2 December): Richard sent ten photos and wrote that they are "wife approved". The family is now on Our Minister and the Sterling County Line photo is on the home page. The earlier restaurant photo was removed. Names of his wife and children are still not on the site.

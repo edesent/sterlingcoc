@@ -13,7 +13,7 @@ export default function Hundred({ id, className = "" }: { id: string; className?
           {rows.map((p, r) => (
             <g key={r} transform={`translate(${-p.x} ${-p.y + r * h})`}>
               {p.pieces.map((pc, k) => (
-                <path key={k} d={pc.d} fill={pc.fill} stroke="#0c1f33" strokeWidth="1.3" />
+                <path key={k} d={pc.d} fill={pc.fill} stroke="#0a2b1a" strokeWidth="1.3" />
               ))}
             </g>
           ))}
@@ -27,7 +27,7 @@ export default function Hundred({ id, className = "" }: { id: string; className?
         fontWeight={900}
         letterSpacing="-6"
         fill={`url(#${id})`}
-        stroke="#0c1f33"
+        stroke="#0a2b1a"
         strokeWidth="2.5"
         style={{ fontFamily: "var(--font-display)" }}
       >

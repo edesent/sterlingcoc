@@ -226,7 +226,7 @@ export const nav: { href: string; label: string; short: string }[] = [
 export const chat = {
   origin: "https://slackwebsitechat.vercel.app",
   apiKey: "wbc_3b06846bdf7c8157ffa219ae7ada1e87cbc8a467ca946d94",
-  brandColor: "#14304b",
+  brandColor: "#114328",
   accentColor: "#b9692f",
   greeting:
     "Welcome to Sterling City Church of Christ. Ask us about Sunday, the centennial year, or anything else, and someone from the church will answer you here.",
