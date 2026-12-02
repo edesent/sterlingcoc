@@ -3,7 +3,7 @@ import Link from "next/link";
 import PageHead from "@/components/PageHead";
 import SermonList from "@/components/SermonList";
 import { addDays, fmtDay, nowInChurch, weekday } from "@/lib/schedule";
-import { centennial, pastor, sermons } from "@/lib/site";
+import { centennial, church, pastor, sermons } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Sermons",
@@ -101,6 +101,15 @@ export default function Sermons() {
                 </p>
               </div>
             </div>
+          )}
+          {church.youtube && sorted.length > 0 && (
+            <p className="mt-10 text-lg">
+              Earlier lessons are on{" "}
+              <a href={church.youtube} target="_blank" rel="noopener" className="font-semibold text-brick-deep underline underline-offset-4">
+                our YouTube channel
+              </a>
+              .
+            </p>
           )}
           <p className="mt-14 text-lg">
             Rather hear it in person?{" "}

@@ -159,7 +159,7 @@ export default function Home() {
           <div data-reveal className="border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(10,43,26,0.55)]">
             <Image
               src="/photos/beadles-sterling-county-line.jpg"
-              alt="Richard Beadle and his wife in sunglasses, smiling beside the green Sterling County Line road sign"
+              alt="Richard and Hannah Beadle in sunglasses, smiling beside the green Sterling County Line road sign"
               width={1500}
               height={2000}
               sizes="(min-width: 768px) 40vw, 100vw"
@@ -191,6 +191,9 @@ export default function Home() {
             In November 2026, <span className="time">120</span> people came to the community Thanksgiving service here,
             with four other denominations taking part. That is the kind of year we are praying for.
           </p>
+          <Link href="/sermons" className="btn btn-ghost mt-7">
+            Watch the Thanksgiving service
+          </Link>
         </div>
       </section>
 

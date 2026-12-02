@@ -38,7 +38,7 @@ export default function SermonList({ sermons }: { sermons: Sermon[] }) {
                     {s.speaker && <> · {s.speaker}</>}
                   </span>
                 </span>
-                <span className="label text-brick-deep">{open === id ? "Close" : "Listen"}</span>
+                <span className="label text-brick-deep">{open === id ? "Close" : s.youtubeId ? "Watch" : "Listen"}</span>
               </button>
               {open === id && (
                 <div className="mt-4">

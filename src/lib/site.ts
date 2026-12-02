@@ -41,12 +41,18 @@ export const church = {
   mapsEmbed: "https://www.google.com/maps?q=901+5th+St,+Sterling+City,+TX+76951&z=16&output=embed",
   /** Their current page (Richard, December 2026). The older page, id 100080045332960, is no longer used. */
   facebook: "https://www.facebook.com/profile.php?id=61582798691010",
-  youtube: "",
+  /** The church's own channel, where the Sunday sermons are posted. */
+  youtube: "https://www.youtube.com/@SterlingCityChurchOfChristTX",
 };
 
 export const pastor = {
   name: "Richard Beadle",
   first: "Richard",
+  /** His wife, as named on his own ministry page. */
+  wife: "Hannah",
+  /** His own blog and YouTube channel (articles, poetry, Mission Mornings). */
+  blog: "https://richardbeadle992218412.wordpress.com/",
+  channel: "https://www.youtube.com/@theBeadlesMinistry",
   /** He signs himself Pastor; Churches of Christ often say minister or preacher. Change it here. */
   title: "Minister",
   styled: "",
@@ -162,7 +168,21 @@ export type Sermon = {
   audioUrl?: string;
 };
 
-export const sermons: Sermon[] = [];
+export const sermons: Sermon[] = [
+  {
+    date: "2026-11-29",
+    title: "The Wisdom of a Spirit-Led Family",
+    text: "Ephesians 5:22 to 6:4",
+    speaker: "Richard Beadle",
+    youtubeId: "7pbw1cBadn8",
+  },
+  {
+    date: "2026-11-22",
+    title: "Community Thanksgiving Service",
+    text: "Hosted by the Sterling City Church of Christ",
+    youtubeId: "vxvruEO9Ygg",
+  },
+];
 
 /**
  * Special events. Give each one a start date and an `endsOn` date; it drops
