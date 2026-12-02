@@ -20,7 +20,7 @@ const places = [
     src: "/photos/sterling-county-courthouse.webp",
     alt: "Sterling County Courthouse in Sterling City, Texas",
     title: "The heart of Sterling County",
-    body: "The courthouse stands near the center of town, a familiar landmark in a community shaped by ranching, oil, school life and long family histories.",
+    body: "The courthouse stands near the center of town, a familiar landmark in a community shaped by ranching, oil, school life and long family histories.",    credit: "Photograph by Billy Hathorn, Wikimedia Commons, CC BY 3.0.",
   },
   {
     src: "/photos/sterling-community-gathering.webp",
@@ -75,6 +75,7 @@ export default function SterlingCityPage() {
               <div className="p-7">
                 <h2 className="text-2xl text-navy">{place.title}</h2>
                 <p className="mt-4 text-ink/80">{place.body}</p>
+                {"credit" in place && <p className="mt-4 text-sm text-muted">{place.credit}</p>}
               </div>
             </article>
           ))}
