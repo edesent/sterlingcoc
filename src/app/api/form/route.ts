@@ -1,6 +1,6 @@
 import { createHmac, randomBytes, timingSafeEqual } from "crypto";
 import { NextResponse } from "next/server";
-import { church } from "@/lib/site";
+import { chat, church } from "@/lib/site";
 
 /**
  * One endpoint for every form on the site: prayer requests, contact, and the
@@ -8,9 +8,10 @@ import { church } from "@/lib/site";
  * Add a kind (e.g. "pantry", "ride") by writing another *Message() function
  * below and a branch in POST.
  *
- * Messages go to FORM_WEBHOOK_URL — a Slack (or Teams) incoming webhook — so
- * they reach the pastor's phone in seconds. Until that is set the endpoint
- * answers 503 and the form honestly tells people to call the church.
+ * Messages go to the church's Slack channel through the live-chat service
+ * (the same one the chat bubble uses; see `chat` in lib/site.ts), so they
+ * reach the minister's phone in seconds. If FORM_WEBHOOK_URL is set (a Slack
+ * or Teams incoming webhook) they go there instead.
  *
  * Spam defences: a signed load-time token (GET) that must be at least 3
  * seconds old, a honeypot field, a per-IP rate limit, an allowlist of fields,
@@ -172,23 +173,31 @@ export async function POST(request: Request) {
   if ("error" in built) return NextResponse.json({ error: built.error }, { status: 400 });
 
   const webhook = process.env.FORM_WEBHOOK_URL;
-  if (!webhook) {
-    return NextResponse.json(
-      {
-        error:
-          "Our online form isn’t connected yet. Please call the church — we’d love to hear from you.",
-      },
-      { status: 503 },
-    );
-  }
-
   try {
-    const res = await fetch(webhook, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ text: built.text }),
-    });
-    if (!res.ok) throw new Error(String(res.status));
+    if (webhook) {
+      const res = await fetch(webhook, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ text: built.text }),
+      });
+      if (!res.ok) throw new Error(String(res.status));
+    } else {
+      // The chat service wants a subject, a name, a contact and the message.
+      const [head, ...rest] = built.text.split("\n");
+      const contact = clean(body.contact, 120) || [clean(body.email, 120), clean(body.phone, 40)].filter(Boolean).join(" · ");
+      const res = await fetch(`${chat.origin}/api/chat/contact-form`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "x-forwarded-for": ip },
+        body: JSON.stringify({
+          apiKey: chat.apiKey,
+          subject: head.replace(/\*/g, "").replace(` — ${church.short} website`, "").trim(),
+          name: clean(body.name, 80) || "Name not given",
+          contact: contact || "No contact given",
+          message: rest.filter((l) => !/^\*(Name|Contact|From|Email|Phone):\*/.test(l)).join("\n").trim() || "(no message)",
+        }),
+      });
+      if (!res.ok) throw new Error(String(res.status));
+    }
   } catch {
     return NextResponse.json(
       { error: "We couldn’t send that just now. Please call the church instead." },
