@@ -241,8 +241,8 @@ export const nav: { href: string; label: string; short: string }[] = [
  * message opens a thread in Slack, and a reply typed in Slack shows up in
  * their chat. The key can only post into this site's channel and cannot read
  * anything, so it is safe to keep here. Chat site id
- * 169fe7d9-6290-4d8d-9ddc-51f81f1110bd. During the demo it reaches Eli; once
- * the church has its own Slack it is pointed there.
+ * 169fe7d9-6290-4d8d-9ddc-51f81f1110bd. Chats and every website form arrive
+ * in the church's Slack channel, #sterlingcitycoc, and Richard is notified.
  */
 export const chat = {
   origin: "https://slackwebsitechat.vercel.app",
