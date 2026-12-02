@@ -209,6 +209,7 @@ export const nav: { href: string; label: string; short: string }[] = [
   { href: "/centennial", label: "100 Years", short: "100 Years" },
   { href: "/visit", label: "Visit", short: "Visit" },
   { href: "/about", label: "Our Story", short: "Story" },
+  { href: "/sterling-city", label: "Sterling City", short: "Sterling City" },
   { href: "/minister", label: "Our Minister", short: "Minister" },
   { href: "/sermons", label: "Sermons", short: "Sermons" },
   { href: "/give", label: "Give", short: "Give" },

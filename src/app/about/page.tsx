@@ -51,18 +51,35 @@ export default function About() {
             <h2 className="text-4xl text-navy">Who we are</h2>
             <p className="mt-6 font-display text-2xl font-semibold italic text-navy">“{church.welcome}”</p>
             <p className="mt-6">
-              That is the plainest way to say what we are for: to honor God in how we worship and live, and to love
-              the people of Sterling City as our neighbors. Whoever you are, you are welcome here.
+              At Sterling City Church of Christ, we are a family of believers seeking to honor God in the way we
+              worship, the way we live, and the way we love others.
             </p>
             <p>
-              We are a small congregation in a small town, and we like it that way. People here know each other’s
-              names, notice when someone is missing, and show up when life gets hard. Our Thanksgiving
-              gathering each November is open to the whole community, whatever church you call home.
+              We are a small congregation with deep roots in the Sterling City community. We value the blessings of
+              small-town life — knowing one another, sharing in each other’s joys, walking alongside one another
+              through life’s challenges, and caring for our neighbors.
             </p>
             <p>
-              We try to be simply Christians. The Bible is our guide, we worship in the plain way the first churches
-              did, and each congregation of the Churches of Christ governs itself.
+              We believe that following Jesus is a lifelong journey of faith, discovery, growth and transformation.
+              We are not a community of people who have everything figured out, but a community committed to growing
+              together, becoming more like Jesus, and helping one another along the way.
             </p>
+            <p>
+              As a congregation within the Churches of Christ, we value our heritage of seeking to be simply
+              Christians, with the Bible as our guide for faith, worship and daily living. We are an independent,
+              locally governed congregation seeking to live out the faith, love and unity we see in the New Testament
+              church.
+            </p>
+            <p>
+              As we approach a century of worship and service at our present location in Sterling City, we are
+              grateful for the faithfulness of those who have gone before us. We look forward with faith and
+              expectation to what God can continue to accomplish in us and through us, for generations to come.
+            </p>
+            <p>
+              Whether you have been following Jesus for many years, are rediscovering your faith, or are simply
+              beginning to explore who God is, there is a place for you to join us on this journey.
+            </p>
+            <p className="font-display text-2xl font-semibold italic text-navy">You are welcome here.</p>
             <p>
               {pastor.name} recently came to us as our {pastor.title.toLowerCase()}.{" "}
               <Link href="/minister" className="font-semibold text-brick-deep underline underline-offset-4">
