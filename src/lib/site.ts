@@ -29,8 +29,8 @@ export const church = {
   state: "Texas",
   zip: "76951",
   poBox: "PO Box 606",
-  /** Their own words, with their own capitals, from the church banner. */
-  welcome: "Equipping The Saved And Seeking The Lost",
+  /** Their tag line, in Richard's words and capitals (December 2026). It replaced the older banner line. */
+  welcome: "We exist to Honor God, and Love Our Neighbors. You are welcome here!",
   /**
    * The church phone, base64'd so it never sits in the HTML for scrapers:
    * `printf 3255550100 | base64`. Rendered by components/Phone.tsx.
@@ -105,7 +105,7 @@ export const services: Service[] = [
 export const centennial = {
   since: 1927,
   year: 2027,
-  theme: "Faith",
+  theme: "Faithful and Faith-Filled",
   /** The last Sunday in October 2027. */
   serviceDate: "2027-10-31",
   familiesGoal: 100,

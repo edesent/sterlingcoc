@@ -51,9 +51,8 @@ export default function About() {
             <h2 className="text-4xl text-navy">Who we are</h2>
             <p className="mt-6 font-display text-2xl font-semibold italic text-navy">“{church.welcome}”</p>
             <p className="mt-6">
-              That line is on our banner, and it is the plainest way to say what we are for. We
-              want the people who already follow Jesus to grow up in him, and we want the people who do not know him
-              yet to meet him.
+              That is the plainest way to say what we are for: to honor God in how we worship and live, and to love
+              the people of Sterling City as our neighbors. Whoever you are, you are welcome here.
             </p>
             <p>
               We are a small congregation in a small town, and we like it that way. People here know each other’s
