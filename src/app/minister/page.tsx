@@ -9,6 +9,7 @@ import { pastor, services } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Our Minister",
+  alternates: { canonical: "/minister" },
   description: "Richard Beadle is the new minister of the Sterling City Church of Christ. He and his family would like to meet you.",
 };
 
