@@ -5,6 +5,7 @@ import PageHead from "@/components/PageHead";
 
 export const metadata: Metadata = {
   title: "About Sterling City",
+  alternates: { canonical: "/sterling-city" },
   description:
     "Meet Sterling City, Texas — the small West Texas community Sterling City Church of Christ has served for generations.",
 };
