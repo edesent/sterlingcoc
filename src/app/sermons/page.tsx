@@ -7,6 +7,7 @@ import { centennial, church, pastor, sermons } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Sermons",
+  alternates: { canonical: "/sermons" },
   description: "The sermon archive of the Sterling City Church of Christ. Listen again, catch up on a Sunday you missed, or share a lesson.",
 };
 
