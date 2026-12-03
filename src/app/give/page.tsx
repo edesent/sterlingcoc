@@ -5,6 +5,7 @@ import { centennial, church, giving } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Give",
+  alternates: { canonical: "/give" },
   description: "Ways to give to the Sterling City Church of Christ: in person on Sunday, by mail to PO Box 606, and online.",
 };
 
