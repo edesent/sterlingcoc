@@ -5,6 +5,7 @@ import { centennial, church, pastor } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Our Story",
+  alternates: { canonical: "/about" },
   description: "The Church of Christ was organized in Sterling City in 1899. In 2027 the congregation marks one hundred years on its corner at 5th Street.",
 };
 
