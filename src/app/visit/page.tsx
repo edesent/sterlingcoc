@@ -8,6 +8,7 @@ import { church, pastor, services } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Visit",
+  alternates: { canonical: "/visit" },
   description: "Sunday Bible class at 10:00 am, worship at 11:00 am, Wednesday Bible study at 6:30 pm. 901 5th Street, Sterling City, Texas.",
 };
 
