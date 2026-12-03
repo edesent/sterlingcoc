@@ -6,6 +6,7 @@ import { church } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact",
+  alternates: { canonical: "/contact" },
   description: "Contact the Sterling City Church of Christ, send a prayer request, or share a memory for the centennial.",
 };
 
