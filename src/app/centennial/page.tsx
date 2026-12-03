@@ -9,6 +9,7 @@ import { centennial, months, servingPlaces } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "100 Years",
+  alternates: { canonical: "/centennial" },
   description: "In 2027 the Sterling City Church of Christ marks one hundred years on this corner with ten months of serving Sterling City, ending on Centennial Sunday, October 31, 2027.",
 };
 
