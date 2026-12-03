@@ -41,8 +41,8 @@ const description =
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  /** Each page names its own address on the church's domain, so www and the old preview address are not indexed as copies. */
-  alternates: { canonical: "./" },
+  alternates: { canonical: "/" },
+  icons: { icon: "/logo/tree-green.png" },
   title: {
     default: `${church.name} · Sterling City, Texas`,
     template: `%s · ${church.short}`,
