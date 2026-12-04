@@ -70,6 +70,8 @@ export type Service = {
   nth?: number[];
   rule: string;
   note: string;
+  /** Recurring gathering is suspended through this date (inclusive). */
+  pausedThrough?: string;
 };
 
 export const services: Service[] = [
@@ -91,11 +93,12 @@ export const services: Service[] = [
   },
   {
     id: "wednesday",
-    name: "Wednesday Bible Study",
+    name: "Wednesday Adult Bible Study",
     dow: 3,
     time24: "18:00",
-    rule: "Every Wednesday",
-    note: "Midweek study and prayer.",
+    rule: "Every Wednesday, resuming January 2027",
+    note: "Our Wednesday Adult Bible Study will resume in January, 2027.",
+    pausedThrough: "2026-12-31",
   },
 ];
 
