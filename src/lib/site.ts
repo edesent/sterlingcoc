@@ -93,7 +93,7 @@ export const services: Service[] = [
     id: "wednesday",
     name: "Wednesday Bible Study",
     dow: 3,
-    time24: "18:30",
+    time24: "18:00",
     rule: "Every Wednesday",
     note: "Midweek study and prayer.",
   },
