@@ -30,7 +30,7 @@ export default function Visit() {
                 <li key={s.id} className="flex items-baseline justify-between gap-4 py-4">
                   <span>
                     <span className="text-lg font-semibold">{s.name}</span>
-                    <span className="block text-muted">{s.note}</span>
+                    <span className="block text-navy">{s.note}</span>
                   </span>
                   <span className="time whitespace-nowrap text-2xl font-semibold text-navy">{fmtTime(s.time24)}</span>
                 </li>
