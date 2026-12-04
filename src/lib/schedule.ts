@@ -71,7 +71,7 @@ export function servicesOn(iso: string): Entry[] {
   const dow = weekday(iso);
   const nth = nthOfMonth(iso);
   return services
-    .filter((s) => s.dow === dow && (!s.nth || s.nth.includes(nth)))
+    .filter((s) => s.dow === dow && (!s.nth || s.nth.includes(nth)) && (!s.pausedThrough || iso > s.pausedThrough))
     .map((s) => ({ date: iso, time24: s.time24, title: s.name, kind: s.id, note: s.note }));
 }
 
