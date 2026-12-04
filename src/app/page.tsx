@@ -239,7 +239,7 @@ export default function Home() {
                 <li key={s.id} className="flex items-baseline justify-between gap-4 py-3.5">
                   <span>
                     <span className="font-semibold">{s.name}</span>
-                    <span className="block text-sm text-muted">{s.note}</span>
+                    <span className="block text-sm text-navy">{s.note}</span>
                   </span>
                   <span className="time whitespace-nowrap text-xl font-semibold text-navy">{fmtTime(s.time24)}</span>
                 </li>

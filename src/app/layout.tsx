@@ -37,7 +37,7 @@ const barlowCondensed = localFont({
 });
 
 const description =
-  "Sterling City Church of Christ, 901 5th Street, Sterling City, Texas. Sunday Bible class at 10, worship at 11, Wednesday at 6:30. In 2027 we mark one hundred years on this corner.";
+  "Sterling City Church of Christ, 901 5th Street, Sterling City, Texas. Sunday Bible class at 10, worship at 11, Wednesday Adult Bible Study at 6:00 pm, resuming January 2027. In 2027 we mark one hundred years on this corner.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
