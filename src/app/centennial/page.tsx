@@ -70,17 +70,24 @@ export default function Centennial() {
         <div className="wrap grid gap-12 py-16 md:py-24 lg:grid-cols-2 lg:gap-20">
           <div data-reveal>
             <h2 className="text-4xl md:text-5xl">One hundred families</h2>
-            <p className="mt-5 max-w-xl text-xl text-white/85">
-              Alongside the months of outreach, we want to find one hundred families we can serve in different ways,
-              each according to what they need. Our neighbors of every background are who we have in mind.
+            <p className="mt-5 max-w-xl text-xl text-white/85 lg:text-2xl">
+              During 2027, we hope to identify and serve one hundred families in and around Sterling City,
+              offering practical expressions of Christ's love according to their needs and our ability to help.
             </p>
-            <p className="mt-6 flex items-baseline gap-3 border-t border-white/20 pt-5">
-              <span className="time text-4xl font-semibold text-glass-light">{centennial.familiesServed}</span>
-              <span className="text-white/80">
+            <p className="mt-8 flex items-baseline gap-3 border-t border-white/20 pt-6">
+              <span className="time shrink-0 text-4xl font-semibold text-glass-light md:text-5xl">{centennial.familiesServed}</span>
+              <span className="min-w-0 text-lg text-white/80">
                 of <span className="time">{centennial.familiesGoal}</span> families served
                 {status.phase === "before" ? ". We begin in January." : " so far."}
               </span>
             </p>
+            <div className="mt-4 h-2 overflow-hidden rounded-full bg-white/20" role="progressbar" aria-label="Families served" aria-valuemin={0} aria-valuemax={centennial.familiesGoal} aria-valuenow={Math.min(centennial.familiesServed, centennial.familiesGoal)}>
+              <div className="h-full rounded-full bg-glass-light" style={{ width: `${Math.min(100, Math.max(0, centennial.familiesServed / centennial.familiesGoal * 100))}%` }} />
+            </div>
+            <blockquote className="mt-8 border-l border-white/30 pl-5 text-white/85">
+              <p className="font-display text-xl italic">Love your neighbor as yourself.</p>
+              <cite className="mt-2 block text-sm not-italic text-white/80">Mark 12:31</cite>
+            </blockquote>
           </div>
           <div className="bg-white/[0.07] p-6 md:p-9" data-reveal="1">
             <h3 className="text-2xl md:text-3xl">Know a family we could serve?</h3>
