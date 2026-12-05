@@ -17,7 +17,7 @@ export default function Home() {
 
   return (
     <>
-      {/* ───────── Hero: their building. Phones get the photo, then the words. ───────── */}
+      {/* ───────── Permanent identity first; our centennial remains a prominent second chapter. ───────── */}
       <section className="relative bg-navy-deep text-white">
         <div className="relative h-[62vw] max-h-[30rem] min-h-[17rem] md:absolute md:inset-0 md:h-auto md:max-h-none">
           <Image
@@ -33,23 +33,23 @@ export default function Home() {
         </div>
 
         <div className="wrap relative md:flex md:min-h-[min(46rem,calc(100vh-5rem))] md:items-center">
-          <div className="max-w-[40rem] pb-12 pt-6 md:py-24">
-            <p className="label text-glass-light on-photo">
-              <span className="time">1927</span> to <span className="time">2027</span> · Sterling City, Texas
-            </p>
+          <div className="max-w-[42rem] pb-12 pt-6 md:py-24">
+            <p className="label text-glass-light on-photo">Rooted in faith · Growing together</p>
             <h1 className="mt-4 text-[2.9rem] leading-[0.98] on-photo sm:text-6xl lg:text-[5.4rem]">
-              One hundred years on this corner.
+              You are welcome here.
             </h1>
-            <p className="mt-6 max-w-xl text-xl text-white/90 on-photo md:text-[1.35rem]">
-              In 2027 the Sterling City Church of Christ marks a century at 5th Street. We are spending ten months of it
-              serving our neighbors, and all of Sterling City is invited.
+            <p className="mt-6 max-w-xl font-display text-2xl font-semibold leading-snug text-white on-photo md:text-[1.7rem]">
+              We exist to Honor God and Love Our Neighbors.
+            </p>
+            <p className="mt-4 max-w-xl text-lg text-white/90 on-photo md:text-xl">
+              A family of believers growing together in Christ and serving the community we call home.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/centennial" className="btn btn-brick">
-                The centennial year
-              </Link>
-              <Link href="/visit" className="btn btn-ghost">
+              <Link href="/visit" className="btn btn-brick">
                 Plan a visit
+              </Link>
+              <Link href="/about" className="btn btn-ghost">
+                Who we are
               </Link>
             </div>
           </div>
@@ -73,6 +73,22 @@ export default function Home() {
               <span className="time font-semibold text-white">{fmtTime(next.time24)}</span>
             </p>
           )}
+        </div>
+      </section>
+
+      {/* ───────── Centennial invitation, prominent but no longer the homepage identity. ───────── */}
+      <section className="border-b border-line bg-paper-deep">
+        <div className="wrap grid items-center gap-6 py-12 md:grid-cols-[1fr_auto] md:gap-12 md:py-16">
+          <div>
+            <p className="label text-brick-deep"><span className="time">1927–2027</span> · Our centennial year</p>
+            <h2 className="mt-3 text-3xl text-navy md:text-5xl">One hundred years on this corner.</h2>
+            <p className="mt-4 max-w-2xl text-lg text-ink/85">
+              Ten months of honoring our heritage, growing in faith and serving our neighbors.
+            </p>
+          </div>
+          <Link href="/centennial" className="btn btn-navy w-fit">
+            Explore our centennial
+          </Link>
         </div>
       </section>
 
