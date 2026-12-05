@@ -10,20 +10,19 @@ import { pastor, services } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Our Minister",
   alternates: { canonical: "/minister" },
-  description: "Richard Beadle is the new minister of the Sterling City Church of Christ. He and his family would like to meet you.",
+  description: "Meet Richard and Hannah Beadle, learn about Richard’s ministry, and connect with the Sterling City Church of Christ.",
 };
 
 export default function Minister() {
   const worship = services.find((s) => s.id === "worship")!;
   return (
     <>
-      <PageHead label={`Our ${pastor.title.toLowerCase()}`} title={`${pastor.name} is new here, and he would like to meet you.`}>
-        {pastor.first}, {pastor.wife} and their children came to Sterling City in 2026. He preached his first sermon as
-        our minister on June 7.
+      <PageHead label={`Our ${pastor.title.toLowerCase()}`} title={`Meet ${pastor.first} and ${pastor.wife} Beadle.`}>
+        {pastor.first} and {pastor.wife}, together with their family, came to Sterling City in 2026. Richard began serving as our minister on June 7, 2026. They are grateful for the opportunity to serve alongside this congregation and to become part of the wider Sterling City community.
       </PageHead>
 
       <section>
-        <div className="wrap grid gap-14 py-16 md:grid-cols-[1fr_1.05fr] md:gap-20 md:py-24">
+        <div className="wrap grid items-start gap-10 py-16 lg:grid-cols-[1fr_1.05fr] lg:gap-x-16 lg:gap-y-14 md:py-24">
           <div>
             <figure className="mb-12">
               <div className="border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(10,43,26,0.55)]">
@@ -32,69 +31,22 @@ export default function Minister() {
                   alt="Richard and Hannah Beadle standing together in front of a red brick wall and stained-glass windows"
                   width={2000}
                   height={1557}
-                  sizes="(min-width: 768px) 44vw, 100vw"
+                  sizes="(min-width: 1024px) 44vw, 100vw"
                   className="block h-auto w-full"
                   priority
                 />
               </div>
               <figcaption className="mt-3 text-base text-muted">{pastor.first} and {pastor.wife} Beadle.</figcaption>
             </figure>
-            <h2 className="text-4xl text-navy">Three easy ways to meet the Beadles</h2>
-            <ol className="mt-8 space-y-8">
-              <li className="grid grid-cols-[3rem_1fr] gap-4">
-                <span className="time font-display text-4xl font-black text-brick">1</span>
-                <div>
-                  <h3 className="text-2xl text-navy">Come on a Sunday</h3>
-                  <p className="mt-1.5 text-ink/85">
-                    Worship is at <span className="time font-semibold">{fmtTime(worship.time24)}</span>. Stay a few minutes afterward and
-                    introduce yourself.
-                  </p>
-                </div>
-              </li>
-              <li className="grid grid-cols-[3rem_1fr] gap-4">
-                <span className="time font-display text-4xl font-black text-brick">2</span>
-                <div>
-                  <h3 className="text-2xl text-navy">Have him over, or let him buy the coffee</h3>
-                  <p className="mt-1.5 text-ink/85">
-                    Use the form on this page and name a day and a place that suit you.
-                  </p>
-                </div>
-              </li>
-              <li className="grid grid-cols-[3rem_1fr] gap-4">
-                <span className="time font-display text-4xl font-black text-brick">3</span>
-                <div>
-                  <h3 className="text-2xl text-navy">Call the church</h3>
-                  <p className="mt-1.5 text-ink/85">
-                    <Phone className="time font-semibold text-brick-deep underline underline-offset-4" />. If you need a
-                    minister today, for a hospital visit, a funeral, or just someone to talk to, call.
-                  </p>
-                </div>
-              </li>
-            </ol>
-
-            <div className="mt-12 border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(10,43,26,0.55)]">
-              <Image
-                src="/photos/beadle-family-overlook.jpg"
-                alt="The Beadle family, Richard, Hannah and their three children, smiling together on a hilltop under a cloudy sky"
-                width={2000}
-                height={1500}
-                sizes="(min-width: 768px) 44vw, 100vw"
-                className="block h-auto w-full"
-              />
+            <div className="mb-0">
+              <h2 className="text-3xl text-navy">Serving together</h2>
+              <p className="mt-3 text-lg text-ink/85">Hannah shares Richard’s passion for serving God and encouraging others. Wherever they serve together, Hannah offers significant support through Bible studies, children’s ministry, hospitality and communications. Together, it is their goal to build meaningful relationships within the congregation and the wider community.</p>
             </div>
-            <p className="mt-3 text-base text-muted">The Beadle family.</p>
 
-            <div className="mt-12 border-l-4 border-glass bg-white/70 p-6">
-              <h3 className="text-2xl text-navy">Why now</h3>
-              <p className="mt-3 text-lg text-ink/85">
-                In 2027 this church celebrates one hundred years in Sterling City. {pastor.first} would like to know
-                the town he is serving before the year begins, and that starts with you.
-              </p>
-            </div>
           </div>
 
           <div className="border border-line bg-paper-deep p-6 md:p-9">
-            <div className="mb-7 grid grid-cols-[6.5rem_1fr] items-center gap-5 md:grid-cols-[9rem_1fr]">
+            <div className="mb-7 grid grid-cols-[6.5rem_1fr] items-center gap-5 sm:grid-cols-[9rem_1fr]">
               <Image
                 src="/photos/richard-beadle-avatar.jpg"
                 alt="Richard Beadle wearing glasses and a green shirt"
@@ -105,28 +57,82 @@ export default function Minister() {
               />
               <div>
                 <h2 className="text-3xl text-navy">Send {pastor.first} a note</h2>
-                <p className="mt-2 text-ink/85">It goes to him directly. He will write or call you back.</p>
+                <p className="mt-2 text-ink/85">Have a question, a prayer request, or simply want to introduce yourself? Use the form below to get in touch with Richard.</p>
               </div>
             </div>
-            <ContactForm topic={`A note for ${pastor.first}`} button={`Send to ${pastor.first}`} messageLabel="Say hello, ask a question, or name a day for coffee" />
+            <ContactForm topic={`A note for ${pastor.first}`} button={`Send to ${pastor.first}`} messageLabel="Say hello, ask a question, or arrange a visit" />
+          </div>
+          <div>
+            <h2 className="text-4xl text-navy">Three ways to connect with the Beadles</h2>
+            <ol className="mt-8 space-y-8">
+              <li className="grid grid-cols-[3rem_1fr] gap-4">
+                <span className="time font-display text-4xl font-black text-brick">1</span>
+                <div>
+                  <h3 className="text-2xl text-navy">Come and worship with us</h3>
+                  <p className="mt-1.5 text-ink/85">
+                    Worship is at <span className="time font-semibold">{fmtTime(worship.time24)}</span>. Stay a few minutes afterward and
+                    introduce yourself.
+                  </p>
+                </div>
+              </li>
+              <li className="grid grid-cols-[3rem_1fr] gap-4">
+                <span className="time font-display text-4xl font-black text-brick">2</span>
+                <div>
+                  <h3 className="text-2xl text-navy">Let’s get to know each other</h3>
+                  <p className="mt-1.5 text-ink/85">
+                    Whether through a home visit or over a cup of coffee at his favorite local coffee shop, Richard would welcome the opportunity to get to know you, hear your story, or explore questions about faith and life together.
+                  </p>
+                </div>
+              </li>
+              <li className="grid grid-cols-[3rem_1fr] gap-4">
+                <span className="time font-display text-4xl font-black text-brick">3</span>
+                <div>
+                  <h3 className="text-2xl text-navy">We’re here to help</h3>
+                  <p className="mt-1.5 text-ink/85">
+                    <Phone className="time font-semibold text-brick-deep underline underline-offset-4" />. If you would appreciate prayer, spiritual encouragement, a hospital visit, or simply someone to talk with, please feel free to contact us.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div>
+            <div className="border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(10,43,26,0.55)]">
+              <Image
+                src="/photos/beadle-family-overlook.jpg"
+                alt="The Beadle family, Richard, Hannah and their three children, smiling together on a hilltop under a cloudy sky"
+                width={2000}
+                height={1500}
+                sizes="(min-width: 768px) 44vw, 100vw"
+                className="block h-auto w-full"
+              />
+            </div>
+            <p className="mt-3 text-base text-muted">The Beadle family.</p>
+          </div>
+          <div className="lg:col-span-2">
+            <div className="border-l-4 border-glass bg-white/70 p-6">
+              <h3 className="text-2xl text-navy">Serving alongside a congregation with a rich heritage</h3>
+              <p className="mt-3 text-lg text-ink/85">
+                Richard and Hannah are grateful to be part of a congregation with a long history of faith and service in Sterling City. As the church approaches its centennial, they look forward to honoring its heritage, encouraging continued spiritual growth, and working alongside its members to serve the community for generations to come.
+              </p>
+            </div>
           </div>
         </div>
       </section>
 
       {/* About Richard. Taken from his own ministry page (the About page of his blog), December 2026. */}
       <section className="bg-navy text-white">
-        <div className="wrap grid gap-12 py-16 md:grid-cols-[1.15fr_1fr] md:gap-20 md:py-24">
+        <div className="wrap grid gap-12 py-16 lg:grid-cols-[1.15fr_1fr] lg:gap-16 md:py-24">
           <div>
-            <p className="label text-glass-light">About {pastor.first}</p>
-            <p className="mt-4 font-display text-3xl font-semibold leading-tight md:text-[2.6rem]">
-              He believes that the simple command of Christ to “Love One Another” is all we need to strengthen the
-              church, and to change the world.
+            <h2 className="text-4xl md:text-5xl">A Little More About Richard</h2>
+            <p className="mt-4 font-display text-2xl font-semibold leading-snug md:text-3xl">
+              Helping people grow into the likeness of Christ.
             </p>
             <div className="prose-church mt-8 text-lg text-white/90">
               <p>
-                {pastor.first} is a minister of the gospel who is passionate about family ministry, worship,
-                discipleship training, and community service and outreach. He is passionate about encouraging
-                relational Christianity.
+                Richard believes that the command of Jesus to love one another is central to strengthening the church and transforming the communities in which we live.
+              </p>
+              <p>His ministry is focused on helping people develop a deeper relationship with God, grow into spiritual maturity, discover their God-given gifts, and use those gifts to serve others.</p>
+              <p>He is particularly passionate about biblical teaching, discipleship, strengthening marriages and families, and encouraging Christians to live out their faith in their everyday relationships.
               </p>
               <p>
                 He is originally from Jamaica, and is now based in Sterling City, Texas with his wife {pastor.wife},
@@ -153,7 +159,7 @@ export default function Minister() {
               ].map(([place, what]) => (
                 <li key={place} className="py-4">
                   <p className="font-display text-xl font-bold">{place}</p>
-                  <p className="mt-1 text-white/85">{what}</p>
+                  <p className="mt-1 text-lg text-white/90">{what}</p>
                 </li>
               ))}
             </ol>
@@ -177,10 +183,9 @@ export default function Minister() {
             <figcaption className="mt-5 text-muted">From “These Lives”, a poem by {pastor.name}.</figcaption>
           </figure>
           <div>
-            <h2 className="text-4xl text-navy md:text-5xl">{pastor.first} also writes.</h2>
+            <h2 className="text-4xl text-navy md:text-5xl">Ministry… beyond the Pulpit</h2>
             <p className="mt-5 text-lg text-ink/85">
-              Articles, poetry and a psalm of thanksgiving are on his blog, and his Mission Mornings videos and poetry
-              readings are on the Beadles’ YouTube channel. His Sunday sermons are in our archive.
+              Through sermons, devotional reflections, articles, poetry and video messages, Richard seeks to encourage people in their relationship with God and help them apply biblical truths to everyday life.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link href="/sermons" className="btn btn-navy">
@@ -199,7 +204,11 @@ export default function Minister() {
 
       <section className="bg-paper-deep">
         <div className="wrap py-16 md:py-24">
-          <h2 className="text-4xl text-navy md:text-5xl">New to Sterling County, and glad to be here.</h2>
+          <h2 className="text-4xl text-navy md:text-5xl">A Little More About The Beadles</h2>
+          <div className="prose-church mt-5 max-w-3xl text-lg text-ink/85">
+            <p>Richard and Hannah are fun-loving and creative, and both enjoy a good evening of karaoke. They also share a love of theatre. In addition to biblical studies, Richard also has a background in theatrical performance and is trained in radio and television production; while Hannah has her degree in the sciences, a background in elementary teaching, volunteering in adult literacy, and is currently pursuing biblical studies.</p>
+            <p>Richard loves sports, too, and is always happy to show off his three-point hook shot to any teenager who dares to challenge him to a game of one-on-one basketball!</p>
+          </div>
           <div className="mt-10 grid gap-5 sm:grid-cols-3">
             {[
               {
