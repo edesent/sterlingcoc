@@ -1,23 +1,18 @@
 import Image from "next/image";
 import Link from "next/link";
-import FaithWindow from "@/components/FaithWindow";
-import { FamilyForm } from "@/components/Forms";
-import Hundred from "@/components/Hundred";
 import Phone from "@/components/Phone";
-import { centennialStatus } from "@/lib/centennial";
-import { fmtDay, fmtTime, nextService, relativeDay } from "@/lib/schedule";
-import { centennial, church, giving, months, pastor, services, servingPlaces } from "@/lib/site";
+import { fmtTime, nextService, relativeDay } from "@/lib/schedule";
+import { centennial, church, giving, pastor, services } from "@/lib/site";
 
 const PHOTO_ALT =
   "The Sterling City Church of Christ: a tan brick building with a steep gable, a tall strip of green and blue glass, and a white steeple, seen under bare pecan branches and a wide cloudy sky.";
 
 export default function Home() {
-  const status = centennialStatus();
   const next = nextService();
 
   return (
     <>
-      {/* ───────── Hero: their building. Phones get the photo, then the words. ───────── */}
+      {/* ───────── Permanent identity first; our centennial remains a prominent second chapter. ───────── */}
       <section className="relative bg-navy-deep text-white">
         <div className="relative h-[62vw] max-h-[30rem] min-h-[17rem] md:absolute md:inset-0 md:h-auto md:max-h-none">
           <Image
@@ -33,23 +28,23 @@ export default function Home() {
         </div>
 
         <div className="wrap relative md:flex md:min-h-[min(46rem,calc(100vh-5rem))] md:items-center">
-          <div className="max-w-[40rem] pb-12 pt-6 md:py-24">
-            <p className="label text-glass-light on-photo">
-              <span className="time">1927</span> to <span className="time">2027</span> · Sterling City, Texas
-            </p>
+          <div className="max-w-[42rem] pb-12 pt-6 md:py-24">
+            <p className="label text-glass-light on-photo">Rooted in faith · Growing together</p>
             <h1 className="mt-4 text-[2.9rem] leading-[0.98] on-photo sm:text-6xl lg:text-[5.4rem]">
-              One hundred years on this corner.
+              You are welcome here.
             </h1>
-            <p className="mt-6 max-w-xl text-xl text-white/90 on-photo md:text-[1.35rem]">
-              In 2027 the Sterling City Church of Christ marks a century at 5th Street. We are spending ten months of it
-              serving our neighbors, and all of Sterling City is invited.
+            <p className="mt-6 max-w-xl font-display text-2xl font-semibold leading-snug text-white on-photo md:text-[1.7rem]">
+              We exist to Honor God and Love Our Neighbors.
+            </p>
+            <p className="mt-4 max-w-xl text-lg text-white/90 on-photo md:text-xl">
+              A family of believers growing together in Christ and serving the community we call home.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/centennial" className="btn btn-brick">
-                The centennial year
-              </Link>
-              <Link href="/visit" className="btn btn-ghost">
+              <Link href="/visit" className="btn btn-brick">
                 Plan a visit
+              </Link>
+              <Link href="/about" className="btn btn-ghost">
+                Who we are
               </Link>
             </div>
           </div>
@@ -76,80 +71,46 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ───────── The window ───────── */}
-      <section className="overflow-hidden">
-        <div className="wrap py-20 md:py-28">
-          <div className="max-w-3xl" data-reveal>
-            <p className="label text-brick-deep">
-              The centennial year · Our theme for <span className="time">2027</span>: {centennial.theme}
-            </p>
-            <h2 className="mt-3 text-[2.5rem] text-navy md:text-6xl">Ten months. Ten panes of glass.</h2>
-            <p className="mt-5 text-xl text-ink/85">
-              You know the tall window at the front of our building. For 2027 we have drawn it with ten panes, one for
-              each month from January to October. A pane lights when its month begins. When the tenth is lit, it will
-              be Centennial Sunday.
+      {/* ───────── Centennial invitation, prominent but no longer the homepage identity. ───────── */}
+      <section className="border-b border-line bg-paper-deep">
+        <div className="wrap grid items-center gap-6 py-12 md:grid-cols-[1fr_auto] md:gap-12 md:py-16">
+          <div>
+            <p className="label text-brick-deep"><span className="time">1927–2027</span> · Our centennial year</p>
+            <h2 className="mt-3 text-3xl text-navy md:text-5xl">One hundred years on this corner.</h2>
+            <p className="mt-4 max-w-2xl text-lg text-ink/85">
+              Ten months of honoring our heritage, growing in faith and serving our neighbors.
             </p>
           </div>
-
-          <div className="mt-14" data-reveal>
-            <FaithWindow months={months} phase={status.phase} lit={status.lit} current={status.current} />
-          </div>
-
-          <div className="mt-16 grid gap-10 border-t border-line pt-12 md:grid-cols-3" data-reveal>
-            <div>
-              <h3 className="text-2xl text-navy">Where we will be serving</h3>
-              <p className="mt-3 text-ink/85">
-                Month by month we will be at {servingPlaces[0]}, {servingPlaces[1]} and {servingPlaces[2]}, and anywhere
-                else Sterling City can use a hand.
-              </p>
-            </div>
-            <div>
-              <h3 className="text-2xl text-navy">Honoring the past</h3>
-              <p className="mt-3 text-ink/85">
-                The Church of Christ was organized in Sterling City in 1899. We are collecting the photographs and
-                stories of the years since.
-              </p>
-              <Link href="/about" className="mt-3 inline-block font-semibold text-brick-deep underline underline-offset-4">
-                Read our story
-              </Link>
-            </div>
-            <div>
-              <h3 className="text-2xl text-navy">Centennial Sunday</h3>
-              <p className="mt-3 text-ink/85">
-                <span className="time font-semibold">{fmtDay(centennial.serviceDate, { weekday: "long", month: "long", day: "numeric", year: "numeric" })}</span>
-                . The last Sunday in October, and the day the whole year has been building toward.
-              </p>
-              <Link href="/centennial" className="mt-3 inline-block font-semibold text-brick-deep underline underline-offset-4">
-                About the centennial
-              </Link>
-            </div>
-          </div>
+          <Link href="/centennial" className="btn btn-navy w-fit">
+            Explore our centennial
+          </Link>
         </div>
       </section>
 
-      {/* ───────── One hundred families ───────── */}
-      <section className="bg-navy text-white">
-        <div className="wrap grid items-center gap-12 py-20 md:py-28 lg:grid-cols-2 lg:gap-20">
-          <div data-reveal>
-            <Hundred id="glass-home" className="w-full max-w-[30rem]" />
-            <h2 className="mt-2 text-[2.4rem] md:text-5xl">One hundred families.</h2>
-            <p className="mt-5 max-w-xl text-xl text-white/85">
-              A hundred years deserves more than a cake. During 2027 we want to find one hundred families in and around
-              Sterling City and serve each of them in whatever way they need.
-            </p>
-            <p className="mt-6 flex items-baseline gap-3 border-t border-white/20 pt-5">
-              <span className="time text-4xl font-semibold text-glass-light">{centennial.familiesServed}</span>
-              <span className="text-white/80">
-                of <span className="time">{centennial.familiesGoal}</span> families served
-                {status.phase === "before" ? ". We begin in January." : " so far."}
-              </span>
-            </p>
-          </div>
-          <div className="bg-white/[0.07] p-6 md:p-9" data-reveal="1">
-            <h3 className="text-2xl md:text-3xl">Know a family we could serve?</h3>
-            <p className="mb-6 mt-2 text-white/80">A ride, a repair, groceries, a visit. Tell us and we will take it from there.</p>
-            <FamilyForm />
-          </div>
+      {/* ───────── A welcome for first-time visitors ───────── */}
+      <section>
+        <div className="wrap py-16 md:py-20">
+          <p className="label text-brick-deep">Plan a visit</p>
+          <h2 className="mt-3 text-4xl text-navy md:text-5xl">There is a seat for you on Sunday.</h2>
+          <p className="mt-5 max-w-3xl text-xl text-ink/85">
+            We are a small congregation, so you will not get lost in a crowd. Come as you are, sit where you like, and stay
+            as long as you want afterward.
+          </p>
+          <dl className="mt-8 grid gap-x-12 gap-y-6 md:grid-cols-3">
+            <div>
+              <dt className="font-display text-xl font-bold text-navy">We sing together</dt>
+              <dd className="mt-2 text-ink/85">The singing is congregational and without instruments. You are welcome to add your voice or simply listen.</dd>
+            </div>
+            <div>
+              <dt className="font-display text-xl font-bold text-navy">We open the Bible</dt>
+              <dd className="mt-2 text-ink/85">Bring a Bible if you have one. If you do not, we will hand you one.</dd>
+            </div>
+            <div>
+              <dt className="font-display text-xl font-bold text-navy">Children are welcome</dt>
+              <dd className="mt-2 text-ink/85">There are Bible classes for children at 10:00, and they are welcome in worship with you.</dd>
+            </div>
+          </dl>
+          <Link href="/visit" className="btn btn-navy mt-8">What to expect when you visit</Link>
         </div>
       </section>
 

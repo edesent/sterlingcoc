@@ -39,10 +39,9 @@ export default function Centennial() {
       <section>
         <div className="wrap py-16 md:py-24">
           <div className="max-w-3xl">
-            <h2 className="text-4xl text-navy md:text-5xl">The year, pane by pane</h2>
+            <h2 className="text-4xl text-navy md:text-5xl">Ten months. Ten panes of glass.</h2>
             <p className="mt-4 text-lg text-ink/85">
-              The window has ten panes, one for each month. Each lights as its month begins. Choose a pane to see what
-              that month holds.
+              You know the tall window at the front of our building. For 2027 we have drawn it with ten panes, one for each month from January to October. Each lights as its month begins. Choose a pane to see what that month holds. When the tenth is lit, it will be Centennial Sunday.
             </p>
           </div>
           <div className="mt-12">
@@ -110,11 +109,12 @@ export default function Centennial() {
               here, or your parents or grandparents did, this day is yours too.
             </p>
             <p className="mt-4 text-lg text-ink/85">
-              Do you have photographs, bulletins or stories from the church’s earlier years? We would love to see them.
+              The Church of Christ was organized in Sterling City in 1899. Do you have photographs, bulletins or stories from the church’s earlier years? We would love to see them.
             </p>
-            <Link href="/contact" className="btn btn-navy mt-7">
-              Share a memory
-            </Link>
+            <div className="mt-7 flex flex-wrap gap-3">
+              <Link href="/contact" className="btn btn-navy">Share a memory</Link>
+              <Link href="/about" className="btn btn-line text-navy">Read our story</Link>
+            </div>
           </div>
         </div>
       </section>
