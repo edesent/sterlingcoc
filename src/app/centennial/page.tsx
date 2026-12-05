@@ -71,8 +71,8 @@ export default function Centennial() {
           <div data-reveal>
             <h2 className="text-4xl md:text-5xl">One hundred families</h2>
             <p className="mt-5 max-w-xl text-xl text-white/85">
-              Alongside the months of outreach, we want to find one hundred families we can serve in different ways,
-              each according to what they need. Our neighbors of every background are who we have in mind.
+              During 2027, we hope to identify and serve one hundred families in and around Sterling City,
+              offering practical expressions of Christ's love according to their needs and our ability to help.
             </p>
             <p className="mt-6 flex items-baseline gap-3 border-t border-white/20 pt-5">
               <span className="time text-4xl font-semibold text-glass-light">{centennial.familiesServed}</span>
