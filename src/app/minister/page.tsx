@@ -40,7 +40,7 @@ export default function Minister() {
             </figure>
             <div className="mb-12">
               <h2 className="text-3xl text-navy">Serving together</h2>
-              <p className="mt-3 text-lg text-ink/85">Hannah shares Richard’s passion for serving God and encouraging others. She supports the congregation’s ministry through Bible studies, children’s ministry, hospitality and communications. Together, they desire to build meaningful relationships within the congregation and the wider community.</p>
+              <p className="mt-3 text-lg text-ink/85">Hannah shares Richard’s passion for serving God and encouraging others. Wherever they serve together, Hannah offers significant support through Bible studies, children’s ministry, hospitality and communications. Together, it is their goal to build meaningful relationships within the congregation and the wider community.</p>
             </div>
             <h2 className="text-4xl text-navy">Three ways to connect with the Beadles</h2>
             <ol className="mt-8 space-y-8">
@@ -118,7 +118,7 @@ export default function Minister() {
       <section className="bg-navy text-white">
         <div className="wrap grid gap-12 py-16 md:grid-cols-[1.15fr_1fr] md:gap-20 md:py-24">
           <div>
-            <p className="label text-glass-light">About {pastor.first}</p>
+            <h2 className="text-4xl md:text-5xl">A Little More About Richard</h2>
             <p className="mt-4 font-display text-3xl font-semibold leading-tight md:text-[2.6rem]">
               Helping people grow into the likeness of Christ.
             </p>
@@ -199,9 +199,9 @@ export default function Minister() {
 
       <section className="bg-paper-deep">
         <div className="wrap py-16 md:py-24">
-          <h2 className="text-4xl text-navy md:text-5xl">A little more about the Beadles</h2>
+          <h2 className="text-4xl text-navy md:text-5xl">A Little More About The Beadles</h2>
           <div className="prose-church mt-5 max-w-3xl text-lg text-ink/85">
-            <p>Richard and Hannah are fun-loving and creative, and both enjoy a good evening of karaoke. They also share a love of theatre. Richard has a background in theatrical performance and has also trained in radio and television production.</p>
+            <p>Richard and Hannah are fun-loving and creative, and both enjoy a good evening of karaoke. They also share a love of theatre. In addition to biblical studies, Richard also has a background in theatrical performance and is trained in radio and television production; while Hannah has her degree in the sciences, a background in elementary teaching, volunteering in adult literacy, and is currently pursuing biblical studies.</p>
             <p>Richard loves sports, too, and is always happy to show off his three-point hook shot to any teenager who dares to challenge him to a game of one-on-one basketball!</p>
           </div>
           <div className="mt-10 grid gap-5 sm:grid-cols-3">
