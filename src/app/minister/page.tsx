@@ -96,12 +96,12 @@ export default function Minister() {
           <div className="border border-line bg-paper-deep p-6 md:p-9">
             <div className="mb-7 grid grid-cols-[6.5rem_1fr] items-center gap-5 md:grid-cols-[9rem_1fr]">
               <Image
-                src="/photos/richard-beadle.jpg"
-                alt="Richard Beadle in glasses, a dark jacket, white shirt and a bolo tie with a cross"
-                width={1500}
-                height={2000}
+                src="/photos/richard-beadle-avatar.jpg"
+                alt="Richard Beadle wearing glasses and a green shirt"
+                width={160}
+                height={160}
                 sizes="9rem"
-                className="aspect-[4/5] w-full border-4 border-white object-cover object-top shadow-[0_12px_28px_-14px_rgba(10,43,26,0.6)]"
+                className="aspect-square w-full border-4 border-white object-cover object-center shadow-[0_12px_28px_-14px_rgba(10,43,26,0.6)]"
               />
               <div>
                 <h2 className="text-3xl text-navy">Send {pastor.first} a note</h2>
