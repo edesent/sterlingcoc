@@ -22,7 +22,7 @@ export default function Minister() {
       </PageHead>
 
       <section>
-        <div className="wrap grid gap-14 py-16 md:grid-cols-[1fr_1.05fr] md:gap-20 md:py-24">
+        <div className="wrap grid items-start gap-10 py-16 lg:grid-cols-[1fr_1.05fr] lg:gap-x-16 lg:gap-y-14 md:py-24">
           <div>
             <figure className="mb-12">
               <div className="border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(10,43,26,0.55)]">
@@ -31,17 +31,38 @@ export default function Minister() {
                   alt="Richard and Hannah Beadle standing together in front of a red brick wall and stained-glass windows"
                   width={2000}
                   height={1557}
-                  sizes="(min-width: 768px) 44vw, 100vw"
+                  sizes="(min-width: 1024px) 44vw, 100vw"
                   className="block h-auto w-full"
                   priority
                 />
               </div>
               <figcaption className="mt-3 text-base text-muted">{pastor.first} and {pastor.wife} Beadle.</figcaption>
             </figure>
-            <div className="mb-12">
+            <div className="mb-0">
               <h2 className="text-3xl text-navy">Serving together</h2>
               <p className="mt-3 text-lg text-ink/85">Hannah shares Richard’s passion for serving God and encouraging others. Wherever they serve together, Hannah offers significant support through Bible studies, children’s ministry, hospitality and communications. Together, it is their goal to build meaningful relationships within the congregation and the wider community.</p>
             </div>
+
+          </div>
+
+          <div className="border border-line bg-paper-deep p-6 md:p-9">
+            <div className="mb-7 grid grid-cols-[6.5rem_1fr] items-center gap-5 sm:grid-cols-[9rem_1fr]">
+              <Image
+                src="/photos/richard-beadle-avatar.jpg"
+                alt="Richard Beadle wearing glasses and a green shirt"
+                width={160}
+                height={160}
+                sizes="9rem"
+                className="aspect-square w-full border-4 border-white object-cover object-center shadow-[0_12px_28px_-14px_rgba(10,43,26,0.6)]"
+              />
+              <div>
+                <h2 className="text-3xl text-navy">Send {pastor.first} a note</h2>
+                <p className="mt-2 text-ink/85">Have a question, a prayer request, or simply want to introduce yourself? Use the form below to get in touch with Richard.</p>
+              </div>
+            </div>
+            <ContactForm topic={`A note for ${pastor.first}`} button={`Send to ${pastor.first}`} messageLabel="Say hello, ask a question, or arrange a visit" />
+          </div>
+          <div>
             <h2 className="text-4xl text-navy">Three ways to connect with the Beadles</h2>
             <ol className="mt-8 space-y-8">
               <li className="grid grid-cols-[3rem_1fr] gap-4">
@@ -73,8 +94,9 @@ export default function Minister() {
                 </div>
               </li>
             </ol>
-
-            <div className="mt-12 border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(10,43,26,0.55)]">
+          </div>
+          <div>
+            <div className="border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(10,43,26,0.55)]">
               <Image
                 src="/photos/beadle-family-overlook.jpg"
                 alt="The Beadle family, Richard, Hannah and their three children, smiling together on a hilltop under a cloudy sky"
@@ -85,41 +107,24 @@ export default function Minister() {
               />
             </div>
             <p className="mt-3 text-base text-muted">The Beadle family.</p>
-
-            <div className="mt-12 border-l-4 border-glass bg-white/70 p-6">
+          </div>
+          <div className="lg:col-span-2">
+            <div className="border-l-4 border-glass bg-white/70 p-6">
               <h3 className="text-2xl text-navy">Serving alongside a congregation with a rich heritage</h3>
               <p className="mt-3 text-lg text-ink/85">
                 Richard and Hannah are grateful to be part of a congregation with a long history of faith and service in Sterling City. As the church approaches its centennial, they look forward to honoring its heritage, encouraging continued spiritual growth, and working alongside its members to serve the community for generations to come.
               </p>
             </div>
           </div>
-
-          <div className="border border-line bg-paper-deep p-6 md:p-9">
-            <div className="mb-7 grid grid-cols-[6.5rem_1fr] items-center gap-5 md:grid-cols-[9rem_1fr]">
-              <Image
-                src="/photos/richard-beadle-avatar.jpg"
-                alt="Richard Beadle wearing glasses and a green shirt"
-                width={160}
-                height={160}
-                sizes="9rem"
-                className="aspect-square w-full border-4 border-white object-cover object-center shadow-[0_12px_28px_-14px_rgba(10,43,26,0.6)]"
-              />
-              <div>
-                <h2 className="text-3xl text-navy">Send {pastor.first} a note</h2>
-                <p className="mt-2 text-ink/85">Have a question, a prayer request, or simply want to introduce yourself? Use the form below to get in touch with Richard.</p>
-              </div>
-            </div>
-            <ContactForm topic={`A note for ${pastor.first}`} button={`Send to ${pastor.first}`} messageLabel="Say hello, ask a question, or arrange a visit" />
-          </div>
         </div>
       </section>
 
       {/* About Richard. Taken from his own ministry page (the About page of his blog), December 2026. */}
       <section className="bg-navy text-white">
-        <div className="wrap grid gap-12 py-16 md:grid-cols-[1.15fr_1fr] md:gap-20 md:py-24">
+        <div className="wrap grid gap-12 py-16 lg:grid-cols-[1.15fr_1fr] lg:gap-16 md:py-24">
           <div>
             <h2 className="text-4xl md:text-5xl">A Little More About Richard</h2>
-            <p className="mt-4 font-display text-3xl font-semibold leading-tight md:text-[2.6rem]">
+            <p className="mt-4 font-display text-2xl font-semibold leading-snug md:text-3xl">
               Helping people grow into the likeness of Christ.
             </p>
             <div className="prose-church mt-8 text-lg text-white/90">
@@ -154,7 +159,7 @@ export default function Minister() {
               ].map(([place, what]) => (
                 <li key={place} className="py-4">
                   <p className="font-display text-xl font-bold">{place}</p>
-                  <p className="mt-1 text-white/85">{what}</p>
+                  <p className="mt-1 text-lg text-white/90">{what}</p>
                 </li>
               ))}
             </ol>
