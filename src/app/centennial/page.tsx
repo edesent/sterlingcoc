@@ -70,13 +70,13 @@ export default function Centennial() {
         <div className="wrap grid gap-12 py-16 md:py-24 lg:grid-cols-2 lg:gap-20">
           <div data-reveal>
             <h2 className="text-4xl md:text-5xl">One hundred families</h2>
-            <p className="mt-5 max-w-xl text-xl text-white/85">
+            <p className="mt-5 max-w-xl text-xl leading-relaxed text-white/85 sm:text-2xl lg:text-[clamp(2rem,3.1vw,2.5rem)] lg:leading-[1.4]">
               During 2027, we hope to identify and serve one hundred families in and around Sterling City,
               offering practical expressions of Christ's love according to their needs and our ability to help.
             </p>
-            <p className="mt-6 flex items-baseline gap-3 border-t border-white/20 pt-5">
-              <span className="time text-4xl font-semibold text-glass-light">{centennial.familiesServed}</span>
-              <span className="text-white/80">
+            <p className="mt-6 flex items-baseline gap-3 border-t border-white/20 pt-5 lg:mt-8 lg:pt-6">
+              <span className="time shrink-0 text-4xl font-semibold text-glass-light lg:text-6xl">{centennial.familiesServed}</span>
+              <span className="min-w-0 text-lg leading-relaxed text-white/80 sm:text-xl lg:text-[clamp(1.75rem,2.5vw,2rem)] lg:leading-snug">
                 of <span className="time">{centennial.familiesGoal}</span> families served
                 {status.phase === "before" ? ". We begin in January." : " so far."}
               </span>
