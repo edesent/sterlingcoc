@@ -121,7 +121,7 @@ export default function FaithWindow({
           <p className="mt-3 max-w-xl text-lg text-ink/85">
             {m.detail ?? `Plans for ${m.name} are still being made. They will be posted here as soon as they are set.`}
           </p>
-          <div className="mt-6 flex gap-3">
+          <div className="mt-6 flex flex-wrap gap-3">
             <button
               type="button"
               onClick={() => setActive((a) => Math.max(0, a - 1))}

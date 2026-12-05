@@ -70,7 +70,7 @@ export default function Centennial() {
         <div className="wrap grid gap-12 py-16 md:py-24 lg:grid-cols-2 lg:gap-20">
           <div data-reveal>
             <h2 className="text-4xl md:text-5xl">One hundred families</h2>
-            <p className="mt-5 max-w-xl text-xl text-white/85 lg:text-2xl">
+            <p className="mt-5 max-w-xl text-xl text-white/85">
               During 2027, we hope to identify and serve one hundred families in and around Sterling City,
               offering practical expressions of Christ's love according to their needs and our ability to help.
             </p>
