@@ -114,6 +114,13 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="border-t border-line bg-navy text-white">
+        <div className="wrap grid items-center gap-6 py-12 md:grid-cols-[1fr_auto] md:gap-12 md:py-16">
+          <div><p className="label text-glass-light">Growing in Christ</p><h2 className="mt-3 text-4xl md:text-5xl">Becoming more like Jesus, together.</h2><p className="mt-4 max-w-3xl text-lg text-white/90">Explore the Scriptures at your own pace, request a guided Bible study, or find encouragement for your everyday walk with God.</p></div>
+          <Link href="/grow" className="btn btn-ghost w-fit">Explore spiritual growth</Link>
+        </div>
+      </section>
+
       {/* ───────── The new minister ───────── */}
       <section className="bg-paper-deep">
         <div className="wrap grid items-center gap-10 py-20 md:grid-cols-[0.85fr_1fr] md:gap-16 md:py-28">
