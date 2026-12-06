@@ -3,7 +3,6 @@ import Link from "next/link";
 import FaithWindow from "@/components/FaithWindow";
 import { FamilyForm } from "@/components/Forms";
 import Hundred from "@/components/Hundred";
-import ThanksgivingSlideshow from "@/components/ThanksgivingSlideshow";
 import { centennialStatus } from "@/lib/centennial";
 import { fmtDay } from "@/lib/schedule";
 import { centennial, months, servingPlaces } from "@/lib/site";
@@ -66,16 +65,6 @@ export default function Centennial() {
               <p>“To him who is able to do immeasurably more than all we ask or imagine…”</p>
               <cite className="mt-2 block text-base not-italic text-brick-deep">Ephesians 3:20</cite>
             </blockquote>
-          </div>
-        </div>
-      </section>
-
-      <section className="border-t border-line">
-        <div className="wrap py-16 md:py-20">
-          <p className="label text-brick-deep">Photos · November 2026</p>
-          <h2 className="mt-3 text-4xl text-navy md:text-5xl">A Glimpse of the Evening</h2>
-          <div className="mt-8 max-w-3xl">
-            <ThanksgivingSlideshow />
           </div>
         </div>
       </section>
