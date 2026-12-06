@@ -70,6 +70,16 @@ export default function Centennial() {
         </div>
       </section>
 
+      <section className="border-t border-line">
+        <div className="wrap py-16 md:py-20">
+          <p className="label text-brick-deep">Photos · November 2026</p>
+          <h2 className="mt-3 text-4xl text-navy md:text-5xl">A Glimpse of the Evening</h2>
+          <div className="mt-8 max-w-3xl">
+            <ThanksgivingSlideshow />
+          </div>
+        </div>
+      </section>
+
       <section>
         <div className="wrap py-16 md:py-24">
           <div className="max-w-3xl">
