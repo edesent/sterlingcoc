@@ -53,6 +53,7 @@ export const pastor = {
   /** His own blog and YouTube channel (articles, poetry, Mission Mornings). */
   blog: "https://richardbeadle992218412.wordpress.com/",
   channel: "https://www.youtube.com/@theBeadlesMinistry",
+  missionMorningSpotify: "https://open.spotify.com/episode/2dC4VuztTfKPmF3Xdo97eQ?t=0",
   /** He signs himself Pastor; Churches of Christ often say minister or preacher. Change it here. */
   title: "Minister",
   styled: "",
