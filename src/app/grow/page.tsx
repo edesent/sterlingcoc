@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageHead from "@/components/PageHead";
+import MissionMorningPlayer from "@/components/MissionMorningPlayer";
 import { ContactForm } from "@/components/Forms";
 import { church, pastor, sermons, services } from "@/lib/site";
 import { fmtTime } from "@/lib/schedule";
@@ -99,10 +100,24 @@ export default function Grow() {
       </section>
       <section className="bg-paper-deep">
         <div className="wrap py-16 md:py-20"><h2 className="text-4xl text-navy md:text-5xl">Encouragement for everyday life</h2><div className="mt-8 grid gap-6 md:grid-cols-3">
-          <div className="border border-line bg-white p-6"><h3 className="text-2xl text-navy">Devotional encouragement</h3><p className="mt-3 text-ink/85">Explore articles, poetry and audio devotionals.</p><a href={pastor.blog} target="_blank" rel="noopener" className="mt-4 inline-block font-semibold text-brick-deep underline">Read the ministry blog</a><br/><a href={pastor.missionMorningSpotify} target="_blank" rel="noopener" className="mt-3 inline-block font-semibold text-brick-deep underline">Listen to Mission Morning on Spotify — Episode One</a></div>
+          <div className="border border-line bg-white p-6"><h3 className="text-2xl text-navy">Devotional encouragement</h3><p className="mt-3 text-ink/85">Explore articles, poetry and video or audio devotionals.</p><a href={pastor.blog} target="_blank" rel="noopener" className="mt-4 inline-block font-semibold text-brick-deep underline">Read the ministry blog</a><br/><a href="#mission-morning" className="mt-3 inline-block font-semibold text-brick-deep underline">Watch Mission Morning</a><br/><a href={pastor.missionMorningSpotify} target="_blank" rel="noopener" className="mt-3 inline-block font-semibold text-brick-deep underline">Listen to Mission Morning on Spotify — Episode One</a></div>
           <div className="border border-line bg-white p-6"><h3 className="text-2xl text-navy">Growing through prayer</h3><p className="mt-3 text-ink/85">Bring your concerns before God. We would be glad to pray with you.</p><Link href="/contact#prayer" className="mt-4 inline-block font-semibold text-brick-deep underline">Ask for prayer</Link></div>
           <div className="border border-line bg-white p-6"><h3 className="text-2xl text-navy">Study the Scriptures</h3><p className="mt-3 text-ink/85">Explore Jesus through our discipleship studies, or join us in person.</p><a href="#pathway" className="mt-4 inline-block font-semibold text-brick-deep underline">Explore the pathway</a></div>
         </div></div>
+      </section>
+      <section id="mission-morning" className="scroll-mt-32 border-t border-line">
+        <div className="wrap grid gap-8 py-16 md:grid-cols-[1.4fr_1fr] md:items-start md:py-20">
+          <MissionMorningPlayer />
+          <div>
+            <p className="label text-brick-deep">Encouragement for everyday life</p>
+            <h2 className="mt-3 text-4xl text-navy md:text-5xl">Mission Morning</h2>
+            <p className="mt-4 text-lg text-ink/85">Devotional reflections offering spiritual encouragement and helping us apply biblical truths to everyday life. Begin with Episode One, or choose from all 18 videos, including additional devotional reflections, using the controls below the player.</p>
+            <a href="https://www.youtube.com/playlist?list=PL-okhERy1_txpi5cXbFsZyPM7YLTOL_aR" target="_blank" rel="noopener" className="mt-4 inline-block font-semibold text-brick-deep underline">Open the playlist on YouTube</a>
+            <h3 className="mt-7 text-2xl text-navy">Prefer to listen?</h3>
+            <p className="mt-2 text-ink/85">Take Mission Morning with you as you go about your day.</p>
+            <a href={pastor.missionMorningSpotify} target="_blank" rel="noopener" className="btn btn-navy mt-4">Listen on Spotify — Episode One</a>
+          </div>
+        </div>
       </section>
       <section id="guided-study" className="scroll-mt-24">
         <div className="wrap grid gap-10 py-16 md:grid-cols-2 md:gap-16 md:py-24">
