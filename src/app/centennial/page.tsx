@@ -3,6 +3,7 @@ import Link from "next/link";
 import FaithWindow from "@/components/FaithWindow";
 import { FamilyForm } from "@/components/Forms";
 import Hundred from "@/components/Hundred";
+import ThanksgivingSlideshow from "@/components/ThanksgivingSlideshow";
 import { centennialStatus } from "@/lib/centennial";
 import { fmtDay } from "@/lib/schedule";
 import { centennial, months, servingPlaces } from "@/lib/site";
