@@ -113,7 +113,7 @@ export default function Visit() {
             </div>
             <div>
               <dt className="font-display text-2xl font-bold text-navy">We enjoy being together</dt>
-              <dd className="mt-2 text-ink/85">Our time together extends beyond the worship service. We enjoy getting to know one another, sharing our lives, and encouraging one another in our walk with God. We would love for you to stay a little while after worship and give us the opportunity to get to know you.</dd>
+              <dd className="mt-2 text-ink/85">Our time together extends beyond the worship service. We enjoy getting to know one another, sharing our lives, and encouraging one another in our walk with God. We also share a fellowship meal together on the 1st Sunday of every month. We would love for you to stay a little while after worship and give us the opportunity to get to know you.</dd>
             </div>
           </dl>
           <p className="mt-12 text-lg">
