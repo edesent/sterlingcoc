@@ -45,6 +45,7 @@ export default function Footer() {
               Facebook
             </a>
           </p>
+          <Link href="/contact#prayer" className="mt-4 inline-block text-lg font-semibold text-white underline decoration-white/60 underline-offset-4">Request Prayer</Link>
         </div>
       </div>
       <div className="border-t border-white/10">
