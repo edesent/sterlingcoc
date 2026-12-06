@@ -38,14 +38,11 @@ export default function About() {
                 </li>
               ))}
             </ol>
-            <p className="mt-10 border-l-4 border-glass bg-white/70 p-5">
-              We are gathering the fuller story for the centennial: names, photographs, baptisms, weddings, gospel
-              meetings. If your family has a piece of it,{" "}
-              <Link href="/contact" className="font-semibold text-brick-deep underline underline-offset-4">
-                please share it with us
-              </Link>
-              .
-            </p>
+            <div className="mt-10 border-l-4 border-glass bg-white/70 p-5">
+              <h3 className="text-2xl text-navy">Help us tell our story</h3>
+              <p className="mt-3 text-ink/85">Our story lives in the memories of generations. As we prepare for the Centennial, we invite current and former members, friends and neighbors to share memories of worship, fellowship, baptisms, weddings, gospel meetings and service. If you have historical photographs or documents, please tell us about them too.</p>
+              <Link href="/contact" className="btn btn-navy mt-5">Share a Memory</Link>
+            </div>
           </div>
 
           <div className="prose-church text-lg text-ink/90">
