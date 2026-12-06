@@ -4,7 +4,7 @@ import Link from "next/link";
 import PageHead from "@/components/PageHead";
 import Phone from "@/components/Phone";
 import { fmtTime, nextService, relativeDay } from "@/lib/schedule";
-import { church, pastor, services } from "@/lib/site";
+import { church, services } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Visit",
@@ -85,35 +85,43 @@ export default function Visit() {
           <dl className="mt-10 grid gap-x-14 gap-y-9 md:grid-cols-2">
             <div>
               <dt className="font-display text-2xl font-bold text-navy">We sing together</dt>
-              <dd className="mt-2 text-ink/85">The singing is congregational and without instruments. You will hear every voice in the room, and you are welcome to add yours or simply listen.</dd>
+              <dd className="mt-2 text-ink/85">We worship God through congregational singing, encouraging one another as we lift our voices together in praise. Our singing is a cappella (without musical instruments), and you are welcome to join in or simply listen.</dd>
             </div>
             <div>
               <dt className="font-display text-2xl font-bold text-navy">We share the Lord’s Supper</dt>
-              <dd className="mt-2 text-ink/85">Each Sunday we remember Jesus’ death and resurrection with bread and the cup. No one will single you out either way.</dd>
+              <dd className="mt-2 text-ink/85">Each Sunday, we gather around the Lord’s Table to remember the sacrifice of Jesus Christ, celebrate the hope we have through his resurrection, and reflect on the love that unites us as his people. This is a meaningful part of our worship together.</dd>
             </div>
             <div>
               <dt className="font-display text-2xl font-bold text-navy">We open the Bible</dt>
-              <dd className="mt-2 text-ink/85">{pastor.first} teaches plainly from Scripture. Bring a Bible if you have one. If you do not, we will hand you one.</dd>
+              <dd className="mt-2 text-ink/85">We believe the Scriptures help us know God, understand his will for our lives, and grow into the likeness of Jesus. Through Bible study and preaching, we explore how God’s Word speaks to our everyday lives. Bring your Bible if you have one, or we will be happy to provide one.</dd>
+            </div>
+            <div>
+              <dt className="font-display text-2xl font-bold text-navy">We pray together</dt>
+              <dd className="mt-2 text-ink/85">Prayer is an important part of our life together. We give thanks to God, seek his guidance, and bring before him the needs of our congregation, our community and others. If there is something weighing on your heart, we would welcome the opportunity to pray with you. <Link href="/contact#prayer" className="mt-2 block font-semibold text-brick-deep underline underline-offset-4">Request prayer</Link></dd>
+            </div>
+            <div>
+              <dt className="font-display text-2xl font-bold text-navy">We give with grateful hearts</dt>
+              <dd className="mt-2 text-ink/85">Giving is an expression of our gratitude to God and helps support the work of the church and our service to others. An offering is collected during worship, but as our guest, please feel no obligation to contribute.</dd>
             </div>
             <div>
               <dt className="font-display text-2xl font-bold text-navy">Children are welcome</dt>
-              <dd className="mt-2 text-ink/85">There are Bible classes for children at 10:00, and they are welcome in worship with you. A little noise does not bother us.</dd>
+              <dd className="mt-2 text-ink/85">Children are a precious part of our church family. We offer Bible classes for children at 10:00 a.m., and we welcome them to participate in worship alongside their families. We are grateful for the opportunity to help another generation discover the love of God.</dd>
             </div>
             <div>
-              <dt className="font-display text-2xl font-bold text-navy">Wear what you have</dt>
-              <dd className="mt-2 text-ink/85">Some people dress up and some come in jeans and boots. Either is fine.</dd>
+              <dt className="font-display text-2xl font-bold text-navy">Come as you are</dt>
+              <dd className="mt-2 text-ink/85">Whether you prefer to dress up or feel more comfortable in jeans and boots, you are welcome here. What matters to us is not what you wear, but the opportunity to worship God and get to know you.</dd>
             </div>
             <div>
-              <dt className="font-display text-2xl font-bold text-navy">Nobody will ask you for money</dt>
-              <dd className="mt-2 text-ink/85">An offering is taken as part of worship for our members. As our guest, please let the plate pass.</dd>
+              <dt className="font-display text-2xl font-bold text-navy">We enjoy being together</dt>
+              <dd className="mt-2 text-ink/85">Our time together extends beyond the worship service. We enjoy getting to know one another, sharing our lives, and encouraging one another in our walk with God. We would love for you to stay a little while after worship and give us the opportunity to get to know you.</dd>
             </div>
           </dl>
           <p className="mt-12 text-lg">
-            Have a question first?{" "}
+            Have a question before visiting? We would love to hear from you.{" "}
             <Link href="/contact" className="font-semibold text-brick-deep underline underline-offset-4">
               Send us a note
             </Link>{" "}
-            and we will answer it.
+            and we will be happy to help.
           </p>
         </div>
       </section>
