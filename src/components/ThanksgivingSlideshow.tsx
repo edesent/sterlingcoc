@@ -1,8 +1,16 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 
-// Populate with approved local photo paths and descriptive alt text.
-const slides: { src: string; alt: string }[] = [];
+const slides: { src: string; alt: string }[] = [
+  { src: "/photos/thanksgiving/facility-electrical-upgrade.jpg", alt: "Volunteers installing a new electrical panel on the fellowship hall" },
+  { src: "/photos/thanksgiving/facility-painting-1.jpg", alt: "Volunteers painting the fellowship hall walls ahead of the Thanksgiving service" },
+  { src: "/photos/thanksgiving/facility-painting-2.jpg", alt: "Volunteers repainting the fellowship hall window trim" },
+  { src: "/photos/thanksgiving/facility-painting-3.jpg", alt: "Volunteers finishing wall and trim work in the fellowship hall" },
+  { src: "/photos/thanksgiving/fellowship-hall-set-1.jpg", alt: "The fellowship hall set with tables for the Community Thanksgiving Service" },
+  { src: "/photos/thanksgiving/fellowship-hall-set-2.jpg", alt: "Tables decorated with fall centerpieces in the fellowship hall" },
+  { src: "/photos/thanksgiving/fellowship-hall-centerpiece.jpg", alt: "A Thanksgiving welcome table with a harvest backdrop and centerpiece" },
+  { src: "/photos/thanksgiving/fellowship-hall-set-3.jpg", alt: "The fellowship hall ready to welcome guests for the Community Thanksgiving Service" },
+];
 export default function ThanksgivingSlideshow() {
   const ref = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
