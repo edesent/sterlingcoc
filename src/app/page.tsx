@@ -114,6 +114,16 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="border-t border-line bg-paper-deep">
+        <div className="wrap py-12 text-center md:py-16">
+          <p className="label text-brick-deep">You don’t have to walk alone</p>
+          <h2 className="mt-3 text-4xl text-navy md:text-5xl">How can we pray for you?</h2>
+          <p className="mx-auto mt-5 max-w-3xl text-lg text-ink/85">Whatever you may be facing, we would welcome the opportunity to pray with you and for you. You don’t have to be a member of our congregation to ask for prayer.</p>
+          <Link href="/contact#prayer" className="btn btn-navy mt-7">Submit a prayer request</Link>
+          <p className="mt-5 text-lg italic text-ink/85">“Pray for each other.” — James 5:16</p>
+        </div>
+      </section>
+
       <section className="border-t border-line bg-navy text-white">
         <div className="wrap grid items-center gap-6 py-12 md:grid-cols-[1fr_auto] md:gap-12 md:py-16">
           <div><p className="label text-glass-light">Growing in Christ</p><h2 className="mt-3 text-4xl md:text-5xl">Becoming more like Jesus, together.</h2><p className="mt-4 max-w-3xl text-lg text-white/90">Explore the Scriptures at your own pace, request a guided Bible study, or find encouragement for your everyday walk with God.</p></div>
