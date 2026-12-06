@@ -192,12 +192,13 @@ export default function Minister() {
                 Sermon archive
               </Link>
               <a href={pastor.blog} target="_blank" rel="noopener" className="btn btn-line text-navy">
-                His blog
+                Read Richard’s writings
               </a>
-              <a href={pastor.channel} target="_blank" rel="noopener" className="btn btn-line text-navy">
-                Mission Mornings
+              <a href={pastor.missionMorningSpotify} target="_blank" rel="noopener" className="btn btn-line text-navy">
+                Listen to Mission Morning on Spotify
               </a>
             </div>
+            <p className="mt-4 text-lg text-ink/85">Mission Morning is a series of audio devotionals offering spiritual encouragement for everyday life. Start with Episode One of Season One.</p>
           </div>
         </div>
       </section>
