@@ -39,17 +39,17 @@ export default function Centennial() {
       </section>
 
       <section>
-        <div className="wrap grid items-center gap-10 py-16 md:grid-cols-2 md:py-20">
+        <div className="wrap grid items-start gap-8 py-16 md:grid-cols-2 md:gap-12 md:py-20">
           <div>
             <p className="label text-brick-deep">November 2026</p>
             <h2 className="mt-3 text-4xl text-navy md:text-5xl">Building on What God Is Already Doing</h2>
             <p className="mt-4 text-lg text-ink/85">As we prepare for our Centennial year, we are encouraged by what we have already experienced together. Our congregation worked together to improve our facilities and welcome more than 100 people to our Community Thanksgiving Service and fellowship meal, with four churches participating.</p>
             <p className="mt-4 text-lg text-ink/85">We are grateful for the opportunity to serve our neighbors and look forward with faith to what lies ahead.</p>
           </div>
-          <div className="border border-line bg-paper-deep p-6 text-center md:p-9">
+          <div className="border border-line bg-paper-deep p-5 text-center md:p-7">
             <p className="label text-brick-deep">Community Thanksgiving · November 2026</p>
-            <h3 className="mt-3 text-3xl text-navy md:text-4xl">A Glimpse of What God Can Accomplish Through Us</h3>
-            <div className="my-6 grid grid-cols-2 divide-x divide-line border-y border-line py-6">
+            <h3 className="mt-3 text-2xl text-navy md:text-3xl">A Glimpse of What God Can Accomplish Through Us</h3>
+            <div className="my-4 grid grid-cols-2 divide-x divide-line border-y border-line py-4">
               <div className="px-2">
                 <p className="time text-4xl font-semibold text-navy md:text-5xl">100+</p>
                 <p className="mt-2 text-lg text-ink/85">People welcomed</p>
@@ -59,9 +59,9 @@ export default function Centennial() {
                 <p className="mt-2 text-lg text-ink/85">Churches participating</p>
               </div>
             </div>
-            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="mx-auto h-10 w-10 text-brick-deep"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0l-1 1-1-1a5.5 5.5 0 0 0-7.8 7.8l8.8 8.8 8.8-8.8a5.5 5.5 0 0 0 0-7.8Z"/><path d="M7 12h3l2-3 2 6 2-3h2"/></svg>
-            <p className="mt-4 font-display text-2xl text-navy">One Community. A Shared Thanksgiving.</p>
-            <blockquote className="mt-4 text-lg italic text-ink/85">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="mx-auto h-8 w-8 text-brick-deep"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0l-1 1-1-1a5.5 5.5 0 0 0-7.8 7.8l8.8 8.8 8.8-8.8a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+            <p className="mt-3 font-display text-xl text-navy">One Community. A Shared Thanksgiving.</p>
+            <blockquote className="mt-3 text-lg italic text-ink/85">
               <p>“To him who is able to do immeasurably more than all we ask or imagine…”</p>
               <cite className="mt-2 block text-base not-italic text-brick-deep">Ephesians 3:20</cite>
             </blockquote>
