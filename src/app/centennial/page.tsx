@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import FaithWindow from "@/components/FaithWindow";
 import { FamilyForm } from "@/components/Forms";
-import ThanksgivingSlideshow from "@/components/ThanksgivingSlideshow";
 import Hundred from "@/components/Hundred";
 import { centennialStatus } from "@/lib/centennial";
 import { fmtDay } from "@/lib/schedule";
@@ -47,7 +46,26 @@ export default function Centennial() {
             <p className="mt-4 text-lg text-ink/85">As we prepare for our Centennial year, we are encouraged by what we have already experienced together. Our congregation worked together to improve our facilities and welcome more than 100 people to our Community Thanksgiving Service and fellowship meal, with four churches participating.</p>
             <p className="mt-4 text-lg text-ink/85">We are grateful for the opportunity to serve our neighbors and look forward with faith to what lies ahead.</p>
           </div>
-          <ThanksgivingSlideshow />
+          <div className="border border-line bg-paper-deep p-6 text-center md:p-9">
+            <p className="label text-brick-deep">Community Thanksgiving · November 2026</p>
+            <h3 className="mt-3 text-3xl text-navy md:text-4xl">A Glimpse of What God Can Accomplish Through Us</h3>
+            <div className="my-6 grid grid-cols-2 divide-x divide-line border-y border-line py-6">
+              <div className="px-2">
+                <p className="time text-4xl font-semibold text-navy md:text-5xl">100+</p>
+                <p className="mt-2 text-lg text-ink/85">People welcomed</p>
+              </div>
+              <div className="px-2">
+                <p className="time text-4xl font-semibold text-navy md:text-5xl">4</p>
+                <p className="mt-2 text-lg text-ink/85">Churches participating</p>
+              </div>
+            </div>
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="mx-auto h-10 w-10 text-brick-deep"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0l-1 1-1-1a5.5 5.5 0 0 0-7.8 7.8l8.8 8.8 8.8-8.8a5.5 5.5 0 0 0 0-7.8Z"/><path d="M7 12h3l2-3 2 6 2-3h2"/></svg>
+            <p className="mt-4 font-display text-2xl text-navy">One Community. A Shared Thanksgiving.</p>
+            <blockquote className="mt-4 text-lg italic text-ink/85">
+              <p>“To him who is able to do immeasurably more than all we ask or imagine…”</p>
+              <cite className="mt-2 block text-base not-italic text-brick-deep">Ephesians 3:20</cite>
+            </blockquote>
+          </div>
         </div>
       </section>
 
