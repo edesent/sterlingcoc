@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import FaithWindow from "@/components/FaithWindow";
 import { FamilyForm } from "@/components/Forms";
+import ThanksgivingSlideshow from "@/components/ThanksgivingSlideshow";
 import Hundred from "@/components/Hundred";
 import { centennialStatus } from "@/lib/centennial";
 import { fmtDay } from "@/lib/schedule";
@@ -14,6 +15,8 @@ export const metadata: Metadata = {
 };
 
 export default function Centennial() {
+  const themes = [["Remember","What has God done among us? Rediscovering our heritage and remembering God's faithfulness."],["Give Thanks","What do we have to be thankful for? Honoring those who have served before us."],["Learn","How can we grow in our understanding of God? Deepening our knowledge of Scripture."],["Pray","Who and what should we be praying for? Praying for one another and our community."],["Serve","How can we better love our neighbors? Finding practical opportunities to serve."],["Invite","Who could we welcome into our lives? Building relationships and extending invitations."],["Renew","What might God want to renew in us? Renewing our commitment to Christ."],["Dream","What could God accomplish through us? Exploring possibilities for our congregation and community."],["Commit","What kind of church do we want to become? Preparing for our second century of ministry."],["Celebrate & Send","How will we carry this heritage forward? Celebrating God's faithfulness and looking ahead with faith."]];
+  const journey = months.map((month, i) => ({ ...month, focus: themes[i][0], detail: themes[i][1] }));
   const status = centennialStatus();
   const serviceDay = fmtDay(centennial.serviceDate, { weekday: "long", month: "long", day: "numeric", year: "numeric" });
   const over = status.daysToService < 0;
@@ -37,15 +40,41 @@ export default function Centennial() {
       </section>
 
       <section>
+        <div className="wrap grid items-center gap-10 py-16 md:grid-cols-2 md:py-20">
+          <div>
+            <p className="label text-brick-deep">November 2026</p>
+            <h2 className="mt-3 text-4xl text-navy md:text-5xl">Building on What God Is Already Doing</h2>
+            <p className="mt-4 text-lg text-ink/85">As we prepare for our Centennial year, we are encouraged by what we have already experienced together. Our congregation worked together to improve our facilities and welcome more than 100 people to our Community Thanksgiving Service and fellowship meal, with four churches participating.</p>
+            <p className="mt-4 text-lg text-ink/85">We are grateful for the opportunity to serve our neighbors and look forward with faith to what lies ahead.</p>
+          </div>
+          <ThanksgivingSlideshow />
+        </div>
+      </section>
+
+      <section>
         <div className="wrap py-16 md:py-24">
           <div className="max-w-3xl">
             <h2 className="text-4xl text-navy md:text-5xl">Ten months. Ten panes of glass.</h2>
             <p className="mt-4 text-lg text-ink/85">
-              You know the tall window at the front of our building. For 2027 we have drawn it with ten panes, one for each month from January to October. Each lights as its month begins. Choose a pane to see what that month holds. When the tenth is lit, it will be Centennial Sunday.
+              You know the tall window at the front of our building. For 2027 we have drawn it with ten panes, one for each month from January to October. Each lights as its month begins. Choose a pane to explore a proposed spiritual emphasis for that month. We will shape the details together as the year unfolds. When the tenth is lit, it will be Centennial Sunday.
             </p>
           </div>
           <div className="mt-12">
-            <FaithWindow months={months} phase={status.phase} lit={status.lit} current={status.current} />
+            <FaithWindow months={journey} phase={status.phase} lit={status.lit} current={status.current} />
+          </div>
+        </div>
+      </section>
+
+      <section className="border-t border-line">
+        <div className="wrap grid gap-8 py-16 md:grid-cols-2 md:py-20">
+          <div>
+            <p className="label text-brick-deep">Our 2027 preaching journey</p>
+            <h2 className="mt-3 text-4xl text-navy md:text-5xl">Faithful and Faith-Filled</h2>
+            <p className="mt-3 font-display text-2xl text-navy">A Journey Through Hebrews 11</p>
+          </div>
+          <div className="text-lg text-ink/85">
+            <p>Throughout our Centennial journey, we will explore the lives of men and women who trusted God, discovering what it means to live faithfully because we serve a faithful God.</p>
+            <p className="mt-4">Beginning January 3 and culminating on Centennial Sunday with Hebrews 12:1–3, we will reflect on our own calling to run with perseverance the race marked out for us.</p>
           </div>
         </div>
       </section>
@@ -116,7 +145,7 @@ export default function Centennial() {
               here, or your parents or grandparents did, this day is yours too.
             </p>
             <p className="mt-4 text-lg text-ink/85">
-              The Church of Christ was organized in Sterling City in 1899. Do you have photographs, bulletins or stories from the church’s earlier years? We would love to see them.
+              The Church of Christ was organized in Sterling City in 1899. Every generation has contributed to our story. Whether you are a current or former member, a friend or a neighbor, we would love to hear your memories and learn about photographs, bulletins or other historical materials you may have.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Link href="/contact" className="btn btn-navy">Share a memory</Link>
