@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageHead from "@/components/PageHead";
+import MissionMorningPlayer from "@/components/MissionMorningPlayer";
 import { ContactForm } from "@/components/Forms";
 import { church, pastor, sermons, services } from "@/lib/site";
 import { fmtTime } from "@/lib/schedule";
@@ -105,14 +106,12 @@ export default function Grow() {
         </div></div>
       </section>
       <section id="mission-morning" className="scroll-mt-32 border-t border-line">
-        <div className="wrap grid gap-8 py-16 md:grid-cols-[1.4fr_1fr] md:items-center md:py-20">
-          <div className="aspect-video bg-black">
-            <iframe className="h-full w-full" src="https://www.youtube-nocookie.com/embed/VXfAw4Jy2Ak?list=PL-okhERy1_txpi5cXbFsZyPM7YLTOL_aR&amp;autoplay=0" title="Mission Morning — Episode One and video playlist" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowFullScreen />
-          </div>
+        <div className="wrap grid gap-8 py-16 md:grid-cols-[1.4fr_1fr] md:items-start md:py-20">
+          <MissionMorningPlayer />
           <div>
             <p className="label text-brick-deep">Encouragement for everyday life</p>
             <h2 className="mt-3 text-4xl text-navy md:text-5xl">Mission Morning</h2>
-            <p className="mt-4 text-lg text-ink/85">Devotional reflections offering spiritual encouragement and helping us apply biblical truths to everyday life. Begin with Episode One, or explore the other episodes using the player’s playlist controls.</p>
+            <p className="mt-4 text-lg text-ink/85">Devotional reflections offering spiritual encouragement and helping us apply biblical truths to everyday life. Begin with Episode One, or choose from all 18 videos, including additional devotional reflections, using the controls below the player.</p>
             <a href="https://www.youtube.com/playlist?list=PL-okhERy1_txpi5cXbFsZyPM7YLTOL_aR" target="_blank" rel="noopener" className="mt-4 inline-block font-semibold text-brick-deep underline">Open the playlist on YouTube</a>
             <h3 className="mt-7 text-2xl text-navy">Prefer to listen?</h3>
             <p className="mt-2 text-ink/85">Take Mission Morning with you as you go about your day.</p>
