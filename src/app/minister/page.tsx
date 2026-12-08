@@ -36,7 +36,7 @@ export default function Minister() {
                     alt="Richard and Hannah Beadle embracing outdoors beneath a white architectural canopy"
                     fill
                     sizes="(min-width: 1024px) 44vw, 100vw"
-                    className="object-cover object-[50%_57%] scale-[1.35] origin-[50%_57%]"
+                    className="object-cover object-[50%_22%] scale-[1.65] origin-[50%_15%]"
                     priority
                   />
                 </div>
