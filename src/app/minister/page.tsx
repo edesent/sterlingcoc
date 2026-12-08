@@ -18,7 +18,7 @@ export default function Minister() {
       <section className="border-b border-line bg-paper-deep">
         <div className="wrap py-14 md:py-20">
           <p className="label text-brick-deep">{`Our ${pastor.title.toLowerCase()}`}</p>
-          <h1 className="mt-3 text-[2.6rem] text-navy md:text-6xl">{`Meet ${pastor.first} and ${pastor.wife} Beadle.`}</h1>
+          <h1 className="mt-3 text-balance text-[2.6rem] text-navy md:text-6xl">{`Meet ${pastor.first} and ${pastor.wife} Beadle.`}</h1>
           <p className="mt-5 max-w-5xl text-xl text-ink/85">
         {pastor.first} and {pastor.wife}, together with their family, came to Sterling City in 2026. Richard began serving as our minister on June 7, 2026. They are grateful for the opportunity to serve alongside this congregation and to become part of the wider Sterling City community.
       </p>
@@ -99,9 +99,9 @@ export default function Minister() {
                 </div>
               </li>
             </ol>
-            <figure className="mt-8 max-w-sm">
+            <figure className="mx-auto mt-8 w-1/2 max-w-48">
               <div className="border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(10,43,26,0.55)]">
-                <Image src="/photos/richard-and-wife-hillside.jpg" alt="Richard and Hannah together on a green hillside" width={1500} height={2000} sizes="(min-width: 1024px) 384px, 90vw" className="block h-auto w-full" />
+                <Image src="/photos/richard-and-wife-hillside.jpg" alt="Richard and Hannah together on a green hillside" width={1500} height={2000} sizes="(min-width: 1024px) 192px, 45vw" className="block h-auto w-full" />
               </div>
             </figure>
           </div>
