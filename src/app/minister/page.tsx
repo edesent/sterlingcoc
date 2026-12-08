@@ -31,12 +31,12 @@ export default function Minister() {
             <figure className="mb-12">
               <div className="border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(10,43,26,0.55)]">
                 <Image
-                  src="/photos/richard-beadle-and-wife-portrait.jpg"
-                  alt="Richard and Hannah Beadle standing together in front of a red brick wall and stained-glass windows"
-                  width={2000}
-                  height={1557}
+                  src="/photos/IMG_3103.jpeg"
+                  alt="Richard and Hannah Beadle embracing outdoors beneath a white architectural canopy"
+                  width={1024}
+                  height={1536}
                   sizes="(min-width: 1024px) 44vw, 100vw"
-                  className="block h-auto w-full"
+                  className="block aspect-[4/3] w-full object-cover object-[50%_57%]"
                   priority
                 />
               </div>
