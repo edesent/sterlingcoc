@@ -19,12 +19,12 @@ const timeline = [
 ];
 
 const gallery = [
-  { label: "Worshiping together", src: "/photos/church-building-steeple.jpg", placeholder: true },
-  { label: "Sharing meals and fellowship", src: "/photos/thanksgiving/fellowship-hall-set-1.jpg", placeholder: false },
-  { label: "Growing together in faith", src: null, placeholder: true },
-  { label: "Serving together", src: "/photos/thanksgiving/facility-painting-1.jpg", placeholder: false },
-  { label: "Friendship across generations", src: null, placeholder: true },
-  { label: "Welcoming our neighbors", src: "/photos/thanksgiving/fellowship-hall-set-2.jpg", placeholder: false },
+  { label: "Sharing life together", src: "/photos/preview-sharing-life.jpeg", placeholder: false },
+  { label: "Friendship across generations", src: "/photos/preview-friendship.jpeg", placeholder: false },
+  { label: "Growing together", src: "/photos/preview-growing.jpeg", placeholder: false },
+  { label: "Serving our neighbors", src: "/photos/preview-serving.jpeg", placeholder: false },
+  { label: "Worshipping together", src: "/photos/preview-worship.jpeg", placeholder: false },
+  { label: "A place to belong", src: "/photos/preview-belonging.jpeg", placeholder: false },
 ];
 
 export default function About() {
@@ -77,7 +77,7 @@ export default function About() {
           <div>
             <h2 className="text-4xl text-navy">Life Together</h2>
             <p className="mt-4 text-lg text-ink/85">A glimpse of the relationships, shared experiences and everyday moments that make up our life as a church family.</p>
-            <p className="mt-4 border-l-4 border-brick pl-4 text-sm text-ink/85">Preview only: existing church photographs and illustrative photo spaces. Final photographs of congregational life will be selected before publication.</p>
+            <p className="mt-4 border-l-4 border-brick pl-4 text-sm text-ink/85">Preview only: these illustrative photographs do not depict our congregation. They will be replaced with authentic congregational photographs before publication.</p>
             <div className="mt-6 grid grid-cols-2 gap-4">
               {gallery.map((photo) => (
                 <figure key={photo.label}>
