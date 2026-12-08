@@ -45,6 +45,7 @@ export default function Minister() {
             <div className="mb-0">
               <h2 className="text-3xl text-navy">Serving together</h2>
               <p className="mt-3 text-lg text-ink/85">Hannah shares Richard’s passion for serving God and encouraging others. Wherever they serve together, Hannah offers significant support through Bible studies, children’s ministry, hospitality and communications. Together, it is their goal to build meaningful relationships within the congregation and the wider community.</p>
+              <p className="mt-4 text-lg text-ink/85">Originally from Jamaica and Grenada respectively, Richard and Hannah are grateful to be making Sterling City their home.</p>
 
             </div>
 
@@ -118,7 +119,6 @@ export default function Minister() {
             </div>
             <p className="mt-3 text-base text-muted">The Beadle family.</p>
             <div className="mt-6">
-              <p className="mt-4 text-lg text-ink/85">Originally from Jamaica and Grenada respectively, Richard and Hannah are grateful to be making Sterling City their home.</p>
               <p className="mt-4 text-lg text-ink/85">They are both fun-loving and creative, sharing a love of theatre and enjoying a good evening of karaoke. Hannah has a background in education and the sciences and is currently pursuing biblical studies. Richard enjoys writing, creative expression and sports — and is always happy to show off his three-point hook shot to any teenager who dares to challenge him to a game of one-on-one basketball!</p>
               <p className="mt-4 text-ink/85">For those interested in learning a little more about Richard’s background and personal writings, you are welcome to <a href={pastor.blog} target="_blank" rel="noopener" className="font-semibold text-brick-deep underline underline-offset-4">visit his personal blog</a>.</p>
             </div>
