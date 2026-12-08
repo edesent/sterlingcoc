@@ -49,6 +49,69 @@ export default function Minister() {
               <p className="mt-4 text-ink/85">For those interested in learning a little more about Richard’s background and personal writings, you are welcome to <a href={pastor.blog} target="_blank" rel="noopener" className="font-semibold text-brick-deep underline underline-offset-4">visit his personal blog</a>.</p>
             </div>
           </div>
+          <div className="border border-line bg-paper-deep p-6 md:p-9">
+            <div className="mb-7 grid grid-cols-[6.5rem_1fr] items-center gap-5 sm:grid-cols-[9rem_1fr]">
+              <Image
+                src="/photos/richard-beadle-avatar.jpg"
+                alt="Richard Beadle wearing glasses and a green shirt"
+                width={160}
+                height={160}
+                sizes="9rem"
+                className="aspect-square w-full border-4 border-white object-cover object-center shadow-[0_12px_28px_-14px_rgba(10,43,26,0.6)]"
+              />
+              <div>
+                <h2 className="text-3xl text-navy">Send {pastor.first} a note</h2>
+                <p className="mt-2 text-ink/85">Have a question, a prayer request, or simply want to introduce yourself? Use the form below to get in touch with Richard.</p>
+              </div>
+            </div>
+            <ContactForm topic={`A note for ${pastor.first}`} button={`Send to ${pastor.first}`} messageLabel="Say hello, ask a question, or arrange a visit" />
+          </div>
+          <div>
+            <h2 className="text-4xl text-navy">Three ways to connect with the Beadles</h2>
+            <ol className="mt-8 space-y-8">
+              <li className="grid grid-cols-[3rem_1fr] gap-4">
+                <span className="time font-display text-4xl font-black text-brick">1</span>
+                <div>
+                  <h3 className="text-2xl text-navy">Come and worship with us</h3>
+                  <p className="mt-1.5 text-ink/85">
+                    Worship is at <span className="time font-semibold">{fmtTime(worship.time24)}</span>. Stay a few minutes afterward and
+                    introduce yourself.
+                  </p>
+                </div>
+              </li>
+              <li className="grid grid-cols-[3rem_1fr] gap-4">
+                <span className="time font-display text-4xl font-black text-brick">2</span>
+                <div>
+                  <h3 className="text-2xl text-navy">Let’s get to know each other</h3>
+                  <p className="mt-1.5 text-ink/85">
+                    Whether through a home visit or over a cup of coffee at his favorite local coffee shop, Richard would welcome the opportunity to get to know you, hear your story, or explore questions about faith and life together.
+                  </p>
+                </div>
+              </li>
+              <li className="grid grid-cols-[3rem_1fr] gap-4">
+                <span className="time font-display text-4xl font-black text-brick">3</span>
+                <div>
+                  <h3 className="text-2xl text-navy">We’re here to help</h3>
+                  <p className="mt-1.5 text-ink/85">
+                    <Phone className="time font-semibold text-brick-deep underline underline-offset-4" />. If you would appreciate prayer, spiritual encouragement, a hospital visit, or simply someone to talk with, please feel free to contact us.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div>
+            <div className="border-[6px] border-white shadow-[0_18px_40px_-18px_rgba(10,43,26,0.55)]">
+              <Image
+                src="/photos/beadle-family-overlook.jpg"
+                alt="The Beadle family, Richard, Hannah and their three children, smiling together on a hilltop under a cloudy sky"
+                width={2000}
+                height={1500}
+                sizes="(min-width: 768px) 44vw, 100vw"
+                className="block h-auto w-full"
+              />
+            </div>
+            <p className="mt-3 text-base text-muted">The Beadle family.</p>
+          </div>
         </div>
       </section>
 
