@@ -43,8 +43,13 @@ export default function Minister() {
               </div>
               <figcaption className="mt-3 text-base text-muted">{pastor.first} and {pastor.wife} Beadle.</figcaption>
             </figure>
-            <div className="mb-0">
+            <div className="mb-0 flow-root">
               <h2 className="text-3xl text-navy">A Little More About the Beadles</h2>
+              <figure className="mx-auto mt-3 mb-4 w-[65%] max-w-[15rem] sm:float-right sm:ml-5 sm:mr-0 sm:mb-3 sm:w-[46%]">
+                <div className="relative aspect-[3/4] overflow-hidden border-4 border-white shadow-sm">
+                  <Image src="/photos/beadles-sterling-county-line.jpg" alt="Richard and Hannah beside the Sterling County sign" fill sizes="(min-width: 1024px) 22vw, (min-width: 640px) 44vw, 65vw" className="object-cover" />
+                </div>
+              </figure>
               <p className="mt-3 text-lg text-ink/85">Richard and Hannah are fun-loving and creative, and both enjoy a good evening of karaoke. They also share a love of theatre. In addition to biblical studies, Richard also has a background in theatrical performance and is trained in radio and television production; while Hannah has her degree in the sciences, a background in elementary teaching, volunteering in adult literacy, and is currently pursuing biblical studies.</p>
               <p className="mt-4 text-lg text-ink/85">Richard loves sports, too, and is always happy to show off his three-point hook shot to any teenager who dares to challenge him to a game of one-on-one basketball!</p>
               <p className="mt-4 text-ink/85">For those interested in learning a little more about Richard’s background and personal writings, you are welcome to <a href={pastor.blog} target="_blank" rel="noopener" className="font-semibold text-brick-deep underline underline-offset-4">visit his personal blog</a>.</p>
