@@ -90,10 +90,11 @@ export default function FaithWindow({
             width={WIN.w + 4}
             height={WIN.paneH + 4}
             fill="none"
-            stroke="var(--brick)"
-            strokeWidth="4"
+            stroke="#ffdb80"
+            strokeWidth="12"
             pointerEvents="none"
           />
+          <rect x={WIN.x} y={panes[active].y} width={WIN.w} height={WIN.paneH} fill="#ffdb80" fillOpacity=".45" pointerEvents="none"/>
           {/* month names beside the panes */}
           {panes.map((p) => (
             <text
@@ -116,6 +117,22 @@ export default function FaithWindow({
 
       <div className="mx-auto max-w-3xl">
         <div className="mb-4 grid grid-cols-5 gap-2 sm:grid-cols-10" aria-label="Choose a month">{months.map((month,i)=><button key={month.name} type="button" aria-pressed={active===i} onClick={()=>setActive(i)} className={`min-h-12 border border-line px-1 text-sm font-semibold ${active===i ? "bg-navy text-white" : "bg-white/70 text-navy"}`}>{month.name.slice(0,3)}</button>)}</div>
+        <div className="grid items-center gap-6 sm:grid-cols-[minmax(0,13rem)_1fr] md:gap-10">
+          <div className="mx-auto w-full max-w-[13rem]">
+            <p className="label mb-3 text-center text-brick-deep">The window in focus</p>
+            <svg viewBox="75 280 220 442" className={preview ? "window-preview w-full" : "w-full"} aria-label="Enlarged sanctuary window">
+              <rect x={WIN.x-5} y={top-5} width={WIN.w+10} height={bottom-top+10} fill="var(--navy-deep)"/>
+              {panes.map(p=><g key={p.index} className="pane" data-lit={preview || p.index<lit} data-active={p.index===active} style={{["--i" as string]:p.index}} role="button" tabIndex={0} aria-label={months[p.index].name} aria-pressed={p.index===active} onClick={()=>setActive(p.index)} onKeyDown={e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();setActive(p.index)}}}>
+                {p.pieces.map((pc,k)=><path key={k} d={pc.d} fill={pc.fill} stroke="var(--navy-deep)" strokeWidth="1.6"/>)}
+                <rect x={p.x} y={p.y} width={p.w} height={p.h} fill="transparent" stroke="var(--navy-deep)" strokeWidth="3"/>
+              </g>)}
+              {[1,2,3].map(i=><path key={i} d={`M${WIN.x+WIN.w*i/4} ${top}V${bottom}`} stroke="#e0d4b9" strokeWidth="3" pointerEvents="none"/>)}
+              <rect x={WIN.x} y={panes[active].y} width={WIN.w} height={WIN.paneH} fill="#ffdb80" fillOpacity=".38" stroke="#e5ad43" strokeWidth="5" pointerEvents="none"/>
+              {panes.map(p=><text key={p.index} x={WIN.x-12} y={p.y+p.h/2+5} textAnchor="end" fontSize="15" fontWeight={p.index===active?800:500} fill={p.index===active?"var(--brick-deep)":"var(--navy)"}>{months[p.index].name.slice(0,3).toUpperCase()}</text>)}
+              <path d={`M278 ${panes[active].y+WIN.paneH/2}h13l-5 -5m5 5l-5 5`} stroke="var(--brick-deep)" strokeWidth="3" fill="none"/>
+            </svg>
+            <p className="mt-2 text-center text-sm text-muted">Gold marks the selected month.</p>
+          </div>
         <div aria-live="polite" className="border-l-4 border-brick bg-white/70 p-6 md:p-8">
           <p className="label flex flex-wrap items-center gap-x-3 text-brick-deep">
             <span>
@@ -148,6 +165,7 @@ export default function FaithWindow({
               Later →
             </button>
           </div>
+        </div>
         </div>
       </div>
     </div>
