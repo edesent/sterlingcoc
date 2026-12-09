@@ -41,27 +41,25 @@ export default function FaithWindow({
             : "Still to come";
 
   return (
-    <div className="grid items-center gap-10 md:grid-cols-[minmax(0,24rem)_1fr] lg:gap-16">
-      <div className="mx-auto w-full max-w-[19rem] md:max-w-none">
-        <svg viewBox="0 0 400 760" className={preview ? "window-preview w-full" : "w-full"} role="img" aria-label="A drawing of the church front. Its tall window has ten panes, one for each month of the centennial year.">
+    <div className="mx-auto max-w-6xl space-y-6">
+      <div className="mx-auto w-full">
+        <svg viewBox="-1140 0 2260 750" className={preview ? "window-preview w-full" : "w-full"} role="img" aria-label="A drawing of the church front. Its tall window has ten panes, one for each month of the centennial year.">
           <defs>
-            <pattern id="facade-brick" width="32" height="16" patternUnits="userSpaceOnUse">
-              <rect width="32" height="16" fill="#b77b56" />
-              <path d="M0 0H32 M0 8H32 M0 16H32 M16 0V8 M0 8V16 M32 8V16" stroke="#e4c3a1" strokeWidth="1" opacity=".7"/>
-            </pattern>
+            <pattern id="facade-brick" width="32" height="16" patternUnits="userSpaceOnUse"><rect width="32" height="16" fill="#b7815e"/><path d="M0 0H32 M0 8H32 M0 16H32 M16 0V8 M0 8V16 M32 8V16" stroke="#e4c3a1" strokeWidth="1"/></pattern>
           </defs>
-          {/* Front elevation adapted from the congregation's exterior photograph. */}
-          <path d="M20 540H380V722H20Z" fill="url(#facade-brick)" stroke="var(--bronze)" strokeWidth="2"/>
-          <path d="M5 550L30 505H370L395 550Z" fill="#65544b" stroke="var(--navy)" strokeWidth="2"/>
-          {Array.from({length:12},(_,i)=><path key={i} d={`M${30+i*30} 505l-8 45`} stroke="#9b8474" strokeWidth="2"/>)}
-          <path d="M34 575H68V722H34Z M332 575H366V722H332Z" fill="#345c59" stroke="#e6d6b8" strokeWidth="5"/>
-          <path d="M82 312L200 180L318 312V722H82Z" fill="url(#facade-brick)" stroke="var(--bronze)" strokeWidth="2"/>
-          <path d="M200 12L187 153H213Z" fill="#d8d0bc" stroke="var(--navy)" strokeWidth="2"/>
-          <path d="M181 153H219V181H181Z" fill="#c7bda7" stroke="var(--navy)" strokeWidth="2"/>
-          <path d="M68 320L200 172L332 320" fill="none" stroke="#e9d9bc" strokeWidth="13" strokeLinejoin="round"/>
-          <path d="M68 314L200 166L332 314" fill="none" stroke="#65544b" strokeWidth="5" strokeLinejoin="round"/>
-          <path d="M8 722H392" stroke="var(--navy)" strokeWidth="3"/>
-          <path d="M120 722V708H280V722" fill="#b77b56" stroke="var(--bronze)" strokeWidth="2"/>
+          <path d="M-1080 560H-110V722H-1080Z M480 560H710V722H480Z M945 560H980V722H945Z M1020 560H1055V722H1020Z" fill="url(#facade-brick)" stroke="#916548" strokeWidth="2"/>
+          <path d="M-1120 560L-1080 480H-100V560Z M480 480H1050L1090 560H480Z" fill="#65544b" stroke="#514940" strokeWidth="3"/>
+          {Array.from({length:24},(_,i)=><path key={i} d={`M${-1080+i*42} 480l-18 80`} stroke="#9b8474" strokeWidth="3"/>)}
+          {Array.from({length:14},(_,i)=><path key={i} d={`M${490+i*40} 480l18 80`} stroke="#9b8474" strokeWidth="3"/>)}
+          <rect x="-700" y="580" width="65" height="142" fill="#294d48" stroke="#d5c5ac" strokeWidth="8"/>
+          {[-245,-210,-175,550,585,620].map(x=><rect key={x} x={x} y="580" width="20" height="110" fill="#294d48" stroke="#d5c5ac" strokeWidth="4"/>)}
+          <path d="M-110 380L200 218L510 380V722H-110Z" fill="url(#facade-brick)" stroke="#916548" strokeWidth="3"/>
+          <path d="M200 12L185 205H215Z" fill="#d8d0bc" stroke="#777b72" strokeWidth="3"/>
+          <rect x="176" y="202" width="48" height="24" fill="#c7bda7"/>
+          <path d="M-125 382L200 212L525 382" fill="none" stroke="#e9d9bc" strokeWidth="15" strokeLinejoin="round"/>
+          <path d="M-125 374L200 204L525 374" fill="none" stroke="#65544b" strokeWidth="6" strokeLinejoin="round"/>
+          <path d="M-1130 722H1100" stroke="#65785b" strokeWidth="4"/>
+          <path d="M110 722V708H290V722" fill="#b7815e" stroke="#916548" strokeWidth="3"/>
           {/* the window */}
           <rect x={WIN.x - 5} y={top - 5} width={WIN.w + 10} height={bottom - top + 10} fill="var(--navy-deep)" />
           {panes.map((p) => {
@@ -100,10 +98,10 @@ export default function FaithWindow({
           {panes.map((p) => (
             <text
               key={`t${p.index}`}
-              x={WIN.x - 12}
+              x={WIN.x - 18}
               y={p.y + p.h / 2 + 5}
               textAnchor="end"
-              fontSize="13"
+              fontSize="24"
               letterSpacing="1.5"
               fontWeight={700}
               fill={p.index === active ? "var(--brick-deep)" : "var(--navy)"}
@@ -116,7 +114,8 @@ export default function FaithWindow({
         </svg>
       </div>
 
-      <div>
+      <div className="mx-auto max-w-3xl">
+        <div className="mb-4 grid grid-cols-5 gap-2 sm:grid-cols-10" aria-label="Choose a month">{months.map((month,i)=><button key={month.name} type="button" aria-pressed={active===i} onClick={()=>setActive(i)} className={`min-h-12 border border-line px-1 text-sm font-semibold ${active===i ? "bg-navy text-white" : "bg-white/70 text-navy"}`}>{month.name.slice(0,3)}</button>)}</div>
         <div aria-live="polite" className="border-l-4 border-brick bg-white/70 p-6 md:p-8">
           <p className="label flex flex-wrap items-center gap-x-3 text-brick-deep">
             <span>
