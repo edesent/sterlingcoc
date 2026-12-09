@@ -22,6 +22,10 @@ export default function Minister() {
           <p className="mt-5 max-w-5xl text-xl text-ink/85">
         {pastor.first} and {pastor.wife}, together with their family, came to Sterling City in 2026. Richard began serving as our minister on June 7, 2026. They are grateful for the opportunity to serve together alongside this congregation and to become part of the wider Sterling City community.
       </p>
+          <figure className="mt-7 max-w-3xl border-l-2 border-brick pl-5 md:pl-6">
+            <blockquote className="font-display text-xl font-semibold leading-relaxed text-navy">“…to equip his people for works of service, so that the body of Christ may be built up.”</blockquote>
+            <figcaption className="label mt-2 text-brick-deep">Ephesians 4:12</figcaption>
+          </figure>
         </div>
       </section>
 
