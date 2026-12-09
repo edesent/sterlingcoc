@@ -114,7 +114,7 @@ export default function Visit() {
             </div>
             <div>
               <dt className="font-display text-2xl font-bold text-navy">We pray together</dt>
-              <dd className="mt-2 text-ink/85">Prayer is an important part of our life together. We give thanks to God, seek his guidance, and bring before him the needs of our congregation, our community and others. If there is something weighing on your heart, we would welcome the opportunity to pray with you. <Link href="/prayer#request" className="mt-2 block font-semibold text-brick-deep underline underline-offset-4">Request prayer</Link></dd>
+              <dd className="mt-2 text-ink/85">Prayer is an important part of our life together. We give thanks to God, seek his guidance, and bring before him the needs of our congregation, our community and others. If there is something weighing on your heart, we would welcome the opportunity to pray with you. <Link href="/prayer" className="mt-2 block font-semibold text-brick-deep underline underline-offset-4">Request prayer</Link></dd>
             </div>
             <div>
               <dt className="font-display text-2xl font-bold text-navy">We give with grateful hearts</dt>
