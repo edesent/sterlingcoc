@@ -23,18 +23,16 @@ export default function Centennial() {
   return (
     <>
       <section className="border-b border-line bg-paper-deep">
-        <div className="wrap grid items-center gap-8 py-14 md:grid-cols-[1.2fr_1fr] md:py-24">
+        <div className="wrap flex flex-col items-center gap-5 py-14 text-center md:py-20">
+          <p className="label text-brick-deep">Sterling City Church of Christ · 1927–2027</p>
+          <Hundred id="glass-centennial" className="w-full max-w-[24rem] md:max-w-[30rem]" />
           <div>
-            <p className="label text-brick-deep">
-              <span className="time">1927</span> to <span className="time">2027</span> · {centennial.theme}
-            </p>
-            <h1 className="mt-3 text-[2.7rem] text-navy md:text-6xl lg:text-7xl">Throughout All Generations</h1>
+            <h1 className="mt-3 text-[2.7rem] text-navy md:text-6xl">Throughout All Generations</h1>
             <p className="mt-5 font-display text-2xl text-navy">Celebrating God’s faithfulness. Living faithfully. Looking forward in faith.</p>
-            <p className="mt-5 max-w-xl text-xl text-ink/85">
+            <p className="mx-auto mt-5 max-w-xl text-xl text-ink/85">
               One hundred years on this corner. An enduring calling to glorify God and love our neighbors.
             </p>
           </div>
-          <Hundred id="glass-centennial" className="w-full max-w-[32rem] md:justify-self-end" />
         </div>
       </section>
 
@@ -62,10 +60,10 @@ export default function Centennial() {
           <div className="max-w-3xl md:mx-auto md:text-center">
             <h2 className="text-4xl text-navy md:text-4xl">Ten months. Ten panes of glass.</h2>
             <p className="mt-4 text-lg text-ink/85">
-              You know the tall window at the front of our building. For 2027 we have drawn it with ten panes, one for each month from January to October. Each lights as its month begins. Choose a pane to explore a proposed spiritual emphasis for that month. We will shape the details together as the year unfolds. When the tenth is lit, it will be Centennial Sunday.
+              You know the tall window at the front of our building. For 2027 we have drawn it with ten panes, one for each month from January to October. Each lights as its month begins. Choose a pane or month to explore a proposed spiritual emphasis for that month. We will shape the details together as the year unfolds. When the tenth is lit, it will be Centennial Sunday.
             </p>
           </div>
-          <div className="mt-12">
+          <div className="mt-8">
             <FaithWindow months={journey} phase={status.phase} lit={status.lit} current={status.current} />
           </div>
         </div>
