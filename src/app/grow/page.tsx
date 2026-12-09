@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { weeklyReflection } from "@/lib/weekly-reflection";
 import PageHead from "@/components/PageHead";
 import MissionMorningPlayer from "@/components/MissionMorningPlayer";
 import { ContactForm } from "@/components/Forms";
@@ -23,7 +24,7 @@ const pathway = [
 ];
 
 export default function Grow() {
-  const featured = sermons.find(s => s.title === "The Wisdom of a Spirit-Led Family");
+  const featured = sermons.find(s => s.title === weeklyReflection.sermonTitle && s.date === weeklyReflection.date);
   return (
     <>
       <PageHead label="Growing in Christ" title="Becoming more like Jesus, together.">
@@ -94,11 +95,12 @@ export default function Grow() {
           {featured?.youtubeId && <div><div className="aspect-video bg-black"><iframe className="h-full w-full" src={`https://www.youtube-nocookie.com/embed/${featured.youtubeId}`} title={featured.title} loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowFullScreen /></div><p className="mt-3 text-white/90">{featured.title} · {featured.text}</p></div>}
         </div>
       </section>
-      <section>
-        <div className="wrap py-16 md:py-24">
-          <p className="label text-brick-deep">Read &amp; Reflect</p><h2 className="mt-3 text-4xl text-navy md:text-5xl">When the light shines at home</h2>
-          <p className="mt-3 text-lg text-muted">Reflection on Ephesians 5:21–6:4</p>
-          <div className="mt-6 max-w-3xl space-y-4 text-lg text-ink/85"><p>What does it mean to live as children of light in our closest relationships? Spiritual maturity is not only visible when we gather for worship, but also in the way we treat the people with whom we share everyday life.</p><p>Read Ephesians 5:21–6:4 and consider how reverence for Christ shapes the way we love, serve and respond to one another at home.</p><p className="font-semibold text-navy">Reflect this week:</p><ul className="list-disc space-y-2 pl-6"><li>What do the people closest to me experience of my faith?</li><li>How can I demonstrate Christlike love in a relationship this week?</li><li>What can I pray about as I seek to grow in these relationships?</li></ul></div>
+      <section id="read-and-reflect" className="scroll-mt-24">
+        <div className="wrap py-12 md:py-16">
+          <p className="label text-brick-deep">Read &amp; Reflect</p><h2 className="mt-3 text-4xl text-navy md:text-5xl">{weeklyReflection.title}</h2>
+          <p className="mt-3 text-lg text-muted">Reflection on {weeklyReflection.passage}</p>
+          <figure className="mt-6 max-w-3xl border-l-2 border-brick pl-5"><p className="label text-brick-deep">Verse of the Week</p><blockquote className="mt-2 font-display text-2xl text-navy">“{weeklyReflection.verse}”</blockquote><figcaption className="label mt-2 text-brick-deep">{weeklyReflection.reference}</figcaption></figure>
+          <div className="mt-6 max-w-3xl space-y-4 text-lg text-ink/85">{weeklyReflection.notes.map(note=><p key={note}>{note}</p>)}<p className="font-semibold text-navy">Reflect this week:</p><ul className="list-disc space-y-2 pl-6">{weeklyReflection.questions.map(question=><li key={question}>{question}</li>)}</ul></div>
           <Link href="/sermons" className="btn btn-line mt-7 text-navy">Explore the sermon archive</Link>
         </div>
       </section>
