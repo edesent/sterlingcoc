@@ -14,11 +14,11 @@ export const metadata: Metadata = {
 export default function Contact() {
   return (
     <>
-      <PageHead label="Contact" title="Write to us, call us, or ask us to pray.">
-        A question about Sunday, a memory for the centennial, a need we should know about. Whatever it is, we would like
-        to hear it.
+      <PageHead label="Contact" title="We would love to hear from you.">
+        Whether you have a question about visiting, would like to learn more about our congregation, or simply want to get in touch, we welcome the opportunity to connect with you.
       </PageHead>
 
+      <section className="border-b border-line bg-paper-deep"><div className="wrap pb-10"><figure className="max-w-3xl border-l-2 border-brick pl-5 md:pl-6"><blockquote className="font-display text-2xl leading-relaxed text-navy">“Grace and peace to you from God our Father and the Lord Jesus Christ.”</blockquote><figcaption className="label mt-3 text-brick-deep">Ephesians 1:2 (NIV)</figcaption></figure></div></section>
       <section>
         <div className="wrap grid gap-14 py-16 md:grid-cols-2 md:gap-16 md:py-20">
           <div>
@@ -27,13 +27,8 @@ export default function Contact() {
             <ContactForm />
           </div>
           <div>
-            <div id="prayer" className="scroll-mt-32 border border-line bg-paper-deep p-6 md:p-9">
-              <h2 className="text-4xl text-navy">Ask for prayer</h2>
-              <p className="mb-7 mt-2 text-ink/85">We would welcome the opportunity to pray with you and for you. You do not have to give your name.</p>
-              <Link href="/prayer#request" className="btn btn-navy">Share a prayer request</Link>
-            </div>
-            <div className="mt-10">
-              <h2 className="text-3xl text-navy">Or reach us directly</h2>
+            <div>
+              <h2 className="text-3xl text-navy">Reach us directly</h2>
               <p className="mt-3 text-lg">
                 <Phone className="time font-semibold text-brick-deep underline underline-offset-4" />
               </p>
@@ -50,6 +45,11 @@ export default function Contact() {
                   Facebook
                 </a>
               </p>
+            </div>
+            <div id="prayer" className="mt-10 scroll-mt-32 border border-line bg-paper-deep p-6 md:p-9">
+              <h2 className="text-3xl text-navy">Need prayer?</h2>
+              <p className="mb-7 mt-2 text-ink/85">We would welcome the opportunity to pray with you and for you. You do not have to give your name.</p>
+              <Link href="/prayer" className="btn btn-navy">Visit our Prayer page</Link>
             </div>
           </div>
         </div>
