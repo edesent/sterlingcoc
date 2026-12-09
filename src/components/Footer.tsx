@@ -51,7 +51,7 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="wrap flex flex-wrap items-center justify-between gap-x-8 gap-y-3 py-6 text-sm text-white/70">
           <ul className="flex flex-wrap gap-x-5 gap-y-1">
-            {nav.flatMap(n => n.href === '/contact' ? [{ href: '/prayer', label: 'Prayer' }, n] : [n]).map((n) => (
+            {nav.filter(n => n.href !== '/give').flatMap(n => n.href === '/contact' ? [{ href: '/prayer', label: 'Prayer' }, n] : [n]).map((n) => (
               <li key={n.href}>
                 <Link href={n.href} className="hover:text-white">
                   {n.label}
