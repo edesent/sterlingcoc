@@ -3,7 +3,7 @@ import Link from "next/link";
 import { weeklyReflection } from "@/lib/weekly-reflection";
 import Phone from "@/components/Phone";
 import { fmtTime, nextService, relativeDay } from "@/lib/schedule";
-import { centennial, church, giving, pastor, services } from "@/lib/site";
+import { centennial, church, pastor, services } from "@/lib/site";
 
 const PHOTO_ALT =
   "The Sterling City Church of Christ: a tan brick building with a steep gable, a tall strip of green and blue glass, and a white steeple, seen under bare pecan branches and a wide cloudy sky.";
@@ -203,15 +203,13 @@ export default function Home() {
             </Link>
           </div>
           <div className="py-16 md:pl-14 md:py-24" data-reveal="1">
-            <p className="label text-brick-deep">Giving</p>
-            <h2 className="mt-3 text-4xl text-navy md:text-5xl">Give to the work in Sterling City.</h2>
+            <p className="label text-brick-deep">Sharing our resources</p>
+            <h2 className="mt-3 text-4xl text-navy md:text-5xl">Ministries we support.</h2>
             <p className="mt-4 text-lg text-ink/85">
-              {giving.url
-                ? "Give online in a minute, in person on Sunday, or by mail."
-                : "Give in person on Sunday or by mail. Online giving is being set up, and this is where it will live."}
+              Discover the Christian ministries we support through our collective giving, caring for children and families, strengthening congregations and equipping Christian workers.
             </p>
-            <Link href="/give" className="btn btn-line mt-7 text-navy">
-              Ways to give
+            <Link href="/ministries-we-support" className="btn btn-line mt-7 text-navy">
+              Explore the ministries we support
             </Link>
           </div>
         </div>
