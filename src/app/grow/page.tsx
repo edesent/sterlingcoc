@@ -31,8 +31,8 @@ export default function Grow() {
       </PageHead>
       <section className="bg-navy text-white">
         <div className="wrap py-10 text-center md:py-14">
-          <p className="mx-auto max-w-3xl font-display text-2xl italic md:text-3xl">“But grow in the grace and knowledge of our Lord and Savior Jesus Christ.”</p>
-          <p className="mt-3 text-glass-light">2 Peter 3:18</p>
+          <p className="mx-auto max-w-3xl font-display text-2xl italic md:text-3xl">“…become mature, attaining to the whole measure of the fullness of Christ.”</p>
+          <p className="mt-3 text-glass-light">Ephesians 4:13</p>
         </div>
       </section>
       <section id="pathway" className="scroll-mt-24">
@@ -40,6 +40,10 @@ export default function Grow() {
           <p className="label text-brick-deep">The Discipleship Pathway</p>
           <h2 className="mt-3 text-4xl text-navy md:text-5xl">Come and see. Stay and grow.</h2>
           <p className="mt-5 max-w-3xl text-xl text-ink/85">What does it mean to follow Jesus? Whether you are exploring the Christian faith for the first time, rediscovering your faith, or seeking a deeper relationship with God, we invite you to journey with us through the Scriptures.</p>
+          <figure className="mt-7 max-w-3xl border-l-2 border-brick pl-5 md:pl-6">
+            <blockquote className="font-display text-xl font-semibold leading-relaxed text-navy">“I pray that the eyes of your heart may be enlightened in order that you may know the hope to which he has called you…”</blockquote>
+            <figcaption className="label mt-2 text-brick-deep">Ephesians 1:18</figcaption>
+          </figure>
           <div className="mt-10 grid gap-8 md:grid-cols-2">
             <div className="border border-line bg-paper-deep p-6 md:p-8">
               <h3 className="text-3xl text-navy">Study at your own pace</h3>
@@ -125,7 +129,7 @@ export default function Grow() {
           <div className="border border-line bg-paper-deep p-6 md:p-8"><ContactForm topic="Request a guided Bible study" button="Request a Bible study" messageLabel="What would you like to study, and when are you available?" /></div>
         </div>
       </section>
-      <section className="bg-navy text-white"><div className="wrap py-16 md:py-20"><h2 className="text-4xl md:text-5xl">We were never meant to grow alone.</h2><p className="mt-5 max-w-3xl text-lg text-white/90">Join us for Bible study and worship. We would love to grow alongside you.</p><ul className="mt-7 space-y-3">{services.map(s => <li key={s.id}><span className="font-semibold">{s.name}</span> · {fmtTime(s.time24)} · {s.rule}</li>)}</ul><Link href="/visit" className="btn btn-ghost mt-7">Come and grow with us</Link></div></section>
+      <section className="bg-navy text-white"><div className="wrap py-16 md:py-20"><h2 className="text-4xl md:text-5xl">We were never meant to grow alone.</h2><p className="mt-5 max-w-3xl text-lg text-white/90">Join us for Bible study and worship. We would love to grow alongside you.</p><figure className="mt-7 max-w-3xl border-l-2 border-brick pl-5 md:pl-6"><blockquote className="font-display text-xl font-semibold leading-relaxed text-white">“…being rooted and established in love, may have power, together with all the Lord’s holy people, to grasp how wide and long and high and deep is the love of Christ…”</blockquote><figcaption className="label mt-2 text-glass-light">Ephesians 3:17–18</figcaption></figure><ul className="mt-7 space-y-3">{services.map(s => <li key={s.id}><span className="font-semibold">{s.name}</span> · {fmtTime(s.time24)} · {s.rule}</li>)}</ul><Link href="/visit" className="btn btn-ghost mt-7">Come and grow with us</Link></div></section>
     </>
   );
 }
