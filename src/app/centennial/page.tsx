@@ -23,12 +23,12 @@ export default function Centennial() {
   return (
     <>
       <section className="border-b border-line bg-paper-deep">
-        <div className="wrap grid items-center gap-8 py-14 md:grid-cols-[1.1fr_1fr] md:py-20">
+        <div className="wrap grid items-center gap-8 py-14 md:grid-cols-[1.2fr_1fr] md:py-24">
           <div>
             <p className="label text-brick-deep">
               <span className="time">1927</span> to <span className="time">2027</span> · {centennial.theme}
             </p>
-            <h1 className="mt-3 text-[2.7rem] text-navy md:text-6xl">Throughout All Generations</h1>
+            <h1 className="mt-3 text-[2.7rem] text-navy md:text-6xl lg:text-7xl">Throughout All Generations</h1>
             <p className="mt-5 font-display text-2xl text-navy">Celebrating God’s faithfulness. Living faithfully. Looking forward in faith.</p>
             <p className="mt-5 max-w-xl text-xl text-ink/85">
               One hundred years on this corner. An enduring calling to glorify God and love our neighbors.
@@ -45,10 +45,10 @@ export default function Centennial() {
         </div>
       </section>
 
-      <section className="border-b border-line bg-paper-deep">
-        <div className="wrap py-16 text-center md:py-24">
+      <section className="bg-paper-deep">
+        <div className="wrap py-16 text-center md:pb-8 md:pt-20">
           <p className="label text-brick-deep">Growing in Faith · Our Centennial Journey</p>
-          <h2 className="mx-auto mt-4 max-w-4xl text-5xl text-navy md:text-7xl">Faithful <span className="font-display italic text-brick-deep">and</span> Faith-Filled</h2>
+          <h2 className="mx-auto mt-4 max-w-4xl text-5xl text-navy md:text-5xl lg:text-6xl">Faithful <span className="font-display italic text-brick-deep">and</span> <span className="whitespace-nowrap">Faith-Filled</span></h2>
           <p className="mt-4 font-display text-2xl text-navy md:text-3xl">A Journey Through Hebrews 11</p>
           <p className="mx-auto mt-6 max-w-3xl text-xl text-ink/85">As we celebrate a century on this corner, we turn to the stories of those who walked by faith before us, discovering what it means to live faithfully because we serve a faithful God.</p>
           <p className="label mt-7 text-brick-deep">January 3 – October 31, 2027</p>
@@ -57,10 +57,10 @@ export default function Centennial() {
         </div>
       </section>
 
-      <section>
-        <div className="wrap py-16 md:py-24">
-          <div className="max-w-3xl">
-            <h2 className="text-4xl text-navy md:text-5xl">Ten months. Ten panes of glass.</h2>
+      <section className="md:bg-paper-deep">
+        <div className="wrap py-16 md:pb-20 md:pt-8">
+          <div className="max-w-3xl md:mx-auto md:text-center">
+            <h2 className="text-4xl text-navy md:text-4xl">Ten months. Ten panes of glass.</h2>
             <p className="mt-4 text-lg text-ink/85">
               You know the tall window at the front of our building. For 2027 we have drawn it with ten panes, one for each month from January to October. Each lights as its month begins. Choose a pane to explore a proposed spiritual emphasis for that month. We will shape the details together as the year unfolds. When the tenth is lit, it will be Centennial Sunday.
             </p>
@@ -72,9 +72,9 @@ export default function Centennial() {
       </section>
 
       <section className="border-t border-line bg-paper-deep">
-        <div className="wrap py-14 md:py-20">
+        <div className="wrap py-14 md:py-12">
           <p className="label text-brick-deep">Serving in Love · Our Faith in Action</p>
-          <h2 className="mt-3 max-w-4xl text-4xl text-navy md:text-6xl">A century here. A year of giving it away.</h2>
+          <h2 className="mt-3 max-w-4xl text-4xl text-navy md:text-5xl">A century here. A year of giving it away.</h2>
           <p className="mt-5 max-w-3xl text-xl text-ink/85">From January to October, we are celebrating our heritage by serving the community that has been our home.</p>
         </div>
       </section>
