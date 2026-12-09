@@ -131,7 +131,7 @@ export default function Home() {
           <p className="label text-brick-deep">You don’t have to walk alone</p>
           <h2 className="mt-3 text-4xl text-navy md:text-5xl">How can we pray for you?</h2>
           <p className="mx-auto mt-5 max-w-3xl text-lg text-ink/85">Whatever you may be facing, we would welcome the opportunity to pray with you and for you. You don’t have to be a member of our congregation to ask for prayer.</p>
-          <Link href="/contact#prayer" className="btn btn-navy mt-7">Submit a prayer request</Link>
+          <Link href="/prayer" className="btn btn-navy mt-7">Submit a prayer request</Link>
           <p className="mt-5 text-lg italic text-ink/85">“Pray in the Spirit on all occasions with all kinds of prayers and requests.” — Ephesians 6:18</p>
         </div>
       </section>

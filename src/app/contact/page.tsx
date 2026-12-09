@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { ContactForm, PrayerForm } from "@/components/Forms";
+import Link from "next/link";
+import { ContactForm } from "@/components/Forms";
 import PageHead from "@/components/PageHead";
 import Phone from "@/components/Phone";
 import { church } from "@/lib/site";
@@ -28,8 +29,8 @@ export default function Contact() {
           <div>
             <div id="prayer" className="scroll-mt-32 border border-line bg-paper-deep p-6 md:p-9">
               <h2 className="text-4xl text-navy">Ask for prayer</h2>
-              <p className="mb-7 mt-2 text-ink/85">You do not have to give your name.</p>
-              <PrayerForm />
+              <p className="mb-7 mt-2 text-ink/85">We would welcome the opportunity to pray with you and for you. You do not have to give your name.</p>
+              <Link href="/prayer#request" className="btn btn-navy">Share a prayer request</Link>
             </div>
             <div className="mt-10">
               <h2 className="text-3xl text-navy">Or reach us directly</h2>
