@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import PageHead from "@/components/PageHead";
 import Phone from "@/components/Phone";
 import { fmtTime, nextService, relativeDay } from "@/lib/schedule";
 import { church, services } from "@/lib/site";
@@ -16,10 +15,22 @@ export default function Visit() {
   const next = nextService();
   return (
     <>
-      <PageHead label="Plan a visit" title="There is a seat for you on Sunday.">
-        We are a small congregation, so you will not get lost in a crowd. Come as you are, sit where you like, and stay
-        as long as you want afterward.
-      </PageHead>
+      <section className="border-b border-line bg-paper-deep">
+        <div className="wrap py-14 md:py-20">
+          <p className="label text-brick-deep">Plan a visit</p>
+          <h1 className="mt-3 max-w-4xl text-[2.6rem] text-navy md:text-6xl">There is a seat for you on Sunday.</h1>
+          <p className="mt-5 max-w-2xl text-xl text-ink/85">
+            We are a small congregation, so you will not get lost in a crowd. Come as you are, sit where you like, and stay
+            as long as you want afterward.
+          </p>
+          <figure className="mt-8 max-w-2xl border-l-2 border-brick pl-5 md:pl-6">
+            <blockquote className="font-display text-xl font-semibold leading-relaxed text-navy">
+              “But now in Christ Jesus you who once were far away have been brought near by the blood of Christ.”
+            </blockquote>
+            <figcaption className="label mt-3 text-brick-deep">Ephesians 2:13</figcaption>
+          </figure>
+        </div>
+      </section>
 
       <section>
         <div className="wrap grid gap-12 py-16 md:grid-cols-2 md:gap-16 md:py-20">
@@ -82,6 +93,12 @@ export default function Visit() {
       <section className="border-t border-line bg-paper-deep">
         <div className="wrap py-16 md:py-20">
           <h2 className="text-4xl text-navy md:text-5xl">What a Sunday is like</h2>
+          <figure className="mt-6 max-w-3xl border-l-2 border-brick pl-5 md:pl-6">
+            <blockquote className="font-display text-xl font-semibold leading-relaxed text-navy md:text-2xl">
+              “In him and through faith in him we may approach God with freedom and confidence.”
+            </blockquote>
+            <figcaption className="label mt-3 text-brick-deep">Ephesians 3:12</figcaption>
+          </figure>
           <dl className="mt-10 grid gap-x-14 gap-y-9 md:grid-cols-2">
             <div>
               <dt className="font-display text-2xl font-bold text-navy">We sing together</dt>
