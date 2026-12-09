@@ -1,81 +1,19 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import PageHead from "@/components/PageHead";
-import { centennial, church, giving } from "@/lib/site";
-
-export const metadata: Metadata = {
-  title: "Give",
-  alternates: { canonical: "/give" },
-  description: "Ways to give to the Sterling City Church of Christ: in person on Sunday, by mail to PO Box 606, and online.",
-};
-
-export default function Give() {
-  return (
-    <>
-      <PageHead label="Giving" title="What is given here stays at work in Sterling City.">
-        Your giving keeps the lights on at 5th Street, and in {centennial.year} it carries ten months of serving our
-        neighbors and one hundred families.
-      </PageHead>
-
-      <section>
-        <div className="wrap grid divide-y divide-line md:grid-cols-3 md:divide-x md:divide-y-0">
-          <div className="py-12 md:pr-10 md:py-16">
-            <p className="label text-brick-deep">Online</p>
-            <h2 className="mt-2 text-3xl text-navy">{giving.url ? "Give online" : "Online giving is on its way"}</h2>
-            {giving.url ? (
-              <>
-                <p className="mt-3 text-ink/85">Give once or set up a regular gift, from your phone or computer{giving.provider ? `, through ${giving.provider}` : ""}.</p>
-                <a href={giving.url} className="btn btn-brick mt-6">
-                  {giving.label}
-                </a>
-              </>
-            ) : (
-              <p className="mt-3 text-ink/85">
-                We are setting up a secure way to give from your phone or computer. When it is ready the button will be
-                right here. Until then, please use one of the other two ways.
-              </p>
-            )}
-          </div>
-          <div className="py-12 md:px-10 md:py-16">
-            <p className="label text-brick-deep">In person</p>
-            <h2 className="mt-2 text-3xl text-navy">On Sunday</h2>
-            <p className="mt-3 text-ink/85">
-              The offering is taken during worship each Sunday at <span className="time font-semibold">11:00 am</span>. Cash or a
-              check made out to {church.name}.
-            </p>
-          </div>
-          <div className="py-12 md:pl-10 md:py-16">
-            <p className="label text-brick-deep">By mail</p>
-            <h2 className="mt-2 text-3xl text-navy">Send a check</h2>
-            <address className="mt-3 not-italic text-ink/85">
-              {church.name}
-              <br />
-              {church.poBox}
-              <br />
-              {church.city}, {church.stateCode} {church.zip}
-            </address>
-          </div>
-        </div>
-      </section>
-
-      <section className="border-t border-line bg-paper-deep">
-        <div className="wrap max-w-4xl py-14 md:py-20">
-          <h2 className="text-3xl text-navy md:text-4xl">Giving toward the centennial</h2>
-          <p className="mt-4 text-lg text-ink/85">
-            If you would like your gift to go toward the centennial year and the hundred families, write “Centennial” on
-            your check or envelope. The church is a 501(c)(3) organization, and gifts are tax-deductible as the law
-            allows.
-          </p>
-          <div className="mt-7 flex flex-wrap gap-3">
-            <Link href="/centennial" className="btn btn-navy">
-              See the centennial year
-            </Link>
-            <Link href="/contact" className="btn btn-line text-navy">
-              Ask a question about giving
-            </Link>
-          </div>
-        </div>
-      </section>
-    </>
-  );
-}
+const children = [
+ {name:"Arms of Hope",location:"Boles and Medina Children’s Homes · Texas",description:"Christian residential care, education and practical support for children and single-mother families.",url:"https://armsofhope.org/about-us/"},
+ {name:"Cherokee Home for Children",location:"Cherokee, Texas",description:"Christ-centered residential care that helps children find stability, develop healthy relationships and prepare for their future.",url:"https://www.chc4kids.org/"},
+ {name:"Sunny Glen Children’s Home",location:"San Benito, Texas",description:"Care and support for vulnerable children and families through foster care, counseling and independent living programs.",url:"https://www.sunnyglen.org/"},
+ {name:"Foster’s Home for Children",location:"Stephenville, Texas",description:"A supportive environment for children who need safety and healing, with assistance for young adults transitioning to independent living.",url:"https://www.fostershome.org/"},
+ {name:"Tipton Children’s Home",location:"Tipton, Oklahoma",description:"Long-term Christian residential care nurturing the physical, emotional, educational and spiritual development of children.",url:"https://tiptonchildrenshome.com/"},
+ {name:"New Mexico Christian Children’s Home",location:"New Mexico",description:"Christian residential care, mentorship and support for children, young adults and families facing difficult circumstances.",url:"https://www.nmcch.org/"}
+];
+type Ministry = (typeof children)[number];
+function MinistryCard({ministry:m}:{ministry:Ministry}) {return <article className="flex flex-col border border-line bg-paper-deep p-6 md:p-8"><p className="label text-brick-deep">{m.location}</p><h3 className="mt-3 text-3xl text-navy">{m.name}</h3><p className="mt-3 flex-1 text-ink/85">{m.description}</p><a href={m.url} target="_blank" rel="noopener noreferrer" className="mt-6 font-semibold text-brick-deep underline underline-offset-4">Visit ministry website ↗</a></article>}
+export const metadata:Metadata={title:"Ministries We Support",alternates:{canonical:"/give"},description:"Discover the Christian ministries supported by Sterling City Church of Christ."};
+export default function Give(){return <>
+<PageHead label="Sharing our resources" title="Ministries we support.">As a congregation, we have a longstanding commitment to sharing our resources in support of Christian ministries that care for vulnerable children and families, establish and strengthen congregations, and equip others for Christian service.</PageHead>
+<section className="border-b border-line bg-paper-deep"><div className="wrap pb-10"><figure className="max-w-3xl border-l-2 border-brick pl-5 md:pl-6"><blockquote className="font-display text-2xl leading-relaxed text-navy">“…that they may have something to share with those in need.”</blockquote><figcaption className="label mt-3 text-brick-deep">Ephesians 4:28 (NIV)</figcaption></figure></div></section>
+<section><div className="wrap py-14 md:py-20"><h2 className="text-4xl text-navy md:text-5xl">Caring for children and families</h2><p className="mt-4 max-w-3xl text-lg text-ink/85">Supporting ministries that provide care, stability and opportunities for children and families.</p><div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">{children.map(m=><MinistryCard key={m.name} ministry={m}/>)}</div></div></section>
+<section className="border-t border-line"><div className="wrap grid gap-12 py-14 md:grid-cols-2 md:py-20"><div className="flex flex-col"><h2 className="text-3xl text-navy md:text-4xl">Church planting and congregational development</h2><div className="mt-6 flex flex-1 flex-col"><MinistryCard ministry={{name:"Herald of Truth",location:"United States and Latin America",description:"Supporting the establishment and strengthening of congregations, particularly Spanish-speaking communities, and equipping Christian leaders to reach their communities.",url:"https://heraldoftruth.org/"}}/></div></div><div className="flex flex-col"><h2 className="text-3xl text-navy md:text-4xl">Equipping for Christian ministry</h2><div className="mt-6 flex flex-1 flex-col"><MinistryCard ministry={{name:"Southern Africa Bible College",location:"Benoni, South Africa",description:"Providing biblical education and practical ministry training to prepare Christian workers for service in congregations and communities.",url:"https://sabiblecollege.org/"}}/></div></div></div></section>
+</>}
