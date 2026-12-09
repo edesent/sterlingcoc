@@ -36,6 +36,21 @@ export default function Grow() {
           <p className="mt-3 text-glass-light">Ephesians 4:13 (NLT)</p>
         </div>
       </section>
+      <section className="bg-navy text-white">
+        <div className="wrap grid gap-10 py-16 md:grid-cols-2 md:items-center md:py-24">
+          <div><p className="label text-glass-light">Growing together through the Scriptures</p><h2 className="mt-3 text-4xl md:text-5xl">So Much More…</h2><p className="mt-3 font-display text-2xl">A Journey Through Ephesians</p><p className="mt-5 text-lg text-white/90">Discover who we are in Christ, what it means to grow into maturity, and how we can participate in God's work in the world.</p><div className="mt-7 flex flex-wrap gap-3"><Link href="/sermons" className="btn btn-ghost">Sermon archive</Link><a href={church.youtube} className="btn btn-ghost" target="_blank" rel="noopener">More sermons on YouTube</a></div></div>
+          {featured?.youtubeId && <div><div className="aspect-video bg-black"><iframe className="h-full w-full" src={`https://www.youtube-nocookie.com/embed/${featured.youtubeId}`} title={featured.title} loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowFullScreen /></div><p className="mt-3 text-white/90">{featured.title} · {featured.text}</p></div>}
+        </div>
+      </section>
+      <section id="read-and-reflect" className="scroll-mt-24">
+        <div className="wrap py-12 md:py-16">
+          <p className="label text-brick-deep">Read &amp; Reflect</p><h2 className="mt-3 text-4xl text-navy md:text-5xl">{weeklyReflection.title}</h2>
+          <p className="mt-3 text-lg text-muted">Reflection on {weeklyReflection.passage}</p>
+          <figure className="mt-6 max-w-3xl border-l-2 border-brick pl-5"><p className="label text-brick-deep">Verse of the Week</p><blockquote className="mt-2 font-display text-2xl text-navy">“{weeklyReflection.verse}”</blockquote><figcaption className="label mt-2 text-brick-deep">{weeklyReflection.reference}</figcaption></figure>
+          <div className="mt-6 max-w-3xl space-y-4 text-lg text-ink/85">{weeklyReflection.notes.map(note=><p key={note}>{note}</p>)}<p className="font-semibold text-navy">Reflect this week:</p><ul className="list-disc space-y-2 pl-6">{weeklyReflection.questions.map(question=><li key={question}>{question}</li>)}</ul></div>
+          <Link href="/sermons" className="btn btn-line mt-7 text-navy">Explore the sermon archive</Link>
+        </div>
+      </section>
       <section id="pathway" className="scroll-mt-24">
         <div className="wrap py-16 md:py-24">
           <p className="label text-brick-deep">The Discipleship Pathway</p>
@@ -88,21 +103,6 @@ export default function Grow() {
             <div className="mt-8 flex flex-wrap gap-3"><a href="#guided-study" className="btn btn-navy">Discuss this study with someone</a><a href="#pathway" className="btn btn-line text-navy">Return to the pathway</a></div>
           </div>
         </article>
-      </section>
-      <section className="bg-navy text-white">
-        <div className="wrap grid gap-10 py-16 md:grid-cols-2 md:items-center md:py-24">
-          <div><p className="label text-glass-light">Growing together through the Scriptures</p><h2 className="mt-3 text-4xl md:text-5xl">So Much More…</h2><p className="mt-3 font-display text-2xl">A Journey Through Ephesians</p><p className="mt-5 text-lg text-white/90">Discover who we are in Christ, what it means to grow into maturity, and how we can participate in God's work in the world.</p><div className="mt-7 flex flex-wrap gap-3"><Link href="/sermons" className="btn btn-ghost">Sermon archive</Link><a href={church.youtube} className="btn btn-ghost" target="_blank" rel="noopener">More sermons on YouTube</a></div></div>
-          {featured?.youtubeId && <div><div className="aspect-video bg-black"><iframe className="h-full w-full" src={`https://www.youtube-nocookie.com/embed/${featured.youtubeId}`} title={featured.title} loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowFullScreen /></div><p className="mt-3 text-white/90">{featured.title} · {featured.text}</p></div>}
-        </div>
-      </section>
-      <section id="read-and-reflect" className="scroll-mt-24">
-        <div className="wrap py-12 md:py-16">
-          <p className="label text-brick-deep">Read &amp; Reflect</p><h2 className="mt-3 text-4xl text-navy md:text-5xl">{weeklyReflection.title}</h2>
-          <p className="mt-3 text-lg text-muted">Reflection on {weeklyReflection.passage}</p>
-          <figure className="mt-6 max-w-3xl border-l-2 border-brick pl-5"><p className="label text-brick-deep">Verse of the Week</p><blockquote className="mt-2 font-display text-2xl text-navy">“{weeklyReflection.verse}”</blockquote><figcaption className="label mt-2 text-brick-deep">{weeklyReflection.reference}</figcaption></figure>
-          <div className="mt-6 max-w-3xl space-y-4 text-lg text-ink/85">{weeklyReflection.notes.map(note=><p key={note}>{note}</p>)}<p className="font-semibold text-navy">Reflect this week:</p><ul className="list-disc space-y-2 pl-6">{weeklyReflection.questions.map(question=><li key={question}>{question}</li>)}</ul></div>
-          <Link href="/sermons" className="btn btn-line mt-7 text-navy">Explore the sermon archive</Link>
-        </div>
       </section>
       <section className="bg-paper-deep">
         <div className="wrap py-16 md:py-20"><h2 className="text-4xl text-navy md:text-5xl">Encouragement for everyday life</h2><div className="mt-8 grid gap-6 md:grid-cols-3">
