@@ -90,7 +90,7 @@ export default function Minister() {
                 <div>
                   <h3 className="text-2xl text-navy">Let’s get to know each other</h3>
                   <p className="mt-1.5 text-ink/85">
-                    Whether through a home visit or over a cup of coffee at his favorite local coffee shop, Richard would welcome the opportunity to get to know you, hear your story, or explore questions about faith and life together.
+                    Whether through a home visit or over a cup of coffee <a href="https://www.facebook.com/profile.php?id=61591982366398" target="_blank" rel="noopener noreferrer" className="font-semibold text-brick-deep underline underline-offset-4">at his favorite local coffee shop</a>, Richard would welcome the opportunity to get to know you, hear your story, or explore questions about faith and life together.
                   </p>
                 </div>
               </li>
