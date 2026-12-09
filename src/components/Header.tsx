@@ -33,8 +33,8 @@ export default function Header() {
           </Link>
 
           <nav aria-label="Main" className="hidden xl:block">
-            <ul className="flex items-center gap-7">
-              {nav.map((n) => {
+            <ul className="flex items-center gap-3 2xl:gap-6">
+              {nav.flatMap(n => n.href === '/contact' ? [{ href: '/prayer', label: 'Prayer' }, n] : [n]).map((n) => {
                 const on = path === n.href;
                 return (
                   <li key={n.href}>
@@ -77,7 +77,7 @@ export default function Header() {
               Home
             </Link>
           </li>
-          {nav.map((n) => (
+          {nav.flatMap(n => n.href === '/contact' ? [{ href: '/prayer', label: 'Prayer' }, n] : [n]).map((n) => (
             <li key={n.href}>
               <Link href={n.href} className="block border-b border-white/15 py-4 font-display text-2xl font-bold">
                 {n.label}
