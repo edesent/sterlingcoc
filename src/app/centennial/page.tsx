@@ -44,7 +44,7 @@ export default function Centennial() {
       </section>
 
       <section className="bg-paper-deep">
-        <div className="wrap py-16 text-center md:pb-8 md:pt-20">
+        <div className="wrap py-16 text-center md:pb-4 md:pt-20">
           <p className="label text-brick-deep">Growing in Faith · Our Centennial Journey</p>
           <h2 className="mx-auto mt-4 max-w-4xl text-5xl text-navy md:text-5xl lg:text-6xl">Faithful <span className="font-display italic text-brick-deep">and</span> <span className="whitespace-nowrap">Faith-Filled</span></h2>
           <p className="mt-4 font-display text-2xl text-navy md:text-3xl">A Journey Through Hebrews 11</p>
@@ -56,11 +56,11 @@ export default function Centennial() {
       </section>
 
       <section className="md:bg-paper-deep">
-        <div className="wrap py-16 md:pb-20 md:pt-8">
+        <div className="wrap py-16 md:pb-20 md:pt-4">
           <div className="max-w-3xl md:mx-auto md:text-center">
             <h2 className="text-4xl text-navy md:text-4xl">Ten months. Ten panes of glass.</h2>
             <p className="mt-4 text-lg text-ink/85">
-              You know the tall window at the front of our building. For 2027 we have drawn it with ten panes, one for each month from January to October. Each lights as its month begins. Choose a pane or month to explore a proposed spiritual emphasis for that month. We will shape the details together as the year unfolds. When the tenth is lit, it will be Centennial Sunday.
+              The tall stained-glass window at the front of our church building has become a symbol of our centennial journey. For 2027, we have reimagined it with ten panes, one for each month from January to October. Each lights as its month begins. Choose a pane or month to explore a proposed spiritual emphasis for that month. We will shape the details together as the year unfolds. When the tenth is lit, it will be Centennial Sunday.
             </p>
           </div>
           <div className="mt-8">
@@ -72,7 +72,7 @@ export default function Centennial() {
       <section className="border-t border-line bg-paper-deep">
         <div className="wrap py-14 md:py-12">
           <p className="label text-brick-deep">Serving in Love · Our Faith in Action</p>
-          <h2 className="mt-3 max-w-4xl text-4xl text-navy md:text-5xl">A century here. A year of giving it away.</h2>
+          <h2 className="mt-3 text-4xl text-navy md:text-5xl">A century here. A year of giving it away.</h2>
           <p className="mt-5 max-w-3xl text-xl text-ink/85">From January to October, we are celebrating our heritage by serving the community that has been our home.</p>
         </div>
       </section>
