@@ -36,9 +36,12 @@ export default function Home() {
             <p className="mt-6 max-w-xl font-display text-2xl font-semibold leading-snug text-white on-photo md:text-[1.7rem]">
               We exist to Honor God and Love Our Neighbors.
             </p>
-            <p className="mt-4 max-w-xl text-lg text-white/90 on-photo md:text-xl">
-              A family of believers growing together in Christ and serving the community we call home.
-            </p>
+            <figure className="mt-6 max-w-xl border-l-2 border-brick pl-5">
+              <blockquote className="font-display text-lg font-semibold leading-relaxed text-white on-photo md:text-xl">
+                “Follow God’s example, therefore, as dearly loved children and walk in the way of love…”
+              </blockquote>
+              <figcaption className="label mt-2 text-glass-light on-photo">Ephesians 5:1–2</figcaption>
+            </figure>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link href="/visit" className="btn btn-brick">
                 Plan a visit
@@ -92,10 +95,18 @@ export default function Home() {
         <div className="wrap py-16 md:py-20">
           <p className="label text-brick-deep">Plan a visit</p>
           <h2 className="mt-3 text-4xl text-navy md:text-5xl">There is a seat for you on Sunday.</h2>
-          <p className="mt-5 max-w-3xl text-xl text-ink/85">
-            We are a small congregation, so you will not get lost in a crowd. Come as you are, sit where you like, and stay
-            as long as you want afterward.
-          </p>
+          <div className="mt-5 grid items-start gap-6 md:grid-cols-[1.15fr_1fr] md:gap-12">
+            <p className="max-w-3xl text-xl text-ink/85">
+              We are a small congregation, so you will not get lost in a crowd. Come as you are, sit where you like, and stay
+              as long as you want afterward.
+            </p>
+            <figure className="border-l-2 border-brick pl-5 md:pl-6">
+              <blockquote className="font-display text-xl font-semibold leading-relaxed text-navy">
+                “Sing and make music from your heart to the Lord, always giving thanks to God the Father for everything…”
+              </blockquote>
+              <figcaption className="label mt-3 text-brick-deep">Ephesians 5:19–20</figcaption>
+            </figure>
+          </div>
           <dl className="mt-8 grid gap-x-12 gap-y-6 md:grid-cols-3">
             <div>
               <dt className="font-display text-xl font-bold text-navy">We sing together</dt>
@@ -120,7 +131,7 @@ export default function Home() {
           <h2 className="mt-3 text-4xl text-navy md:text-5xl">How can we pray for you?</h2>
           <p className="mx-auto mt-5 max-w-3xl text-lg text-ink/85">Whatever you may be facing, we would welcome the opportunity to pray with you and for you. You don’t have to be a member of our congregation to ask for prayer.</p>
           <Link href="/contact#prayer" className="btn btn-navy mt-7">Submit a prayer request</Link>
-          <p className="mt-5 text-lg italic text-ink/85">“Pray for each other.” — James 5:16</p>
+          <p className="mt-5 text-lg italic text-ink/85">“Pray in the Spirit on all occasions with all kinds of prayers and requests.” — Ephesians 6:18</p>
         </div>
       </section>
 
