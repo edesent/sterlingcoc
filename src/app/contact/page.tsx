@@ -18,7 +18,7 @@ export default function Contact() {
         Whether you have a question about visiting, would like to learn more about our congregation, or simply want to get in touch, we welcome the opportunity to connect with you.
       </PageHead>
 
-      <section className="border-b border-line bg-paper-deep"><div className="wrap pb-10"><figure className="max-w-3xl border-l-2 border-brick pl-5 md:pl-6"><blockquote className="font-display text-2xl leading-relaxed text-navy">“…only what is helpful for building others up according to their needs, that it may benefit those who listen.”</blockquote><figcaption className="label mt-3 text-brick-deep">Ephesians 4:29 (NIV)</figcaption></figure></div></section>
+      <section className="border-b border-line bg-paper-deep"><div className="wrap pb-10"><figure className="max-w-3xl border-l-2 border-brick pl-5 md:pl-6"><blockquote className="font-display text-2xl leading-relaxed text-navy">“Grace and peace to you from God our Father and the Lord Jesus Christ.”</blockquote><figcaption className="label mt-3 text-brick-deep">Ephesians 1:2 (NIV)</figcaption></figure></div></section>
       <section>
         <div className="wrap grid gap-14 py-16 md:grid-cols-2 md:gap-16 md:py-20">
           <div>
