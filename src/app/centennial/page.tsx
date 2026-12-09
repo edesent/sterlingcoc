@@ -38,6 +38,13 @@ export default function Centennial() {
         </div>
       </section>
 
+      <section className="bg-navy text-white">
+        <div className="wrap py-10 text-center md:py-14">
+          <p className="mx-auto max-w-4xl font-display text-2xl italic md:text-3xl">“Now to him who is able to do immeasurably more than all we ask or imagine, according to his power that is at work within us, to him be glory in the church and in Christ Jesus throughout all generations, for ever and ever! Amen.”</p>
+          <p className="mt-3 text-glass-light">Ephesians 3:20–21 (NIV)</p>
+        </div>
+      </section>
+
       <section>
         <div className="wrap grid items-start gap-8 py-16 md:grid-cols-2 md:gap-12 md:py-20">
           <div>
@@ -61,10 +68,6 @@ export default function Centennial() {
             </div>
             <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="mx-auto h-8 w-8 text-brick-deep"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0l-1 1-1-1a5.5 5.5 0 0 0-7.8 7.8l8.8 8.8 8.8-8.8a5.5 5.5 0 0 0 0-7.8Z"/></svg>
             <p className="mt-3 font-display text-xl text-navy">One Community. A Shared Thanksgiving.</p>
-            <blockquote className="mt-3 text-lg italic text-ink/85">
-              <p>“To him who is able to do immeasurably more than all we ask or imagine…”</p>
-              <cite className="mt-2 block text-base not-italic text-brick-deep">Ephesians 3:20</cite>
-            </blockquote>
           </div>
         </div>
       </section>
@@ -131,9 +134,9 @@ export default function Centennial() {
             <div className="mt-4 h-2 overflow-hidden rounded-full bg-white/20" role="progressbar" aria-label="Families served" aria-valuemin={0} aria-valuemax={centennial.familiesGoal} aria-valuenow={Math.min(centennial.familiesServed, centennial.familiesGoal)}>
               <div className="h-full rounded-full bg-glass-light" style={{ width: `${Math.min(100, Math.max(0, centennial.familiesServed / centennial.familiesGoal * 100))}%` }} />
             </div>
-            <blockquote className="mt-8 border-l border-white/30 pl-5 text-white/85">
-              <p className="font-display text-xl italic">Love your neighbor as yourself.</p>
-              <cite className="mt-2 block text-sm not-italic text-white/80">Mark 12:31</cite>
+            <blockquote className="mt-8 border-l-2 border-brick pl-5 text-white/85">
+              <p className="font-display text-xl italic">“For we are God’s handiwork, created in Christ Jesus to do good works, which God prepared in advance for us to do.”</p>
+              <cite className="mt-2 block text-sm not-italic text-white/80">Ephesians 2:10 (NIV)</cite>
             </blockquote>
           </div>
           <div className="bg-white/[0.07] p-6 md:p-9" data-reveal="1">
