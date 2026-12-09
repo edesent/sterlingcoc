@@ -36,9 +36,12 @@ export default function Home() {
             <p className="mt-6 max-w-xl font-display text-2xl font-semibold leading-snug text-white on-photo md:text-[1.7rem]">
               We exist to Honor God and Love Our Neighbors.
             </p>
-            <p className="mt-4 max-w-xl text-lg text-white/90 on-photo md:text-xl">
-              A family of believers growing together in Christ and serving the community we call home.
-            </p>
+            <figure className="mt-6 max-w-xl border-l-2 border-brick pl-5">
+              <blockquote className="font-display text-lg font-semibold leading-relaxed text-white on-photo md:text-xl">
+                “Follow God’s example, therefore, as dearly loved children and walk in the way of love…”
+              </blockquote>
+              <figcaption className="label mt-2 text-glass-light on-photo">Ephesians 5:1–2</figcaption>
+            </figure>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link href="/visit" className="btn btn-brick">
                 Plan a visit
@@ -99,9 +102,9 @@ export default function Home() {
             </p>
             <figure className="border-l-2 border-brick pl-5 md:pl-6">
               <blockquote className="font-display text-xl font-semibold leading-relaxed text-navy">
-                “Follow God’s example, therefore, as dearly loved children and walk in the way of love…”
+                “Sing and make music from your heart to the Lord, always giving thanks to God the Father for everything…”
               </blockquote>
-              <figcaption className="label mt-3 text-brick-deep">Ephesians 5:1–2</figcaption>
+              <figcaption className="label mt-3 text-brick-deep">Ephesians 5:19–20</figcaption>
             </figure>
           </div>
           <dl className="mt-8 grid gap-x-12 gap-y-6 md:grid-cols-3">
