@@ -65,6 +65,7 @@ export default function Header() {
         </div>
       </header>
 
+      {!open && path !== "/prayer" && <Link href="/prayer#request" className="fixed bottom-5 left-4 z-40 border border-white/30 bg-navy px-4 py-3 text-sm font-semibold text-white shadow-lg hover:bg-navy-deep">Need Prayer?</Link>}
       {/* A sibling of the header, never a child of it. */}
       <div
         id="phone-menu"
