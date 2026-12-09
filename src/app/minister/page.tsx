@@ -78,10 +78,6 @@ export default function Minister() {
           </div>
           <div>
             <h2 className="text-4xl text-navy">Three ways to connect with the Beadles</h2>
-            <figure className="mt-5 max-w-xl border-l-2 border-brick pl-5">
-              <blockquote className="font-display text-lg font-semibold leading-relaxed text-navy">“I became a servant of this gospel by the gift of God’s grace given me through the working of his power.”</blockquote>
-              <figcaption className="label mt-2 text-brick-deep">Ephesians 3:7</figcaption>
-            </figure>
             <ol className="mt-8 space-y-8">
               <li className="grid grid-cols-[3rem_1fr] gap-4">
                 <span className="time font-display text-4xl font-black text-brick">1</span>
