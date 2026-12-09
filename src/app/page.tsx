@@ -208,7 +208,7 @@ export default function Home() {
             <p className="mt-4 text-lg text-ink/85">
               Discover the Christian ministries we support through our collective giving, caring for children and families, strengthening congregations and equipping Christian workers.
             </p>
-            <Link href="/give" className="btn btn-line mt-7 text-navy">
+            <Link href="/ministries-we-support" className="btn btn-line mt-7 text-navy">
               Explore the ministries we support
             </Link>
           </div>
