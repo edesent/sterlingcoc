@@ -57,17 +57,29 @@ export default function About() {
               small-town life — knowing one another, sharing in each other’s joys, walking alongside one another
               through life’s challenges, and caring for our neighbors.
             </p>
+            <figure className="my-7 max-w-xl border-l-2 border-brick pl-5 md:pl-6">
+              <blockquote className="font-display text-xl font-semibold leading-relaxed text-navy">“Be completely humble and gentle; be patient, bearing with one another in love. Make every effort to keep the unity of the Spirit through the bond of peace.”</blockquote>
+              <figcaption className="label mt-2 text-brick-deep">Ephesians 4:2–3</figcaption>
+            </figure>
             <p>
               We believe that following Jesus is a lifelong journey of faith, discovery, growth and transformation.
               We are not a community of people who have everything figured out, but a community committed to growing
               together, becoming more like Jesus, and helping one another along the way.
             </p>
+            <figure className="my-7 max-w-xl border-l-2 border-brick pl-5 md:pl-6">
+              <blockquote className="font-display text-xl font-semibold leading-relaxed text-navy">“…the whole body… grows and builds itself up in love, as each part does its work.”</blockquote>
+              <figcaption className="label mt-2 text-brick-deep">Ephesians 4:16</figcaption>
+            </figure>
             <p>
               As a congregation within the Churches of Christ, we value our heritage of seeking to be simply
               Christians, with the Bible as our guide for faith, worship and daily living. We are an independent,
               locally governed congregation seeking to live out the faith, love and unity we see in the New Testament
               church.
             </p>
+            <figure className="my-7 max-w-xl border-l-2 border-brick pl-5 md:pl-6">
+              <blockquote className="font-display text-xl font-semibold leading-relaxed text-navy">“There is one body and one Spirit, just as you were called to one hope when you were called; one Lord, one faith, one baptism; one God and Father of all…”</blockquote>
+              <figcaption className="label mt-2 text-brick-deep">Ephesians 4:4–6</figcaption>
+            </figure>
             <p>
               As we approach a century of worship and service at our present location in Sterling City, we are
               grateful for the faithfulness of those who have gone before us. We look forward with faith and
