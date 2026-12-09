@@ -31,8 +31,8 @@ export default function Grow() {
       </PageHead>
       <section className="bg-navy text-white">
         <div className="wrap py-10 text-center md:py-14">
-          <p className="mx-auto max-w-3xl font-display text-2xl italic md:text-3xl">“…become mature, attaining to the whole measure of the fullness of Christ.”</p>
-          <p className="mt-3 text-glass-light">Ephesians 4:13</p>
+          <p className="mx-auto max-w-3xl font-display text-2xl italic md:text-3xl">“This will continue until we all come to such unity in our faith and knowledge of God’s Son that we will be mature in the Lord, measuring up to the full and complete standard of Christ.”</p>
+          <p className="mt-3 text-glass-light">Ephesians 4:13 (NLT)</p>
         </div>
       </section>
       <section id="pathway" className="scroll-mt-24">
