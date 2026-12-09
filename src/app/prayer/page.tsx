@@ -51,8 +51,8 @@ export default function Prayer() {
       <section className="bg-navy text-white">
         <div className="wrap py-14 text-center md:py-20">
           <h2 className="text-3xl md:text-4xl">Let us remember one another in prayer.</h2>
-          <blockquote className="mx-auto mt-5 max-w-3xl font-display text-2xl italic">“And pray in the Spirit on all occasions with all kinds of prayers and requests.”</blockquote>
-          <p className="mt-3 text-glass-light">Ephesians 6:18 (NIV)</p>
+          <blockquote className="mx-auto mt-5 max-w-3xl font-display text-2xl italic">“And pray in the Spirit on all occasions with all kinds of prayers and requests. … Pray also for me…”</blockquote>
+          <p className="mt-3 text-glass-light">Ephesians 6:18–19 (NIV)</p>
           <Link href="/visit" className="btn btn-ghost mt-7">Come and worship with us</Link>
         </div>
       </section>
