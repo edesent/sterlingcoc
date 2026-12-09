@@ -177,8 +177,7 @@ export default function Home() {
         <div className="wrap py-16 text-center md:py-20" data-reveal>
           <p className="mx-auto max-w-4xl font-display text-3xl font-semibold italic leading-tight md:text-5xl">“{church.welcome}”</p>
           <p className="mx-auto mt-6 max-w-2xl text-lg text-white/90">
-            In November 2026, <span className="time">120</span> people came to the community Thanksgiving service here,
-            with four other denominations taking part. That is the kind of year we are praying for.
+            In November 2026, over 100 people joined us at the Community Thanksgiving Service, with four other local churches in Sterling City participating as well. Be encouraged by watching the service below!
           </p>
           <Link href="/sermons" className="btn btn-ghost mt-7">
             Watch the Thanksgiving service
