@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { weeklyReflection } from "@/lib/weekly-reflection";
 import Phone from "@/components/Phone";
 import { fmtTime, nextService, relativeDay } from "@/lib/schedule";
 import { centennial, church, giving, pastor, services } from "@/lib/site";
@@ -141,6 +142,8 @@ export default function Home() {
           <Link href="/grow" className="btn btn-ghost w-fit">Explore spiritual growth</Link>
         </div>
       </section>
+
+      <section className="border-y border-line bg-paper-deep"><div className="wrap grid items-center gap-5 py-10 md:grid-cols-[1fr_auto]"><div><h2 className="label text-brick-deep">Verse of the Week</h2><figure className="mt-4 border-l-2 border-brick pl-5"><blockquote className="font-display text-2xl leading-relaxed text-navy">“{weeklyReflection.verse}”</blockquote><figcaption className="label mt-2 text-brick-deep">{weeklyReflection.reference}</figcaption></figure></div><Link href="/grow#read-and-reflect" className="btn btn-navy w-fit">Read and reflect with us</Link></div></section>
 
       {/* ───────── The new minister ───────── */}
       <section className="bg-paper-deep">
