@@ -92,10 +92,18 @@ export default function Home() {
         <div className="wrap py-16 md:py-20">
           <p className="label text-brick-deep">Plan a visit</p>
           <h2 className="mt-3 text-4xl text-navy md:text-5xl">There is a seat for you on Sunday.</h2>
-          <p className="mt-5 max-w-3xl text-xl text-ink/85">
-            We are a small congregation, so you will not get lost in a crowd. Come as you are, sit where you like, and stay
-            as long as you want afterward.
-          </p>
+          <div className="mt-5 grid items-start gap-6 md:grid-cols-[1.15fr_1fr] md:gap-12">
+            <p className="max-w-3xl text-xl text-ink/85">
+              We are a small congregation, so you will not get lost in a crowd. Come as you are, sit where you like, and stay
+              as long as you want afterward.
+            </p>
+            <figure className="border-l-2 border-brick pl-5 md:pl-6">
+              <blockquote className="font-display text-xl font-semibold leading-relaxed text-navy">
+                “Follow God’s example, therefore, as dearly loved children and walk in the way of love…”
+              </blockquote>
+              <figcaption className="label mt-3 text-brick-deep">Ephesians 5:1–2</figcaption>
+            </figure>
+          </div>
           <dl className="mt-8 grid gap-x-12 gap-y-6 md:grid-cols-3">
             <div>
               <dt className="font-display text-xl font-bold text-navy">We sing together</dt>
