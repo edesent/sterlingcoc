@@ -41,21 +41,27 @@ export default function FaithWindow({
             : "Still to come";
 
   return (
-    <div className="grid items-center gap-10 md:grid-cols-[minmax(0,26rem)_1fr] lg:gap-16">
+    <div className="grid items-center gap-10 md:grid-cols-[minmax(0,24rem)_1fr] lg:gap-16">
       <div className="mx-auto w-full max-w-[19rem] md:max-w-none">
         <svg viewBox="0 0 400 760" className={preview ? "window-preview w-full" : "w-full"} role="img" aria-label="A drawing of the church front. Its tall window has ten panes, one for each month of the centennial year.">
-          {/* brick, lightly */}
-          <path d="M52 322 L200 176 L348 322 L348 722 L52 722 Z" fill="var(--brick)" opacity="0.13" />
-          {/* steeple */}
-          <path className="draw" pathLength={1} d="M200 12 L187 150 L213 150 Z" fill="none" stroke="var(--navy)" strokeWidth="3" strokeLinejoin="round" />
-          <path className="draw" pathLength={1} d="M182 150 H218 V176 H182 Z" fill="var(--paper)" stroke="var(--navy)" strokeWidth="3" strokeLinejoin="round" />
-          {/* roof and walls */}
-          <path className="draw" pathLength={1} d="M22 344 L200 168 L378 344" fill="none" stroke="var(--bronze)" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
-          <path className="draw" pathLength={1} d="M52 318 V722 M348 318 V722" fill="none" stroke="var(--navy)" strokeWidth="3" strokeLinecap="round" />
-          <path d="M8 722 H392" stroke="var(--navy)" strokeWidth="3" strokeLinecap="round" />
-          {/* the step under the window */}
-          <path d="M112 722 V708 H288 V722" fill="var(--paper)" stroke="var(--navy)" strokeWidth="3" strokeLinejoin="round" />
-
+          <defs>
+            <pattern id="facade-brick" width="32" height="16" patternUnits="userSpaceOnUse">
+              <rect width="32" height="16" fill="#b77b56" />
+              <path d="M0 0H32 M0 8H32 M0 16H32 M16 0V8 M0 8V16 M32 8V16" stroke="#e4c3a1" strokeWidth="1" opacity=".7"/>
+            </pattern>
+          </defs>
+          {/* Front elevation adapted from the congregation's exterior photograph. */}
+          <path d="M20 540H380V722H20Z" fill="url(#facade-brick)" stroke="var(--bronze)" strokeWidth="2"/>
+          <path d="M5 550L30 505H370L395 550Z" fill="#65544b" stroke="var(--navy)" strokeWidth="2"/>
+          {Array.from({length:12},(_,i)=><path key={i} d={`M${30+i*30} 505l-8 45`} stroke="#9b8474" strokeWidth="2"/>)}
+          <path d="M34 575H68V722H34Z M332 575H366V722H332Z" fill="#345c59" stroke="#e6d6b8" strokeWidth="5"/>
+          <path d="M82 312L200 180L318 312V722H82Z" fill="url(#facade-brick)" stroke="var(--bronze)" strokeWidth="2"/>
+          <path d="M200 12L187 153H213Z" fill="#d8d0bc" stroke="var(--navy)" strokeWidth="2"/>
+          <path d="M181 153H219V181H181Z" fill="#c7bda7" stroke="var(--navy)" strokeWidth="2"/>
+          <path d="M68 320L200 172L332 320" fill="none" stroke="#e9d9bc" strokeWidth="13" strokeLinejoin="round"/>
+          <path d="M68 314L200 166L332 314" fill="none" stroke="#65544b" strokeWidth="5" strokeLinejoin="round"/>
+          <path d="M8 722H392" stroke="var(--navy)" strokeWidth="3"/>
+          <path d="M120 722V708H280V722" fill="#b77b56" stroke="var(--bronze)" strokeWidth="2"/>
           {/* the window */}
           <rect x={WIN.x - 5} y={top - 5} width={WIN.w + 10} height={bottom - top + 10} fill="var(--navy-deep)" />
           {panes.map((p) => {
@@ -77,6 +83,8 @@ export default function FaithWindow({
               </g>
             );
           })}
+          {/* Vertical mullions echo the actual sanctuary glazing. */}
+          {[1,2,3].map(i=><path key={i} d={`M${WIN.x+WIN.w*i/4} ${top}V${bottom}`} stroke="#e0d4b9" strokeWidth="3" pointerEvents="none"/>)}
           {/* the pane you are reading */}
           <rect
             x={WIN.x - 2}
@@ -92,10 +100,10 @@ export default function FaithWindow({
           {panes.map((p) => (
             <text
               key={`t${p.index}`}
-              x={WIN.x - 16}
+              x={WIN.x - 12}
               y={p.y + p.h / 2 + 5}
               textAnchor="end"
-              fontSize="15"
+              fontSize="13"
               letterSpacing="1.5"
               fontWeight={700}
               fill={p.index === active ? "var(--brick-deep)" : "var(--navy)"}
