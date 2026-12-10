@@ -41,21 +41,25 @@ export default function FaithWindow({
             : "Still to come";
 
   return (
-    <div className="grid items-center gap-10 md:grid-cols-[minmax(0,26rem)_1fr] lg:gap-16">
-      <div className="mx-auto w-full max-w-[19rem] md:max-w-none">
-        <svg viewBox="0 0 400 760" className={preview ? "window-preview w-full" : "w-full"} role="img" aria-label="A drawing of the church front. Its tall window has ten panes, one for each month of the centennial year.">
-          {/* brick, lightly */}
-          <path d="M52 322 L200 176 L348 322 L348 722 L52 722 Z" fill="var(--brick)" opacity="0.13" />
-          {/* steeple */}
-          <path className="draw" pathLength={1} d="M200 12 L187 150 L213 150 Z" fill="none" stroke="var(--navy)" strokeWidth="3" strokeLinejoin="round" />
-          <path className="draw" pathLength={1} d="M182 150 H218 V176 H182 Z" fill="var(--paper)" stroke="var(--navy)" strokeWidth="3" strokeLinejoin="round" />
-          {/* roof and walls */}
-          <path className="draw" pathLength={1} d="M22 344 L200 168 L378 344" fill="none" stroke="var(--bronze)" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
-          <path className="draw" pathLength={1} d="M52 318 V722 M348 318 V722" fill="none" stroke="var(--navy)" strokeWidth="3" strokeLinecap="round" />
-          <path d="M8 722 H392" stroke="var(--navy)" strokeWidth="3" strokeLinecap="round" />
-          {/* the step under the window */}
-          <path d="M112 722 V708 H288 V722" fill="var(--paper)" stroke="var(--navy)" strokeWidth="3" strokeLinejoin="round" />
-
+    <div className="mx-auto max-w-6xl space-y-4">
+      <div className="mx-auto w-full">
+        <svg viewBox="-660 0 1640 750" className={preview ? "window-preview w-full" : "w-full"} role="img" aria-label="A drawing of the church front. Its tall window has ten panes, one for each month of the centennial year.">
+          <defs>
+            <pattern id="facade-brick" width="32" height="16" patternUnits="userSpaceOnUse"><rect width="32" height="16" fill="#b7815e"/><path d="M0 0H32 M0 8H32 M0 16H32 M16 0V8 M0 8V16 M32 8V16" stroke="#e4c3a1" strokeWidth="1"/></pattern>
+          </defs>
+          <path d="M-600 560H-110V722H-600Z M480 560H710V722H480Z M825 560H860V722H825Z M900 560H935V722H900Z" fill="url(#facade-brick)" stroke="#916548" strokeWidth="2"/>
+          <path d="M-640 560L-600 480H-100V560Z M480 480H930L970 560H480Z" fill="#65544b" stroke="#514940" strokeWidth="3"/>
+          {Array.from({length:12},(_,i)=><path key={i} d={`M${-600+i*42} 480l-18 80`} stroke="#9b8474" strokeWidth="3"/>)}
+          {Array.from({length:11},(_,i)=><path key={i} d={`M${490+i*40} 480l18 80`} stroke="#9b8474" strokeWidth="3"/>)}
+          <rect x="-440" y="580" width="65" height="142" fill="#294d48" stroke="#d5c5ac" strokeWidth="8"/>
+          {[-245,-210,-175,550,585,620].map(x=><rect key={x} x={x} y="580" width="20" height="110" fill="#294d48" stroke="#d5c5ac" strokeWidth="4"/>)}
+          <path d="M-110 380L200 218L510 380V722H-110Z" fill="url(#facade-brick)" stroke="#916548" strokeWidth="3"/>
+          <path d="M200 12L185 205H215Z" fill="#d8d0bc" stroke="#777b72" strokeWidth="3"/>
+          <rect x="176" y="202" width="48" height="24" fill="#c7bda7"/>
+          <path d="M-125 382L200 212L525 382" fill="none" stroke="#e9d9bc" strokeWidth="15" strokeLinejoin="round"/>
+          <path d="M-125 374L200 204L525 374" fill="none" stroke="#65544b" strokeWidth="6" strokeLinejoin="round"/>
+          <path d="M-650 722H975" stroke="#65785b" strokeWidth="4"/>
+          <path d="M110 722V708H290V722" fill="#b7815e" stroke="#916548" strokeWidth="3"/>
           {/* the window */}
           <rect x={WIN.x - 5} y={top - 5} width={WIN.w + 10} height={bottom - top + 10} fill="var(--navy-deep)" />
           {panes.map((p) => {
@@ -77,6 +81,8 @@ export default function FaithWindow({
               </g>
             );
           })}
+          {/* Vertical mullions echo the actual sanctuary glazing. */}
+          {[1,2,3].map(i=><path key={i} d={`M${WIN.x+WIN.w*i/4} ${top}V${bottom}`} stroke="#e0d4b9" strokeWidth="3" pointerEvents="none"/>)}
           {/* the pane you are reading */}
           <rect
             x={WIN.x - 2}
@@ -84,18 +90,19 @@ export default function FaithWindow({
             width={WIN.w + 4}
             height={WIN.paneH + 4}
             fill="none"
-            stroke="var(--brick)"
-            strokeWidth="4"
+            stroke="#ffdb80"
+            strokeWidth="12"
             pointerEvents="none"
           />
+          <rect x={WIN.x} y={panes[active].y} width={WIN.w} height={WIN.paneH} fill="#ffdb80" fillOpacity=".45" pointerEvents="none"/>
           {/* month names beside the panes */}
           {panes.map((p) => (
             <text
               key={`t${p.index}`}
-              x={WIN.x - 16}
+              x={WIN.x - 18}
               y={p.y + p.h / 2 + 5}
               textAnchor="end"
-              fontSize="15"
+              fontSize="24"
               letterSpacing="1.5"
               fontWeight={700}
               fill={p.index === active ? "var(--brick-deep)" : "var(--navy)"}
@@ -108,7 +115,24 @@ export default function FaithWindow({
         </svg>
       </div>
 
-      <div>
+      <div className="mx-auto max-w-4xl">
+        <div className="mb-4 grid grid-cols-5 gap-2 sm:grid-cols-10" aria-label="Choose a month">{months.map((month,i)=><button key={month.name} type="button" aria-pressed={active===i} onClick={()=>setActive(i)} className={`min-h-12 border border-line px-1 text-sm font-semibold ${active===i ? "bg-navy text-white" : "bg-white/70 text-navy"}`}>{month.name.slice(0,3)}</button>)}</div>
+        <div className="grid items-center gap-6 sm:grid-cols-[minmax(0,10rem)_1fr] md:gap-10">
+          <div className="mx-auto w-full max-w-[10rem]">
+            <p className="label mb-3 text-center text-brick-deep">The window in focus</p>
+            <svg viewBox="75 280 220 442" className={preview ? "window-preview w-full" : "w-full"} aria-label="Enlarged sanctuary window">
+              <rect x={WIN.x-5} y={top-5} width={WIN.w+10} height={bottom-top+10} fill="var(--navy-deep)"/>
+              {panes.map(p=><g key={p.index} className="pane" data-lit={preview || p.index<lit} data-active={p.index===active} style={{["--i" as string]:p.index}} role="button" tabIndex={0} aria-label={months[p.index].name} aria-pressed={p.index===active} onClick={()=>setActive(p.index)} onKeyDown={e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();setActive(p.index)}}}>
+                {p.pieces.map((pc,k)=><path key={k} d={pc.d} fill={pc.fill} stroke="var(--navy-deep)" strokeWidth="1.6"/>)}
+                <rect x={p.x} y={p.y} width={p.w} height={p.h} fill="transparent" stroke="var(--navy-deep)" strokeWidth="3"/>
+              </g>)}
+              {[1,2,3].map(i=><path key={i} d={`M${WIN.x+WIN.w*i/4} ${top}V${bottom}`} stroke="#e0d4b9" strokeWidth="3" pointerEvents="none"/>)}
+              <rect x={WIN.x} y={panes[active].y} width={WIN.w} height={WIN.paneH} fill="#ffdb80" fillOpacity=".38" stroke="#e5ad43" strokeWidth="5" pointerEvents="none"/>
+              {panes.map(p=><text key={p.index} x={WIN.x-12} y={p.y+p.h/2+5} textAnchor="end" fontSize="15" fontWeight={p.index===active?800:500} fill={p.index===active?"var(--brick-deep)":"var(--navy)"}>{months[p.index].name.slice(0,3).toUpperCase()}</text>)}
+              <path d={`M278 ${panes[active].y+WIN.paneH/2}h13l-5 -5m5 5l-5 5`} stroke="var(--brick-deep)" strokeWidth="3" fill="none"/>
+            </svg>
+            <p className="mt-2 text-center text-sm text-muted">Gold marks the selected month.</p>
+          </div>
         <div aria-live="polite" className="border-l-4 border-brick bg-white/70 p-6 md:p-8">
           <p className="label flex flex-wrap items-center gap-x-3 text-brick-deep">
             <span>
@@ -141,6 +165,7 @@ export default function FaithWindow({
               Later →
             </button>
           </div>
+        </div>
         </div>
       </div>
     </div>
