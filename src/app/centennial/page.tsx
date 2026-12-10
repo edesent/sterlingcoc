@@ -50,7 +50,7 @@ export default function Centennial() {
           <p className="mt-4 font-display text-2xl text-navy md:text-3xl">A Journey Through Hebrews 11</p>
           <p className="mx-auto mt-6 max-w-3xl text-xl text-ink/85">This year, our sermons will explore powerful narratives of the men and women who walked the pages of scripture by faith before us, as we consider what it means to live faithfully in our time.</p>
           <p className="label mt-7 text-brick-deep">JANUARY – OCTOBER 2027</p>
-          <p className="mx-auto mt-5 max-w-2xl border-t border-line pt-5 text-lg text-ink/85">From the witnesses of Hebrews 11 to our own calling to run with perseverance in Hebrews 12:1–3.</p>
+          <p className="mx-auto mt-5 max-w-2xl border-t border-line pt-5 text-lg text-ink/85"><span className="block text-center">From the witnesses of Hebrews 11,</span><span className="block text-center">to our own calling to <strong><em>“run with perseverance”</em></strong> in Hebrews 12:1–3.</span></p>
           <Link href="/sermons" className="btn btn-navy mt-7">Explore our sermons</Link>
         </div>
       </section>
