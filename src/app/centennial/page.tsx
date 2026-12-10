@@ -23,98 +23,59 @@ export default function Centennial() {
   return (
     <>
       <section className="border-b border-line bg-paper-deep">
-        <div className="wrap grid items-center gap-8 py-14 md:grid-cols-[1.1fr_1fr] md:py-20">
+        <div className="wrap grid items-center gap-8 py-14 text-center md:grid-cols-[1.1fr_1fr] md:py-20 md:text-left">
           <div>
-            <p className="label text-brick-deep">
-              <span className="time">1927</span> to <span className="time">2027</span> · {centennial.theme}
-            </p>
-            <h1 className="mt-3 text-[2.7rem] text-navy md:text-6xl">A century here. A year of giving it away.</h1>
-            <p className="mt-5 max-w-xl text-xl text-ink/85">
-              We could mark one hundred years with a single afternoon. Instead we are taking ten months, January to
-              October, to celebrate and honor the past, plan for the future, and serve the town that has been our home.
+            <p className="label text-brick-deep">Sterling City Church of Christ · 1927–2027</p>
+            <h1 className="mt-3 text-[2.7rem] text-navy md:text-6xl">Throughout All Generations</h1>
+            <p className="mt-5 font-display text-2xl text-navy">Celebrating God’s faithfulness. Living faithfully. Looking forward in faith.</p>
+            <p className="mx-auto mt-5 max-w-xl text-xl md:mx-0 text-ink/85">
+              One hundred years on this corner. An enduring calling to glorify God and love our neighbors.
             </p>
           </div>
-          <Hundred id="glass-centennial" className="w-full max-w-[32rem] md:justify-self-end" />
+          <Hundred id="glass-centennial" className="mx-auto w-full max-w-[32rem] md:mx-0 md:justify-self-end" />
         </div>
       </section>
 
-      <section>
-        <div className="wrap grid items-start gap-8 py-16 md:grid-cols-2 md:gap-12 md:py-20">
-          <div>
-            <p className="label text-brick-deep">November 2026</p>
-            <h2 className="mt-3 text-4xl text-navy md:text-5xl">Building on What God Is Already Doing</h2>
-            <p className="mt-4 text-lg text-ink/85">As we prepare for our Centennial year, we are encouraged by what we have already experienced together. Our congregation worked together to improve our facilities and welcome more than 100 people to our Community Thanksgiving Service and fellowship meal, with four churches participating.</p>
-            <p className="mt-4 text-lg text-ink/85">We are grateful for the opportunity to serve our neighbors and look forward with faith to what lies ahead.</p>
-          </div>
-          <div className="border border-line bg-paper-deep p-5 text-center md:p-7">
-            <p className="label text-brick-deep">Community Thanksgiving · November 2026</p>
-            <h3 className="mt-3 text-2xl text-navy md:text-3xl">A Glimpse of What God Can Accomplish Through Us</h3>
-            <div className="my-4 grid grid-cols-2 divide-x divide-line border-y border-line py-4">
-              <div className="px-2">
-                <p className="time text-4xl font-semibold text-navy md:text-5xl">100+</p>
-                <p className="mt-2 text-lg text-ink/85">People welcomed</p>
-              </div>
-              <div className="px-2">
-                <p className="time text-4xl font-semibold text-navy md:text-5xl">4</p>
-                <p className="mt-2 text-lg text-ink/85">Churches participating</p>
-              </div>
-            </div>
-            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="mx-auto h-8 w-8 text-brick-deep"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0l-1 1-1-1a5.5 5.5 0 0 0-7.8 7.8l8.8 8.8 8.8-8.8a5.5 5.5 0 0 0 0-7.8Z"/></svg>
-            <p className="mt-3 font-display text-xl text-navy">One Community. A Shared Thanksgiving.</p>
-            <blockquote className="mt-3 text-lg italic text-ink/85">
-              <p>“To him who is able to do immeasurably more than all we ask or imagine…”</p>
-              <cite className="mt-2 block text-base not-italic text-brick-deep">Ephesians 3:20</cite>
-            </blockquote>
-          </div>
+      <section className="bg-navy text-white">
+        <div className="wrap py-10 text-center md:py-14">
+          <p className="mx-auto max-w-4xl font-display text-2xl italic md:text-3xl">“To him be glory in the church and in Christ Jesus <strong className="my-3 block text-3xl font-semibold not-italic text-glass-light md:text-5xl">throughout all generations,</strong> for ever and ever! Amen.”</p>
+          <p className="mt-3 text-glass-light">Ephesians 3:21 (NIV)</p>
         </div>
       </section>
 
-      <section>
-        <div className="wrap py-16 md:py-24">
-          <div className="max-w-3xl">
-            <h2 className="text-4xl text-navy md:text-5xl">Ten months. Ten panes of glass.</h2>
+      <section className="bg-paper-deep">
+        <div className="wrap py-16 text-center md:py-16">
+          <p className="label text-brick-deep">Growing in Faith · Our Centennial Journey</p>
+          <h2 className="mx-auto mt-4 max-w-4xl text-5xl text-navy md:text-5xl lg:text-6xl">Faithful <span className="font-display italic text-brick-deep">and</span> <span className="whitespace-nowrap">Faith-Filled</span></h2>
+          <p className="mt-4 font-display text-2xl text-navy md:text-3xl">A Journey Through Hebrews 11</p>
+          <p className="mx-auto mt-6 max-w-3xl text-xl text-ink/85">This year, our sermons will explore powerful narratives of the men and women who walked the pages of scripture by faith before us, as we consider what it means to live faithfully in our time.</p>
+          <p className="label mt-7 text-brick-deep">JANUARY – OCTOBER 2027</p>
+          <p className="mx-auto mt-5 max-w-2xl border-t border-line pt-5 text-lg text-ink/85"><span className="block text-center">From the witnesses of Hebrews 11,</span><span className="block text-center">to our own calling to <strong><em>“run with perseverance”</em></strong> in Hebrews 12:1–3.</span></p>
+          <Link href="/sermons" className="btn btn-navy mt-7">Explore our sermons</Link>
+        </div>
+      </section>
+
+      <section className="border-t border-line">
+        <div className="wrap py-16 md:py-16">
+          <div className="max-w-3xl md:mx-auto md:text-center">
+            <h2 className="text-center text-[2.75rem] text-navy md:text-5xl"><span className="block">Ten months...</span><span className="block">Ten Panes of glass.</span></h2>
             <p className="mt-4 text-lg text-ink/85">
-              You know the tall window at the front of our building. For 2027 we have drawn it with ten panes, one for each month from January to October. Each lights as its month begins. Choose a pane to explore a proposed spiritual emphasis for that month. We will shape the details together as the year unfolds. When the tenth is lit, it will be Centennial Sunday.
+              The tall stained-glass window at the front of our church building has become a symbol of our centennial journey. For 2027, we have reimagined it with ten panes, one for each month from January to October. Each lights as its month begins. Choose a pane or month to explore a proposed spiritual emphasis for that month. We will shape the details together as the year unfolds. When the tenth is lit, it will be Centennial Sunday.
             </p>
           </div>
-          <div className="mt-12">
+          <div className="mt-8">
             <FaithWindow months={journey} phase={status.phase} lit={status.lit} current={status.current} />
           </div>
         </div>
       </section>
 
-      <section className="border-t border-line">
-        <div className="wrap grid gap-8 py-16 md:grid-cols-2 md:py-20">
-          <div>
-            <p className="label text-brick-deep">Our 2027 preaching journey</p>
-            <h2 className="mt-3 text-4xl text-navy md:text-5xl">Faithful and Faith-Filled</h2>
-            <p className="mt-3 font-display text-2xl text-navy">A Journey Through Hebrews 11</p>
-          </div>
-          <div className="text-lg text-ink/85">
-            <p>Throughout our Centennial journey, we will explore the lives of men and women who trusted God, discovering what it means to live faithfully because we serve a faithful God.</p>
-            <p className="mt-4">Beginning January 3 and culminating on Centennial Sunday with Hebrews 12:1–3, we will reflect on our own calling to run with perseverance the race marked out for us.</p>
-          </div>
+      <section className="border-t border-line bg-navy text-white">
+        <div className="wrap pt-14 md:pt-16">
+          <p className="label text-glass-light">Serving in Love · Our Faith in Action</p>
+          <h2 className="mt-3 text-4xl text-white md:text-5xl">A century here. A year of giving it away.</h2>
+          <p className="mt-5 max-w-3xl text-xl text-white/85">From January to October, we are celebrating our heritage by serving the community that has been our home.</p>
         </div>
-      </section>
-
-      <section className="border-y border-line bg-paper-deep">
-        <div className="wrap grid gap-12 py-16 md:grid-cols-3 md:py-20">
-          {servingPlaces.map((place, i) => (
-            <div key={place} data-reveal={i}>
-              <p className="label text-brick-deep">Serving</p>
-              <h3 className="mt-2 text-3xl capitalize text-navy">{place.replace(/^the /, "The ")}</h3>
-              <p className="mt-3 text-ink/85">
-                {i === 0 && "Our teachers, coaches and students carry a lot. Through the year we will be looking for practical ways to lighten it."}
-                {i === 1 && "A visit and a familiar hymn matter more than most people know. We will be there regularly, not once."}
-                {i === 2 && "The people who built this town are still here. We want to spend time with them, and to listen."}
-              </p>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <section className="bg-navy text-white">
-        <div className="wrap grid gap-12 py-16 md:py-24 lg:grid-cols-2 lg:gap-20">
+        <div className="wrap grid gap-12 py-12 md:py-14 lg:grid-cols-2 lg:gap-20">
           <div data-reveal>
             <h2 className="text-4xl md:text-5xl">One hundred families</h2>
             <p className="mt-5 max-w-xl text-xl text-white/85">
@@ -131,9 +92,9 @@ export default function Centennial() {
             <div className="mt-4 h-2 overflow-hidden rounded-full bg-white/20" role="progressbar" aria-label="Families served" aria-valuemin={0} aria-valuemax={centennial.familiesGoal} aria-valuenow={Math.min(centennial.familiesServed, centennial.familiesGoal)}>
               <div className="h-full rounded-full bg-glass-light" style={{ width: `${Math.min(100, Math.max(0, centennial.familiesServed / centennial.familiesGoal * 100))}%` }} />
             </div>
-            <blockquote className="mt-8 border-l border-white/30 pl-5 text-white/85">
-              <p className="font-display text-xl italic">Love your neighbor as yourself.</p>
-              <cite className="mt-2 block text-sm not-italic text-white/80">Mark 12:31</cite>
+            <blockquote className="mt-8 border-l-2 border-brick pl-5 text-white/85">
+              <p className="font-display text-xl italic">“For we are God’s handiwork, created in Christ Jesus to do good works, which God prepared in advance for us to do.”</p>
+              <cite className="mt-2 block text-sm not-italic text-white/80">Ephesians 2:10 (NIV)</cite>
             </blockquote>
           </div>
           <div className="bg-white/[0.07] p-6 md:p-9" data-reveal="1">
@@ -142,12 +103,25 @@ export default function Centennial() {
             <FamilyForm />
           </div>
         </div>
+        <div className="wrap grid gap-8 border-t border-white/20 py-12 md:grid-cols-3 md:py-14">
+          {servingPlaces.map((place, i) => (
+            <div key={place} data-reveal={i}>
+              <p className="label text-glass-light">Serving</p>
+              <h3 className="mt-2 text-3xl capitalize text-white">{place.replace(/^the /, "The ")}</h3>
+              <p className="mt-3 text-white/85">
+                {i === 0 && "Our teachers, coaches and students carry a lot. Through the year we will be looking for practical ways to lighten it."}
+                {i === 1 && "A visit and a familiar hymn matter more than most people know. We will be there regularly, not once."}
+                {i === 2 && "The people who built this town are still here. We want to spend time with them, and to listen."}
+              </p>
+            </div>
+          ))}
+        </div>
       </section>
 
       <section>
         <div className="wrap grid gap-10 py-16 md:grid-cols-[1fr_1.2fr] md:gap-16 md:py-24">
           <div data-reveal>
-            <p className="label text-brick-deep">The day itself</p>
+            <p className="label text-brick-deep">Celebrating God’s Faithfulness · Our Shared Heritage</p>
             <h2 className="mt-3 text-4xl text-navy md:text-6xl">Centennial Sunday</h2>
           </div>
           <div data-reveal="1">
