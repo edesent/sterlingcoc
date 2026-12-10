@@ -1,16 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { weeklyReflection } from "@/lib/weekly-reflection";
 import PageHead from "@/components/PageHead";
-import MissionMorningPlayer from "@/components/MissionMorningPlayer";
 import { ContactForm } from "@/components/Forms";
-import { church, pastor, sermons, services } from "@/lib/site";
+import { pastor, services } from "@/lib/site";
 import { fmtTime } from "@/lib/schedule";
 
 export const metadata: Metadata = {
   title: "Growing in Christ",
   alternates: { canonical: "/grow" },
-  description: "Explore Jesus through self-directed and guided Bible studies, sermons and reflections at Sterling City Church of Christ.",
+  description: "Explore Jesus through self-directed and guided Bible studies and reflections at Sterling City Church of Christ.",
 };
 
 const pathway = [
@@ -24,33 +22,12 @@ const pathway = [
 ];
 
 export default function Grow() {
-  const featured = sermons.find(s => s.title === weeklyReflection.sermonTitle && s.date === weeklyReflection.date);
   return (
     <>
       <PageHead label="Growing in Christ" title="Becoming more like Jesus, together.">
         Wherever you are on your journey of faith, we believe there is always room to grow. Through the Scriptures, prayer, meaningful relationships and serving others, we encourage one another to become more like Christ.
       </PageHead>
-      <section className="bg-navy text-white">
-        <div className="wrap py-10 text-center md:py-14">
-          <p className="mx-auto max-w-3xl font-display text-2xl italic md:text-3xl">“This will continue until we all come to such unity in our faith and knowledge of God’s Son that we will be mature in the Lord, measuring up to the full and complete standard of Christ.”</p>
-          <p className="mt-3 text-glass-light">Ephesians 4:13 (NLT)</p>
-        </div>
-      </section>
-      <section className="bg-navy text-white">
-        <div className="wrap grid gap-10 py-16 md:grid-cols-2 md:items-center md:py-24">
-          <div><p className="label text-glass-light">Growing together through the Scriptures</p><h2 className="mt-3 text-4xl md:text-5xl">So Much More…</h2><p className="mt-3 font-display text-2xl">A Journey Through Ephesians</p><p className="mt-5 text-lg text-white/90">Discover who we are in Christ, what it means to grow into maturity, and how we can participate in God's work in the world.</p><div className="mt-7 flex flex-wrap gap-3"><Link href="/sermons" className="btn btn-ghost">Sermon archive</Link><a href={church.youtube} className="btn btn-ghost" target="_blank" rel="noopener">More sermons on YouTube</a></div></div>
-          {featured?.youtubeId && <div><div className="aspect-video bg-black"><iframe className="h-full w-full" src={`https://www.youtube-nocookie.com/embed/${featured.youtubeId}`} title={featured.title} loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowFullScreen /></div><p className="mt-3 text-white/90">{featured.title} · {featured.text}</p></div>}
-        </div>
-      </section>
-      <section id="read-and-reflect" className="scroll-mt-24">
-        <div className="wrap py-12 md:py-16">
-          <p className="label text-brick-deep">Read &amp; Reflect</p><h2 className="mt-3 text-4xl text-navy md:text-5xl">{weeklyReflection.title}</h2>
-          <p className="mt-3 text-lg text-muted">Reflection on {weeklyReflection.passage}</p>
-          <figure className="mt-6 max-w-3xl border-l-2 border-brick pl-5"><p className="label text-brick-deep">Verse of the Week</p><blockquote className="mt-2 font-display text-2xl text-navy">“{weeklyReflection.verse}”</blockquote><figcaption className="label mt-2 text-brick-deep">{weeklyReflection.reference}</figcaption></figure>
-          <div className="mt-6 max-w-3xl space-y-4 text-lg text-ink/85">{weeklyReflection.notes.map(note=><p key={note}>{note}</p>)}<p className="font-semibold text-navy">Reflect this week:</p><ul className="list-disc space-y-2 pl-6">{weeklyReflection.questions.map(question=><li key={question}>{question}</li>)}</ul></div>
-          <Link href="/sermons" className="btn btn-line mt-7 text-navy">Explore the sermon archive</Link>
-        </div>
-      </section>
+      <section className="bg-paper-deep"><div className="wrap pb-8"><figure className="max-w-3xl border-l-2 border-brick pl-5"><blockquote className="font-display text-xl leading-relaxed text-navy">“This will continue until we all come to such unity in our faith and knowledge of God’s Son that we will be mature in the Lord, measuring up to the full and complete standard of Christ.”</blockquote><figcaption className="label mt-2 text-brick-deep">Ephesians 4:13 (NLT)</figcaption></figure></div></section>
       <section id="pathway" className="scroll-mt-24">
         <div className="wrap py-16 md:py-24">
           <p className="label text-brick-deep">The Discipleship Pathway</p>
@@ -106,24 +83,10 @@ export default function Grow() {
       </section>
       <section className="bg-paper-deep">
         <div className="wrap py-16 md:py-20"><h2 className="text-4xl text-navy md:text-5xl">Encouragement for everyday life</h2><div className="mt-8 grid gap-6 md:grid-cols-3">
-          <div className="border border-line bg-white p-6"><h3 className="text-2xl text-navy">Devotional encouragement</h3><p className="mt-3 text-ink/85">Explore articles, poetry and video or audio devotionals.</p><a href={pastor.blog} target="_blank" rel="noopener" className="mt-4 inline-block font-semibold text-brick-deep underline">Read the ministry blog</a><br/><a href="#mission-morning" className="mt-3 inline-block font-semibold text-brick-deep underline">Watch Mission Morning</a><br/><a href={pastor.missionMorningSpotify} target="_blank" rel="noopener" className="mt-3 inline-block font-semibold text-brick-deep underline">Listen to Mission Morning on Spotify — Episode One</a></div>
+          <div className="border border-line bg-white p-6"><h3 className="text-2xl text-navy">Devotional encouragement</h3><p className="mt-3 text-ink/85">Explore articles, poetry and video or audio devotionals.</p><a href={pastor.blog} target="_blank" rel="noopener" className="mt-4 inline-block font-semibold text-brick-deep underline">Read the ministry blog</a></div>
           <div className="border border-line bg-white p-6"><h3 className="text-2xl text-navy">Growing through prayer</h3><p className="mt-3 text-ink/85">Bring your concerns before God. We would be glad to pray with you.</p><Link href="/prayer" className="mt-4 inline-block font-semibold text-brick-deep underline">Ask for prayer</Link></div>
           <div className="border border-line bg-white p-6"><h3 className="text-2xl text-navy">Study the Scriptures</h3><p className="mt-3 text-ink/85">Explore Jesus through our discipleship studies, or join us in person.</p><a href="#pathway" className="mt-4 inline-block font-semibold text-brick-deep underline">Explore the pathway</a></div>
         </div></div>
-      </section>
-      <section id="mission-morning" className="scroll-mt-32 border-t border-line">
-        <div className="wrap grid gap-8 py-16 md:grid-cols-[1.4fr_1fr] md:items-start md:py-20">
-          <MissionMorningPlayer />
-          <div>
-            <p className="label text-brick-deep">Encouragement for everyday life</p>
-            <h2 className="mt-3 text-4xl text-navy md:text-5xl">Mission Morning</h2>
-            <p className="mt-4 text-lg text-ink/85">Devotional reflections offering spiritual encouragement and helping us apply biblical truths to everyday life. Begin with Episode One, or choose from all 18 videos, including additional devotional reflections, using the controls below the player.</p>
-            <a href="https://www.youtube.com/playlist?list=PL-okhERy1_txpi5cXbFsZyPM7YLTOL_aR" target="_blank" rel="noopener" className="mt-4 inline-block font-semibold text-brick-deep underline">Open the playlist on YouTube</a>
-            <h3 className="mt-7 text-2xl text-navy">Prefer to listen?</h3>
-            <p className="mt-2 text-ink/85">Take Mission Morning with you as you go about your day.</p>
-            <a href={pastor.missionMorningSpotify} target="_blank" rel="noopener" className="btn btn-navy mt-4">Listen on Spotify — Episode One</a>
-          </div>
-        </div>
       </section>
       <section id="guided-study" className="scroll-mt-24">
         <div className="wrap grid gap-10 py-16 md:grid-cols-2 md:gap-16 md:py-24">
