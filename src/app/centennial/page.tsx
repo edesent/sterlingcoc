@@ -58,7 +58,7 @@ export default function Centennial() {
       <section className="border-t border-line">
         <div className="wrap py-16 md:py-16">
           <div className="max-w-3xl md:mx-auto md:text-center">
-            <h2 className="text-[2.75rem] text-navy md:text-5xl">Ten months. Ten panes of glass.</h2>
+            <h2 className="text-center text-[2.75rem] text-navy md:text-5xl"><span className="block">Ten months...</span><span className="block">Ten Panes of glass.</span></h2>
             <p className="mt-4 text-lg text-ink/85">
               The tall stained-glass window at the front of our church building has become a symbol of our centennial journey. For 2027, we have reimagined it with ten panes, one for each month from January to October. Each lights as its month begins. Choose a pane or month to explore a proposed spiritual emphasis for that month. We will shape the details together as the year unfolds. When the tenth is lit, it will be Centennial Sunday.
             </p>
