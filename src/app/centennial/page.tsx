@@ -48,8 +48,8 @@ export default function Centennial() {
           <p className="label text-brick-deep">Growing in Faith · Our Centennial Journey</p>
           <h2 className="mx-auto mt-4 max-w-4xl text-5xl text-navy md:text-5xl lg:text-6xl">Faithful <span className="font-display italic text-brick-deep">and</span> <span className="whitespace-nowrap">Faith-Filled</span></h2>
           <p className="mt-4 font-display text-2xl text-navy md:text-3xl">A Journey Through Hebrews 11</p>
-          <p className="mx-auto mt-6 max-w-3xl text-xl text-ink/85">As we celebrate a century on this corner, we turn to the stories of those who walked by faith before us, discovering what it means to live faithfully because we serve a faithful God.</p>
-          <p className="label mt-7 text-brick-deep">January 3 – October 31, 2027</p>
+          <p className="mx-auto mt-6 max-w-3xl text-xl text-ink/85">This year, our sermons will explore powerful narratives of the men and women who walked the pages of scripture by faith before us, as we consider what it means to live faithfully in our time.</p>
+          <p className="label mt-7 text-brick-deep">JANUARY – OCTOBER 2027</p>
           <p className="mx-auto mt-5 max-w-2xl border-t border-line pt-5 text-lg text-ink/85">From the witnesses of Hebrews 11 to our own calling to run with perseverance in Hebrews 12:1–3.</p>
           <Link href="/sermons" className="btn btn-navy mt-7">Explore our sermons</Link>
         </div>
@@ -58,7 +58,7 @@ export default function Centennial() {
       <section className="border-t border-line">
         <div className="wrap py-16 md:py-16">
           <div className="max-w-3xl md:mx-auto md:text-center">
-            <h2 className="text-4xl text-navy md:text-4xl">Ten months. Ten panes of glass.</h2>
+            <h2 className="text-[2.75rem] text-navy md:text-5xl">Ten months. Ten panes of glass.</h2>
             <p className="mt-4 text-lg text-ink/85">
               The tall stained-glass window at the front of our church building has become a symbol of our centennial journey. For 2027, we have reimagined it with ten panes, one for each month from January to October. Each lights as its month begins. Choose a pane or month to explore a proposed spiritual emphasis for that month. We will shape the details together as the year unfolds. When the tenth is lit, it will be Centennial Sunday.
             </p>
