@@ -65,7 +65,15 @@ export default function Sermons() {
         </section>
       )}
 
-      <section className="border-b border-line bg-paper-deep"><div className="wrap grid items-center gap-6 py-12 md:grid-cols-[1fr_auto]"><div><p className="label text-brick-deep">From hearing to living</p><h2 className="mt-3 text-4xl text-navy">Carry the Word This Week.</h2><figure className="mt-5 border-l-2 border-brick pl-5"><blockquote className="font-display text-2xl text-navy">“{weeklyReflection.verse}”</blockquote><figcaption className="label mt-2 text-brick-deep">{weeklyReflection.reference}</figcaption></figure><p className="mt-4 max-w-2xl text-lg text-ink/85">Reflect on {weeklyReflection.sermonTitle} and consider how God’s Word is shaping your everyday life.</p></div><Link href="/grow#read-and-reflect" className="btn btn-navy w-fit">Read and Reflect</Link></div></section>
+      <section id="read-and-reflect" className="scroll-mt-24 border-b border-line bg-paper-deep">
+        <div className="wrap py-12 md:py-16">
+          <p className="label text-brick-deep">Read &amp; Reflect</p><h2 className="mt-3 text-4xl text-navy md:text-5xl">{weeklyReflection.title}</h2>
+          <p className="mt-3 text-lg text-muted">Reflection on {weeklyReflection.passage}</p>
+          <figure className="mt-6 max-w-3xl border-l-2 border-brick pl-5"><p className="label text-brick-deep">Verse of the Week</p><blockquote className="mt-2 font-display text-2xl text-navy">“{weeklyReflection.verse}”</blockquote><figcaption className="label mt-2 text-brick-deep">{weeklyReflection.reference}</figcaption></figure>
+          <div className="mt-6 max-w-3xl space-y-4 text-lg text-ink/85">{weeklyReflection.notes.map(note=><p key={note}>{note}</p>)}<p className="font-semibold text-navy">Reflect this week:</p><ul className="list-disc space-y-2 pl-6">{weeklyReflection.questions.map(question=><li key={question}>{question}</li>)}</ul></div>
+          
+        </div>
+      </section>
       <section><div className="wrap py-12 md:py-16"><p className="label text-brick-deep">Journey through the Scriptures with us</p><h2 className="mt-3 text-4xl text-navy">Our teaching series</h2><div className="mt-7 grid gap-6 md:grid-cols-2"><article className="bg-navy p-7 text-white"><p className="label text-glass-light">2026 · Ephesians</p><h3 className="mt-3 text-3xl">So Much More…</h3><p className="mt-2 font-display text-xl">A Journey Through Ephesians</p><p className="mt-4 text-white/90">Discovering who we are in Christ and growing into the people God has called us to become.</p><a href={church.youtube} target="_blank" rel="noopener" className="btn btn-ghost mt-6">Explore recordings on YouTube</a></article><article className="border border-line bg-paper-deep p-7"><p className="label text-brick-deep">2027 · Hebrews 11</p><h3 className="mt-3 text-3xl text-navy">Faithful and Faith-Filled</h3><p className="mt-2 font-display text-xl text-navy">A Journey Through Hebrews 11</p><p className="mt-4 text-ink/85">Discovering what it means to live faithfully because we serve a faithful God.</p><p className="mt-5 font-semibold text-brick-deep">Beginning January 2027</p><Link href="/centennial" className="mt-3 inline-block font-semibold text-navy underline">Explore our centennial</Link></article></div></div></section>
       <section>
         <div className="wrap py-16 md:py-20">
