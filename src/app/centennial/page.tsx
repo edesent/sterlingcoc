@@ -38,8 +38,8 @@ export default function Centennial() {
 
       <section className="bg-navy text-white">
         <div className="wrap py-10 text-center md:py-14">
-          <p className="mx-auto max-w-4xl font-display text-2xl italic md:text-3xl">“Now to him who is able to do immeasurably more than all we ask or imagine, according to his power that is at work within us, to him be glory in the church and in Christ Jesus <strong className="my-3 block text-3xl font-semibold not-italic text-glass-light md:text-5xl">throughout all generations,</strong> for ever and ever! Amen.”</p>
-          <p className="mt-3 text-glass-light">Ephesians 3:20–21 (NIV)</p>
+          <p className="mx-auto max-w-4xl font-display text-2xl italic md:text-3xl">“To him be glory in the church and in Christ Jesus <strong className="my-3 block text-3xl font-semibold not-italic text-glass-light md:text-5xl">throughout all generations,</strong> for ever and ever! Amen.”</p>
+          <p className="mt-3 text-glass-light">Ephesians 3:21 (NIV)</p>
         </div>
       </section>
 
