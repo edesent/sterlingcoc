@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { weeklyReflection } from "@/lib/weekly-reflection";
-import PageHead from "@/components/PageHead";
 import SermonList from "@/components/SermonList";
 import { addDays, fmtDay, nowInChurch, weekday } from "@/lib/schedule";
 import { church, pastor, sermons } from "@/lib/site";
@@ -28,11 +27,17 @@ export default function Sermons() {
 
   return (
     <>
-      <PageHead label="Sermon archive" title="Growing in wisdom. Walking in faith.">
-        Explore the Scriptures with us. Revisit a Sunday’s lesson, catch up on a series you missed, or share a message with someone who might be encouraged by it.
-      </PageHead>
-
-      <section className="bg-paper-deep"><div className="wrap pb-8"><figure className="max-w-3xl border-l-2 border-brick pl-5"><blockquote className="font-display text-xl leading-relaxed text-navy">“Be very careful, then, how you live—not as unwise but as wise, making the most of every opportunity, because the days are evil. Therefore do not be foolish, but understand what the Lord’s will is.”</blockquote><figcaption className="label mt-2 text-brick-deep">Ephesians 5:15–17 (NIV)</figcaption></figure></div></section>
+      <section className="border-b border-line bg-paper-deep">
+        <div className="wrap py-14 md:py-20">
+          <p className="label text-brick-deep">Sermon archive</p>
+          <h1 className="mt-3 text-balance text-[2.6rem] text-navy md:text-6xl">Growing in wisdom. Walking in faith.</h1>
+          <p className="mt-5 max-w-5xl text-xl text-ink/85">Explore the Scriptures with us. Revisit a Sunday’s lesson, catch up on a series you missed, or share a message with someone who might be encouraged by it.</p>
+          <figure className="mt-7 max-w-3xl border-l-2 border-brick pl-5 md:pl-6">
+            <blockquote className="font-display text-xl font-semibold leading-relaxed text-navy">“Be very careful, then, how you live—not as unwise but as wise, making the most of every opportunity, because the days are evil. Therefore do not be foolish, but understand what the Lord’s will is.”</blockquote>
+            <figcaption className="label mt-2 text-brick-deep">Ephesians 5:15–17 (NIV)</figcaption>
+          </figure>
+        </div>
+      </section>
       {latest && (
         <section className="bg-navy text-white">
           <div className="wrap grid gap-8 py-14 md:grid-cols-[1.4fr_1fr] md:items-center md:py-20">
