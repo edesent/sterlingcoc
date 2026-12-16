@@ -92,7 +92,7 @@ export default function Grow() {
             <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between md:gap-8">
               <div className="max-w-2xl">
                 <h3 className="text-3xl text-navy">Grow with us on YouVersion</h3>
-                <p className="mt-3 text-lg text-ink/85">Connect with Sterling City Church of Christ on the free Bible App. Follow our church profile, explore featured Bible reading plans and make time for God’s Word throughout the week.</p>
+                <p className="mt-3 text-lg text-ink/85">Connect with <a href="https://www.bible.com/organizations/4d767a02-4539-4e76-a8cd-73c3752c676a" target="_blank" rel="noopener noreferrer" className="font-semibold text-brick-deep underline underline-offset-4">Sterling City Church of Christ</a> on the free Bible App. Follow our church profile, explore featured Bible reading plans and make time for God’s Word throughout the week.</p>
               </div>
               <a href="https://www.bible.com/organizations/4d767a02-4539-4e76-a8cd-73c3752c676a" target="_blank" rel="noopener noreferrer" className="btn btn-navy self-start md:shrink-0 md:self-center">Follow us on YouVersion</a>
             </div>
