@@ -87,7 +87,17 @@ export default function Grow() {
         </article>
       </section>
       <section className="bg-paper-deep">
-        <div className="wrap py-16 md:py-20"><h2 className="text-4xl text-navy md:text-5xl">Encouragement for everyday life</h2><div className="mt-8 grid gap-6 md:grid-cols-3">
+        <div className="wrap py-16 md:py-20"><h2 className="text-4xl text-navy md:text-5xl">Encouragement for everyday life</h2>
+          <div id="youversion" className="mt-8 scroll-mt-24 border border-line bg-white p-6 md:p-8">
+            <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between md:gap-8">
+              <div className="max-w-2xl">
+                <h3 className="text-3xl text-navy">Grow with us on YouVersion</h3>
+                <p className="mt-3 text-lg text-ink/85">Connect with Sterling City Church of Christ on the free Bible App. Follow our church profile, explore featured Bible reading plans and make time for God’s Word throughout the week.</p>
+              </div>
+              <a href="https://www.bible.com/organizations/4d767a02-4539-4e76-a8cd-73c3752c676a" target="_blank" rel="noopener noreferrer" className="btn btn-navy self-start md:shrink-0 md:self-center">Follow us on YouVersion</a>
+            </div>
+          </div>
+          <div className="mt-8 grid gap-6 md:grid-cols-3">
           <div className="border border-line bg-white p-6"><h3 className="text-2xl text-navy">Devotional encouragement</h3><p className="mt-3 text-ink/85">Explore articles, poetry and video or audio devotionals.</p><a href={pastor.blog} target="_blank" rel="noopener" className="mt-4 inline-block font-semibold text-brick-deep underline">Read the ministry blog</a></div>
           <div className="border border-line bg-white p-6"><h3 className="text-2xl text-navy">Growing through prayer</h3><p className="mt-3 text-ink/85">Bring your concerns before God. We would be glad to pray with you.</p><Link href="/prayer" className="mt-4 inline-block font-semibold text-brick-deep underline">Ask for prayer</Link></div>
           <div className="border border-line bg-white p-6"><h3 className="text-2xl text-navy">Study the Scriptures</h3><p className="mt-3 text-ink/85">Explore Jesus through our discipleship studies, or join us in person.</p><a href="#pathway" className="mt-4 inline-block font-semibold text-brick-deep underline">Explore the pathway</a></div>
